@@ -5,12 +5,13 @@ namespace App\Http\Controllers;
 use App\Models\Competition;
 use App\Models\GameMatch;
 use App\Models\Team;
+use App\Support\MatchPayload;
 use Inertia\Inertia;
 use Inertia\Response;
 
 class FavoritesController extends Controller
 {
-    public function __invoke(): Response
+    public function __invoke(MatchPayload $matchPayload): Response
     {
         return Inertia::render('Favorites', [
             'competitions' => Competition::query()
@@ -47,20 +48,7 @@ class FavoritesController extends Controller
                 ->with(['competition', 'homeTeam', 'awayTeam'])
                 ->orderBy('starts_at')
                 ->get()
-                ->map(fn (GameMatch $match) => [
-                    'slug' => $match->slug,
-                    'status' => $match->status,
-                    'starts_at' => $match->starts_at?->toIso8601String(),
-                    'venue' => $match->venue,
-                    'home_score' => $match->home_score,
-                    'away_score' => $match->away_score,
-                    'competition' => [
-                        'name' => $match->competition->name,
-                        'slug' => $match->competition->slug,
-                    ],
-                    'home_team' => $this->teamPayload($match->homeTeam),
-                    'away_team' => $this->teamPayload($match->awayTeam),
-                ])
+                ->map(fn (GameMatch $match) => $matchPayload->forMatch($match))
                 ->all(),
         ]);
     }

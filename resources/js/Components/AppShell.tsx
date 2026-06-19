@@ -21,10 +21,17 @@ type Props = PropsWithChildren<{
     competitionName?: string;
 }>;
 
-const tabs = ['Inicio', 'Jogos', 'Classificacao', 'Times', 'Estatisticas', 'Noticias'];
+const tabs = [
+    { label: 'Inicio', href: '/' },
+    { label: 'Jogos', href: '/jogos' },
+    { label: 'Classificacao', href: '/' },
+    { label: 'Times', href: '/' },
+    { label: 'Estatisticas', href: '/' },
+    { label: 'Noticias', href: '/' },
+];
 const sidebarItems = [
     { label: 'Inicio', icon: Home, href: '/' },
-    { label: 'Jogos', icon: CalendarDays, href: '/' },
+    { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
     { label: 'Classificacao', icon: ListOrdered, href: '/' },
     { label: 'Times', icon: Trophy, href: '/' },
     { label: 'Estatisticas', icon: BarChart3, href: '/' },
@@ -34,11 +41,11 @@ const sidebarItems = [
     { label: 'Configuracoes', icon: Settings, href: '/' },
 ];
 const mobileItems = [
-    { label: 'Campeonatos', icon: Trophy },
-    { label: 'Jogos', icon: CalendarDays },
-    { label: 'Estatisticas', icon: BarChart3 },
-    { label: 'Favoritos', icon: Star },
-    { label: 'Ajustes', icon: Settings },
+    { label: 'Campeonatos', icon: Trophy, href: '/' },
+    { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
+    { label: 'Estatisticas', icon: BarChart3, href: '/' },
+    { label: 'Favoritos', icon: Star, href: '/favoritos' },
+    { label: 'Ajustes', icon: Settings, href: '/' },
 ];
 
 export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
@@ -60,7 +67,9 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
 
                 <nav className="flex-1 space-y-2 px-4 py-6">
                     {sidebarItems.map(({ label, icon: Icon, href }) => {
-                        const active = href === '/favoritos' ? currentPath.startsWith('/favoritos') : label === 'Inicio' && currentPath === '/';
+                        const active = href === '/'
+                            ? label === 'Inicio' && currentPath === '/'
+                            : currentPath.startsWith(href);
 
                         return (
                             <Link
@@ -121,18 +130,21 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                         </div>
 
                         <nav className="hidden items-center gap-7 xl:flex">
-                            {tabs.map((tab, index) => (
-                                <button
-                                    key={tab}
+                            {tabs.map((tab) => {
+                                const active = tab.href === '/' ? currentPath === '/' : currentPath.startsWith(tab.href);
+
+                                return (
+                                <Link
+                                    key={tab.label}
                                     className={`relative h-10 text-sm font-bold transition ${
-                                        index === 0 ? 'text-[#29c65f]' : 'text-white/82 hover:text-white'
+                                        active ? 'text-[#29c65f]' : 'text-white/82 hover:text-white'
                                     }`}
-                                    type="button"
+                                    href={tab.href}
                                 >
-                                    {tab}
-                                    {index === 0 && <span className="absolute inset-x-0 -bottom-2 h-1 rounded-full bg-[#29c65f]" />}
-                                </button>
-                            ))}
+                                    {tab.label}
+                                    {active && <span className="absolute inset-x-0 -bottom-2 h-1 rounded-full bg-[#29c65f]" />}
+                                </Link>
+                            )})}
                         </nav>
 
                         <div className="flex items-center gap-3">
@@ -155,18 +167,21 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
 
             <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-[#071018] md:hidden">
                 <div className="grid grid-cols-5">
-                    {mobileItems.map(({ label, icon: Icon }, index) => (
+                    {mobileItems.map(({ label, icon: Icon, href }, index) => {
+                        const active = href === '/' ? index === 0 && currentPath === '/' : currentPath.startsWith(href);
+
+                        return (
                         <Link
                             key={label}
                             className={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-semibold ${
-                                (label === 'Favoritos' ? currentPath.startsWith('/favoritos') : index === 0 && currentPath === '/') ? 'text-[#29c65f]' : 'text-white/58'
+                                active ? 'text-[#29c65f]' : 'text-white/58'
                             }`}
-                            href={label === 'Favoritos' ? '/favoritos' : '/'}
+                            href={href}
                         >
                             <Icon className="h-5 w-5" aria-hidden="true" />
                             <span>{label}</span>
                         </Link>
-                    ))}
+                    )})}
                 </div>
             </nav>
         </div>
