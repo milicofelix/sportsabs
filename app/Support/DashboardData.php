@@ -9,7 +9,7 @@ class DashboardData
 {
     public function __construct(
         private readonly CompetitionStats $stats,
-        private readonly StandingsCalculator $standingsCalculator,
+        private readonly StandingsPayload $standingsPayload,
     ) {}
 
     public function forCompetition(Competition $competition): array
@@ -19,7 +19,7 @@ class DashboardData
         return [
             'competition' => $this->competitionPayload($competition),
             'competitions' => $this->competitionsPayload(),
-            'standings' => $this->standingsPayload($competition),
+            'standings' => $this->standingsPayload->forCompetition($competition),
             'upcomingMatches' => $this->matchesPayload(
                 $competition->matches()
                     ->where('status', 'scheduled')
@@ -61,24 +61,6 @@ class DashboardData
             ->get()
             ->map(fn (Competition $competition) => $this->competitionPayload($competition))
             ->all();
-    }
-
-    private function standingsPayload(Competition $competition): array
-    {
-        return $this->standingsCalculator->forCompetition($competition)
-            ->map(fn ($rows) => $rows->values()->map(fn (array $row, int $index) => [
-                'position' => $index + 1,
-                'team' => $this->teamPayload($row['team']),
-                'played' => $row['played'],
-                'wins' => $row['wins'],
-                'draws' => $row['draws'],
-                'losses' => $row['losses'],
-                'goals_for' => $row['goals_for'],
-                'goals_against' => $row['goals_against'],
-                'goal_difference' => $row['goal_difference'],
-                'points' => $row['points'],
-            ]))
-            ->toArray();
     }
 
     private function matchesPayload($matches): array

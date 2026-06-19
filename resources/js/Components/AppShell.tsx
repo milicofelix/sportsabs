@@ -24,19 +24,19 @@ type Props = PropsWithChildren<{
 const tabs = [
     { label: 'Inicio', href: '/' },
     { label: 'Jogos', href: '/jogos' },
-    { label: 'Classificacao', href: '/' },
+    { label: 'Classificacao', href: '/classificacao' },
     { label: 'Times', href: '/times' },
     { label: 'Estatisticas', href: '/estatisticas' },
-    { label: 'Noticias', href: '/' },
+    { label: 'Noticias', href: '/noticias' },
 ];
 const sidebarItems = [
     { label: 'Inicio', icon: Home, href: '/' },
     { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
-    { label: 'Classificacao', icon: ListOrdered, href: '/' },
+    { label: 'Classificacao', icon: ListOrdered, href: '/classificacao' },
     { label: 'Times', icon: Trophy, href: '/times' },
     { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },
     { label: 'Artilharia', icon: Shield, href: '/estatisticas' },
-    { label: 'Noticias', icon: Newspaper, href: '/' },
+    { label: 'Noticias', icon: Newspaper, href: '/noticias' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
     { label: 'Configuracoes', icon: Settings, href: '/' },
 ];
@@ -148,9 +148,9 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                         </nav>
 
                         <div className="flex items-center gap-3">
-                            <button className="grid h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5" type="button" aria-label="Pesquisar">
+                            <Link className="grid h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5" href="/buscar" aria-label="Pesquisar">
                                 <Search className="h-5 w-5" />
-                            </button>
+                            </Link>
                             <button className="relative hidden h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5 sm:grid" type="button" aria-label="Notificacoes">
                                 <Bell className="h-5 w-5" />
                                 <span className="absolute right-1 top-1 grid h-5 w-5 place-items-center rounded-full bg-[#29c65f] text-[10px] font-black">3</span>
