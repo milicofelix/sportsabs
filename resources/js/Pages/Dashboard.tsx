@@ -2,6 +2,7 @@ import { Head, Link } from '@inertiajs/react';
 import { motion } from 'motion/react';
 import { ChevronDown, ChevronRight } from 'lucide-react';
 import { AppShell } from '../Components/AppShell';
+import { FavoriteTeamButton } from '../Components/FavoriteTeamButton';
 import { TeamAvatar } from '../Components/TeamAvatar';
 import type { CardLeader, MatchSummary, StandingRow, TeamSummary, TopAssistant, TopScorer } from '../types';
 
@@ -209,10 +210,13 @@ function StandingsPanel({ groupName, rows }: { groupName: string; rows: Standing
                             <tr key={row.team.slug} className="border-t border-white/8 text-white">
                                 <td className="border-l-2 border-l-[#29c65f] px-5 py-4">{row.position}</td>
                                 <td className="px-4 py-4">
-                                    <Link href={`/times/${row.team.slug}`} className="flex items-center gap-3 font-semibold hover:text-[#29c65f]">
-                                        <TeamAvatar team={row.team} />
-                                        {row.team.name}
-                                    </Link>
+                                    <div className="flex items-center gap-3">
+                                        <FavoriteTeamButton teamSlug={row.team.slug} variant="icon" />
+                                        <Link href={`/times/${row.team.slug}`} className="flex items-center gap-3 font-semibold hover:text-[#29c65f]">
+                                            <TeamAvatar team={row.team} />
+                                            {row.team.name}
+                                        </Link>
+                                    </div>
                                 </td>
                                 <td className="px-4 py-4 text-center">{row.played}</td>
                                 <td className="px-4 py-4 text-center">{row.wins}</td>

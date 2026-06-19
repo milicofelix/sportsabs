@@ -23,15 +23,15 @@ type Props = PropsWithChildren<{
 
 const tabs = ['Inicio', 'Jogos', 'Classificacao', 'Times', 'Estatisticas', 'Noticias'];
 const sidebarItems = [
-    { label: 'Inicio', icon: Home, active: true },
-    { label: 'Jogos', icon: CalendarDays },
-    { label: 'Classificacao', icon: ListOrdered },
-    { label: 'Times', icon: Trophy },
-    { label: 'Estatisticas', icon: BarChart3 },
-    { label: 'Artilharia', icon: Shield },
-    { label: 'Noticias', icon: Newspaper },
-    { label: 'Favoritos', icon: Star },
-    { label: 'Configuracoes', icon: Settings },
+    { label: 'Inicio', icon: Home, href: '/' },
+    { label: 'Jogos', icon: CalendarDays, href: '/' },
+    { label: 'Classificacao', icon: ListOrdered, href: '/' },
+    { label: 'Times', icon: Trophy, href: '/' },
+    { label: 'Estatisticas', icon: BarChart3, href: '/' },
+    { label: 'Artilharia', icon: Shield, href: '/' },
+    { label: 'Noticias', icon: Newspaper, href: '/' },
+    { label: 'Favoritos', icon: Star, href: '/favoritos' },
+    { label: 'Configuracoes', icon: Settings, href: '/' },
 ];
 const mobileItems = [
     { label: 'Campeonatos', icon: Trophy },
@@ -42,6 +42,8 @@ const mobileItems = [
 ];
 
 export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
+    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+
     return (
         <div className="min-h-screen pb-24 lg:grid lg:grid-cols-[290px_1fr] lg:pb-0">
             <aside className="hidden border-r border-white/10 bg-[#050b11]/92 lg:flex lg:min-h-screen lg:flex-col">
@@ -57,18 +59,22 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                 </div>
 
                 <nav className="flex-1 space-y-2 px-4 py-6">
-                    {sidebarItems.map(({ label, icon: Icon, active }) => (
-                        <button
-                            key={label}
-                            className={`flex h-12 w-full items-center gap-4 rounded-md px-4 text-sm font-bold transition ${
-                                active ? 'bg-[#29c65f] text-white shadow-lg shadow-[#29c65f]/18' : 'text-white/82 hover:bg-white/7 hover:text-white'
-                            }`}
-                            type="button"
-                        >
-                            <Icon className="h-5 w-5" aria-hidden="true" />
-                            {label}
-                        </button>
-                    ))}
+                    {sidebarItems.map(({ label, icon: Icon, href }) => {
+                        const active = href === '/favoritos' ? currentPath.startsWith('/favoritos') : label === 'Inicio' && currentPath === '/';
+
+                        return (
+                            <Link
+                                key={label}
+                                className={`flex h-12 w-full items-center gap-4 rounded-md px-4 text-sm font-bold transition ${
+                                    active ? 'bg-[#29c65f] text-white shadow-lg shadow-[#29c65f]/18' : 'text-white/82 hover:bg-white/7 hover:text-white'
+                                }`}
+                                href={href}
+                            >
+                                <Icon className="h-5 w-5" aria-hidden="true" />
+                                {label}
+                            </Link>
+                        );
+                    })}
                 </nav>
 
                 <div className="px-5 pb-8">
@@ -150,16 +156,16 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
             <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-[#071018] md:hidden">
                 <div className="grid grid-cols-5">
                     {mobileItems.map(({ label, icon: Icon }, index) => (
-                        <button
+                        <Link
                             key={label}
                             className={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-semibold ${
-                                index === 0 ? 'text-[#29c65f]' : 'text-white/58'
+                                (label === 'Favoritos' ? currentPath.startsWith('/favoritos') : index === 0 && currentPath === '/') ? 'text-[#29c65f]' : 'text-white/58'
                             }`}
-                            type="button"
+                            href={label === 'Favoritos' ? '/favoritos' : '/'}
                         >
                             <Icon className="h-5 w-5" aria-hidden="true" />
                             <span>{label}</span>
-                        </button>
+                        </Link>
                     ))}
                 </div>
             </nav>

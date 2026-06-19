@@ -1,6 +1,7 @@
 import { Head } from '@inertiajs/react';
 import { CheckCircle2, CircleDashed, Goal, Shield, Trophy, type LucideIcon } from 'lucide-react';
 import { AppShell } from '../Components/AppShell';
+import { FavoriteTeamButton } from '../Components/FavoriteTeamButton';
 import { MatchRow } from '../Components/MatchRow';
 import { TeamAvatar } from '../Components/TeamAvatar';
 import type { MatchSummary } from '../types';
@@ -41,6 +42,7 @@ export default function Team({ competition, team, matches }: Props) {
                             {team.name}
                         </h1>
                     </div>
+                    <FavoriteTeamButton teamSlug={team.slug} />
                     <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
                         <Stat label="Posicao" value={`${team.standing.position}o`} icon={Trophy} />
                         <Stat label="Pontos" value={team.standing.points} icon={Shield} />
