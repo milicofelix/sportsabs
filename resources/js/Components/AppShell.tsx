@@ -25,17 +25,17 @@ const tabs = [
     { label: 'Inicio', href: '/' },
     { label: 'Jogos', href: '/jogos' },
     { label: 'Classificacao', href: '/' },
-    { label: 'Times', href: '/' },
-    { label: 'Estatisticas', href: '/' },
+    { label: 'Times', href: '/times' },
+    { label: 'Estatisticas', href: '/estatisticas' },
     { label: 'Noticias', href: '/' },
 ];
 const sidebarItems = [
     { label: 'Inicio', icon: Home, href: '/' },
     { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
     { label: 'Classificacao', icon: ListOrdered, href: '/' },
-    { label: 'Times', icon: Trophy, href: '/' },
-    { label: 'Estatisticas', icon: BarChart3, href: '/' },
-    { label: 'Artilharia', icon: Shield, href: '/' },
+    { label: 'Times', icon: Trophy, href: '/times' },
+    { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },
+    { label: 'Artilharia', icon: Shield, href: '/estatisticas' },
     { label: 'Noticias', icon: Newspaper, href: '/' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
     { label: 'Configuracoes', icon: Settings, href: '/' },
@@ -43,7 +43,7 @@ const sidebarItems = [
 const mobileItems = [
     { label: 'Campeonatos', icon: Trophy, href: '/' },
     { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
-    { label: 'Estatisticas', icon: BarChart3, href: '/' },
+    { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
     { label: 'Ajustes', icon: Settings, href: '/' },
 ];
