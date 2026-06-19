@@ -1,0 +1,89 @@
+<?php
+
+namespace App\Support;
+
+use App\Models\Competition;
+use App\Models\GameMatch;
+use Illuminate\Support\Collection;
+
+class StandingsCalculator
+{
+    public function forCompetition(Competition $competition): Collection
+    {
+        $teams = $competition->teams()->orderBy('group_name')->orderBy('name')->get();
+        $matches = $competition->matches()
+            ->where('status', 'finished')
+            ->with(['homeTeam', 'awayTeam'])
+            ->get();
+
+        $rows = $teams->mapWithKeys(fn ($team) => [$team->id => [
+            'team' => $team,
+            'played' => 0,
+            'wins' => 0,
+            'draws' => 0,
+            'losses' => 0,
+            'goals_for' => 0,
+            'goals_against' => 0,
+            'goal_difference' => 0,
+            'points' => 0,
+        ]])->all();
+
+        foreach ($matches as $match) {
+            if ($match->home_score === null || $match->away_score === null) {
+                continue;
+            }
+
+            $this->applyMatch($rows, $match);
+        }
+
+        return collect($rows)
+            ->map(function (array $row): array {
+                $row['goal_difference'] = $row['goals_for'] - $row['goals_against'];
+
+                return $row;
+            })
+            ->sortBy([
+                ['team.group_name', 'asc'],
+                ['points', 'desc'],
+                ['goal_difference', 'desc'],
+                ['goals_for', 'desc'],
+                ['team.name', 'asc'],
+            ])
+            ->values()
+            ->groupBy(fn (array $row) => $row['team']->group_name ?: 'Geral');
+    }
+
+    private function applyMatch(array &$rows, GameMatch $match): void
+    {
+        $home = &$rows[$match->home_team_id];
+        $away = &$rows[$match->away_team_id];
+
+        $home['played']++;
+        $away['played']++;
+        $home['goals_for'] += $match->home_score;
+        $home['goals_against'] += $match->away_score;
+        $away['goals_for'] += $match->away_score;
+        $away['goals_against'] += $match->home_score;
+
+        if ($match->home_score > $match->away_score) {
+            $home['wins']++;
+            $home['points'] += 3;
+            $away['losses']++;
+
+            return;
+        }
+
+        if ($match->home_score < $match->away_score) {
+            $away['wins']++;
+            $away['points'] += 3;
+            $home['losses']++;
+
+            return;
+        }
+
+        $home['draws']++;
+        $away['draws']++;
+        $home['points']++;
+        $away['points']++;
+    }
+}

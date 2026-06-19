@@ -1,0 +1,187 @@
+{
+  "competition": {
+    "name": "Copa do Mundo 2026",
+    "slug": "copa-do-mundo-2026",
+    "sport": "football",
+    "season": "2026",
+    "country": "Estados Unidos, Canada e Mexico",
+    "starts_on": "2026-06-11",
+    "ends_on": "2026-07-19"
+  },
+  "teams": [
+    {
+      "name": "Brasil",
+      "slug": "brasil",
+      "short_name": "BRA",
+      "country_code": "BRA",
+      "flag": "🇧🇷",
+      "primary_color": "#1fbf55",
+      "secondary_color": "#f6c945",
+      "group": "Grupo A",
+      "players": [
+        {"name": "Alisson", "position": "Goleiros", "shirt_number": 1},
+        {"name": "Marquinhos", "position": "Defensores", "shirt_number": 4},
+        {"name": "Bruno Guimaraes", "position": "Meias", "shirt_number": 8},
+        {"name": "Rodrygo", "position": "Atacantes", "shirt_number": 10},
+        {"name": "Vinicius Jr", "position": "Atacantes", "shirt_number": 7}
+      ]
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "short_name": "ARG",
+      "country_code": "ARG",
+      "flag": "🇦🇷",
+      "primary_color": "#75aadb",
+      "secondary_color": "#ffffff",
+      "group": "Grupo A",
+      "players": [
+        {"name": "Emiliano Martinez", "position": "Goleiros", "shirt_number": 23},
+        {"name": "Cristian Romero", "position": "Defensores", "shirt_number": 13},
+        {"name": "Enzo Fernandez", "position": "Meias", "shirt_number": 8},
+        {"name": "Lionel Messi", "position": "Atacantes", "shirt_number": 10},
+        {"name": "Julian Alvarez", "position": "Atacantes", "shirt_number": 9}
+      ]
+    },
+    {
+      "name": "Japao",
+      "slug": "japao",
+      "short_name": "JPN",
+      "country_code": "JPN",
+      "flag": "🇯🇵",
+      "primary_color": "#ffffff",
+      "secondary_color": "#bc002d",
+      "group": "Grupo A",
+      "players": [
+        {"name": "Zion Suzuki", "position": "Goleiros", "shirt_number": 1},
+        {"name": "Takehiro Tomiyasu", "position": "Defensores", "shirt_number": 16},
+        {"name": "Wataru Endo", "position": "Meias", "shirt_number": 6},
+        {"name": "Takefusa Kubo", "position": "Atacantes", "shirt_number": 20},
+        {"name": "Kaoru Mitoma", "position": "Atacantes", "shirt_number": 7}
+      ]
+    },
+    {
+      "name": "Canada",
+      "slug": "canada",
+      "short_name": "CAN",
+      "country_code": "CAN",
+      "flag": "🇨🇦",
+      "primary_color": "#d80621",
+      "secondary_color": "#ffffff",
+      "group": "Grupo A",
+      "players": [
+        {"name": "Maxime Crepeau", "position": "Goleiros", "shirt_number": 16},
+        {"name": "Alistair Johnston", "position": "Defensores", "shirt_number": 2},
+        {"name": "Stephen Eustaquio", "position": "Meias", "shirt_number": 7},
+        {"name": "Alphonso Davies", "position": "Atacantes", "shirt_number": 19},
+        {"name": "Jonathan David", "position": "Atacantes", "shirt_number": 10}
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "home_team": "brasil",
+      "away_team": "canada",
+      "slug": "brasil-canada-2026-06-12",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-12 20:00:00",
+      "venue": "SoFi Stadium",
+      "status": "finished",
+      "score": {"home": 2, "away": 0},
+      "stats": {
+        "possession": {"home": 61, "away": 39},
+        "shots": {"home": 14, "away": 7}
+      },
+      "events": [
+        {"type": "goal", "minute": 22, "team": "brasil", "player": "Rodrygo", "assist": "Bruno Guimaraes"},
+        {"type": "yellow_card", "minute": 41, "team": "canada", "player": "Alistair Johnston"},
+        {"type": "goal", "minute": 64, "team": "brasil", "player": "Vinicius Jr", "assist": "Rodrygo"}
+      ],
+      "lineups": {
+        "home": ["Alisson", "Marquinhos", "Bruno Guimaraes", "Rodrygo", "Vinicius Jr"],
+        "away": ["Maxime Crepeau", "Alistair Johnston", "Stephen Eustaquio", "Alphonso Davies", "Jonathan David"]
+      }
+    },
+    {
+      "home_team": "argentina",
+      "away_team": "japao",
+      "slug": "argentina-japao-2026-06-12",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-12 23:00:00",
+      "venue": "MetLife Stadium",
+      "status": "finished",
+      "score": {"home": 1, "away": 1},
+      "stats": {
+        "possession": {"home": 57, "away": 43},
+        "shots": {"home": 11, "away": 10}
+      },
+      "events": [
+        {"type": "goal", "minute": 18, "team": "argentina", "player": "Lionel Messi", "assist": "Julian Alvarez"},
+        {"type": "yellow_card", "minute": 52, "team": "argentina", "player": "Cristian Romero"},
+        {"type": "goal", "minute": 73, "team": "japao", "player": "Takefusa Kubo", "assist": "Kaoru Mitoma"}
+      ],
+      "lineups": {
+        "home": ["Emiliano Martinez", "Cristian Romero", "Enzo Fernandez", "Lionel Messi", "Julian Alvarez"],
+        "away": ["Zion Suzuki", "Takehiro Tomiyasu", "Wataru Endo", "Takefusa Kubo", "Kaoru Mitoma"]
+      }
+    },
+    {
+      "home_team": "brasil",
+      "away_team": "argentina",
+      "slug": "brasil-argentina-2026-06-16",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-16 21:00:00",
+      "venue": "AT&T Stadium",
+      "status": "finished",
+      "score": {"home": 2, "away": 1},
+      "stats": {
+        "possession": {"home": 56, "away": 44},
+        "shots": {"home": 15, "away": 9}
+      },
+      "events": [
+        {"type": "goal", "minute": 12, "team": "brasil", "player": "Rodrygo", "assist": "Vinicius Jr"},
+        {"type": "yellow_card", "minute": 29, "team": "argentina", "player": "Enzo Fernandez"},
+        {"type": "goal", "minute": 34, "team": "brasil", "player": "Vinicius Jr", "assist": "Rodrygo"},
+        {"type": "yellow_card", "minute": 68, "team": "brasil", "player": "Marquinhos"},
+        {"type": "goal", "minute": 78, "team": "argentina", "player": "Lionel Messi", "assist": "Enzo Fernandez"}
+      ],
+      "lineups": {
+        "home": ["Alisson", "Marquinhos", "Bruno Guimaraes", "Rodrygo", "Vinicius Jr"],
+        "away": ["Emiliano Martinez", "Cristian Romero", "Enzo Fernandez", "Lionel Messi", "Julian Alvarez"]
+      }
+    },
+    {
+      "home_team": "japao",
+      "away_team": "canada",
+      "slug": "japao-canada-2026-06-16",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-16 23:30:00",
+      "venue": "BC Place",
+      "status": "scheduled"
+    },
+    {
+      "home_team": "brasil",
+      "away_team": "japao",
+      "slug": "brasil-japao-2026-06-20",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-20 20:00:00",
+      "venue": "Levi's Stadium",
+      "status": "scheduled"
+    },
+    {
+      "home_team": "argentina",
+      "away_team": "canada",
+      "slug": "argentina-canada-2026-06-20",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-20 23:00:00",
+      "venue": "Lumen Field",
+      "status": "scheduled"
+    }
+  ]
+}

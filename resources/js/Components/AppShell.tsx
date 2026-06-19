@@ -1,0 +1,168 @@
+import { Link } from '@inertiajs/react';
+import {
+    BarChart3,
+    Bell,
+    CalendarDays,
+    Home,
+    ListOrdered,
+    Newspaper,
+    Search,
+    Settings,
+    Shield,
+    Star,
+    Trophy,
+    UserRound,
+    Video,
+    Volleyball,
+} from 'lucide-react';
+import type { PropsWithChildren } from 'react';
+
+type Props = PropsWithChildren<{
+    competitionName?: string;
+}>;
+
+const tabs = ['Inicio', 'Jogos', 'Classificacao', 'Times', 'Estatisticas', 'Noticias'];
+const sidebarItems = [
+    { label: 'Inicio', icon: Home, active: true },
+    { label: 'Jogos', icon: CalendarDays },
+    { label: 'Classificacao', icon: ListOrdered },
+    { label: 'Times', icon: Trophy },
+    { label: 'Estatisticas', icon: BarChart3 },
+    { label: 'Artilharia', icon: Shield },
+    { label: 'Noticias', icon: Newspaper },
+    { label: 'Favoritos', icon: Star },
+    { label: 'Configuracoes', icon: Settings },
+];
+const mobileItems = [
+    { label: 'Campeonatos', icon: Trophy },
+    { label: 'Jogos', icon: CalendarDays },
+    { label: 'Estatisticas', icon: BarChart3 },
+    { label: 'Favoritos', icon: Star },
+    { label: 'Ajustes', icon: Settings },
+];
+
+export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
+    return (
+        <div className="min-h-screen pb-24 lg:grid lg:grid-cols-[290px_1fr] lg:pb-0">
+            <aside className="hidden border-r border-white/10 bg-[#050b11]/92 lg:flex lg:min-h-screen lg:flex-col">
+                <div className="border-b border-white/10 px-5 py-7">
+                    <Link href="/" className="flex items-center gap-3 text-white">
+                        <span className="grid h-12 w-12 place-items-center rounded-full bg-[#29c65f]/16 ring-1 ring-[#29c65f]/35">
+                            <Shield className="h-7 w-7 fill-[#29c65f]/25 text-[#29c65f]" aria-hidden="true" />
+                        </span>
+                        <span className="text-2xl font-black">
+                            ARENA <span className="text-[#29c65f]">ABS</span>
+                        </span>
+                    </Link>
+                </div>
+
+                <nav className="flex-1 space-y-2 px-4 py-6">
+                    {sidebarItems.map(({ label, icon: Icon, active }) => (
+                        <button
+                            key={label}
+                            className={`flex h-12 w-full items-center gap-4 rounded-md px-4 text-sm font-bold transition ${
+                                active ? 'bg-[#29c65f] text-white shadow-lg shadow-[#29c65f]/18' : 'text-white/82 hover:bg-white/7 hover:text-white'
+                            }`}
+                            type="button"
+                        >
+                            <Icon className="h-5 w-5" aria-hidden="true" />
+                            {label}
+                        </button>
+                    ))}
+                </nav>
+
+                <div className="px-5 pb-8">
+                    <div className="overflow-hidden rounded-lg border border-white/12 bg-gradient-to-br from-[#10241b] to-[#081018] p-5">
+                        <div className="mb-4 flex min-h-28 items-end justify-between gap-3">
+                            <div>
+                                <h2 className="text-base font-black text-white">Acompanhe seu time favorito</h2>
+                                <p className="mt-2 text-xs font-medium leading-5 text-white/64">Ative as notificacoes e nao perca nenhum lance.</p>
+                            </div>
+                            <div className="grid h-28 w-16 rotate-6 place-items-center rounded-md border border-[#29c65f]/35 bg-[#0d171f] text-3xl shadow-2xl">
+                                ⚽
+                            </div>
+                        </div>
+                        <button className="h-11 rounded-md bg-[#29c65f] px-4 text-sm font-black text-white" type="button">
+                            Ativar notificacoes
+                        </button>
+                    </div>
+
+                    <div className="mt-8 border-t border-white/10 pt-6 text-xs font-medium text-white/55">
+                        <p>© 2026 Arena ABS</p>
+                        <p className="mt-2">Todos os direitos reservados.</p>
+                        <div className="mt-5 flex gap-3">
+                            {[Volleyball, Star, Video, Shield].map((Icon, index) => (
+                                <span key={index} className="grid h-9 w-9 place-items-center rounded-full border border-white/12 bg-white/5">
+                                    <Icon className="h-4 w-4" aria-hidden="true" />
+                                </span>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div className="min-w-0">
+                <header className="sticky top-0 z-20 border-b border-white/10 bg-[#071018]/92 text-white backdrop-blur-xl">
+                    <div className="flex h-[92px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-9">
+                        <div className="flex min-w-0 items-center gap-4">
+                            <span className="text-4xl" aria-hidden="true">🏆</span>
+                            <div className="min-w-0">
+                                <h1 className="truncate text-2xl font-black">{competitionName}</h1>
+                                <span className="mt-1 inline-flex rounded-md bg-[#29c65f]/15 px-3 py-1 text-xs font-black text-[#29c65f]">
+                                    Em andamento
+                                </span>
+                            </div>
+                        </div>
+
+                        <nav className="hidden items-center gap-7 xl:flex">
+                            {tabs.map((tab, index) => (
+                                <button
+                                    key={tab}
+                                    className={`relative h-10 text-sm font-bold transition ${
+                                        index === 0 ? 'text-[#29c65f]' : 'text-white/82 hover:text-white'
+                                    }`}
+                                    type="button"
+                                >
+                                    {tab}
+                                    {index === 0 && <span className="absolute inset-x-0 -bottom-2 h-1 rounded-full bg-[#29c65f]" />}
+                                </button>
+                            ))}
+                        </nav>
+
+                        <div className="flex items-center gap-3">
+                            <button className="grid h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5" type="button" aria-label="Pesquisar">
+                                <Search className="h-5 w-5" />
+                            </button>
+                            <button className="relative hidden h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5 sm:grid" type="button" aria-label="Notificacoes">
+                                <Bell className="h-5 w-5" />
+                                <span className="absolute right-1 top-1 grid h-5 w-5 place-items-center rounded-full bg-[#29c65f] text-[10px] font-black">3</span>
+                            </button>
+                            <span className="grid h-12 w-12 place-items-center rounded-full bg-[#b76440] text-white">
+                                <UserRound className="h-6 w-6" />
+                            </span>
+                        </div>
+                    </div>
+                </header>
+
+                <main className="px-4 py-6 sm:px-6 lg:px-9">{children}</main>
+            </div>
+
+            <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-[#071018] md:hidden">
+                <div className="grid grid-cols-5">
+                    {mobileItems.map(({ label, icon: Icon }, index) => (
+                        <button
+                            key={label}
+                            className={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-semibold ${
+                                index === 0 ? 'text-[#29c65f]' : 'text-white/58'
+                            }`}
+                            type="button"
+                        >
+                            <Icon className="h-5 w-5" aria-hidden="true" />
+                            <span>{label}</span>
+                        </button>
+                    ))}
+                </div>
+            </nav>
+        </div>
+    );
+}
