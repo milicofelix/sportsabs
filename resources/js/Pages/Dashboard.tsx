@@ -13,6 +13,13 @@ type Props = {
         teams_count: number;
         matches_count: number;
     };
+    competitions: Array<{
+        name: string;
+        slug: string;
+        season?: string | null;
+        teams_count: number;
+        matches_count: number;
+    }>;
     standings: Record<string, StandingRow[]>;
     upcomingMatches: MatchSummary[];
     recentMatches: MatchSummary[];
@@ -42,12 +49,14 @@ const newsItems = [
     },
 ];
 
-export default function Dashboard({ competition, standings, upcomingMatches, recentMatches, topScorers, topAssists, cards }: Props) {
+export default function Dashboard({ competition, competitions, standings, upcomingMatches, recentMatches, topScorers, topAssists, cards }: Props) {
     const [groupName, rows] = Object.entries(standings)[0] ?? ['Grupo A', []];
 
     return (
         <AppShell competitionName={competition.name}>
             <Head title={competition.name} />
+
+            <CompetitionSwitcher activeSlug={competition.slug} competitions={competitions} />
 
             <div className="grid gap-6 xl:grid-cols-[minmax(0,1.35fr)_minmax(380px,0.75fr)]">
                 <div className="grid gap-6">
@@ -106,6 +115,39 @@ export default function Dashboard({ competition, standings, upcomingMatches, rec
                 </aside>
             </div>
         </AppShell>
+    );
+}
+
+function CompetitionSwitcher({
+    activeSlug,
+    competitions,
+}: {
+    activeSlug: string;
+    competitions: Props['competitions'];
+}) {
+    return (
+        <div className="mb-6 flex gap-3 overflow-x-auto pb-1">
+            {competitions.map((item) => {
+                const isActive = item.slug === activeSlug;
+
+                return (
+                    <Link
+                        key={item.slug}
+                        className={`min-w-64 rounded-lg border px-4 py-3 transition ${
+                            isActive
+                                ? 'border-[#29c65f]/60 bg-[#29c65f]/15 text-white'
+                                : 'border-white/10 bg-white/5 text-white/72 hover:bg-white/8 hover:text-white'
+                        }`}
+                        href={item.slug === 'copa-do-mundo-2026' ? '/' : `/competicoes/${item.slug}`}
+                    >
+                        <span className="block text-sm font-black">{item.name}</span>
+                        <span className="mt-1 block text-xs font-semibold text-white/50">
+                            {item.teams_count} times · {item.matches_count} jogos
+                        </span>
+                    </Link>
+                );
+            })}
+        </div>
     );
 }
 

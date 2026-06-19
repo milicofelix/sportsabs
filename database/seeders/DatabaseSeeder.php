@@ -16,5 +16,6 @@ class DatabaseSeeder extends Seeder
     public function run(SportsDataImporter $importer): void
     {
         $importer->import(database_path('data/world-cup-2026-demo.json'));
+        $importer->import(database_path('data/brasileirao-serie-a-demo.json'));
     }
 }

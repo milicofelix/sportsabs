@@ -1,0 +1,148 @@
+{
+  "competition": {
+    "name": "Campeonato Brasileiro Serie A",
+    "slug": "brasileirao-serie-a",
+    "sport": "football",
+    "season": "2026",
+    "country": "Brasil",
+    "starts_on": "2026-04-12",
+    "ends_on": "2026-12-06"
+  },
+  "teams": [
+    {
+      "name": "Flamengo",
+      "slug": "flamengo",
+      "short_name": "FLA",
+      "country_code": "BRA",
+      "flag": "🔴",
+      "group": "Serie A",
+      "primary_color": "#d71920",
+      "secondary_color": "#111111",
+      "players": [
+        {"name": "Rossi", "position": "Goleiros", "shirt_number": 1},
+        {"name": "Leo Ortiz", "position": "Defensores", "shirt_number": 3},
+        {"name": "Arrascaeta", "position": "Meias", "shirt_number": 14},
+        {"name": "Pedro", "position": "Atacantes", "shirt_number": 9}
+      ]
+    },
+    {
+      "name": "Palmeiras",
+      "slug": "palmeiras",
+      "short_name": "PAL",
+      "country_code": "BRA",
+      "flag": "🟢",
+      "group": "Serie A",
+      "primary_color": "#006437",
+      "secondary_color": "#ffffff",
+      "players": [
+        {"name": "Weverton", "position": "Goleiros", "shirt_number": 21},
+        {"name": "Gustavo Gomez", "position": "Defensores", "shirt_number": 15},
+        {"name": "Raphael Veiga", "position": "Meias", "shirt_number": 23},
+        {"name": "Flaco Lopez", "position": "Atacantes", "shirt_number": 42}
+      ]
+    },
+    {
+      "name": "Sao Paulo",
+      "slug": "sao-paulo",
+      "short_name": "SAO",
+      "country_code": "BRA",
+      "flag": "⚪",
+      "group": "Serie A",
+      "primary_color": "#ffffff",
+      "secondary_color": "#d71920",
+      "players": [
+        {"name": "Rafael", "position": "Goleiros", "shirt_number": 23},
+        {"name": "Arboleda", "position": "Defensores", "shirt_number": 5},
+        {"name": "Lucas Moura", "position": "Meias", "shirt_number": 7},
+        {"name": "Calleri", "position": "Atacantes", "shirt_number": 9}
+      ]
+    },
+    {
+      "name": "Atletico Mineiro",
+      "slug": "atletico-mineiro",
+      "short_name": "CAM",
+      "country_code": "BRA",
+      "flag": "⚫",
+      "group": "Serie A",
+      "primary_color": "#111111",
+      "secondary_color": "#ffffff",
+      "players": [
+        {"name": "Everson", "position": "Goleiros", "shirt_number": 22},
+        {"name": "Junior Alonso", "position": "Defensores", "shirt_number": 8},
+        {"name": "Gustavo Scarpa", "position": "Meias", "shirt_number": 6},
+        {"name": "Hulk", "position": "Atacantes", "shirt_number": 7}
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "home_team": "flamengo",
+      "away_team": "atletico-mineiro",
+      "slug": "flamengo-atletico-mineiro-2026-04-12",
+      "stage": "league",
+      "group": "Serie A",
+      "starts_at": "2026-04-12 16:00:00",
+      "venue": "Maracana",
+      "status": "finished",
+      "score": {"home": 2, "away": 1},
+      "stats": {
+        "possession": {"home": 58, "away": 42},
+        "shots": {"home": 16, "away": 10}
+      },
+      "events": [
+        {"type": "goal", "minute": 19, "team": "flamengo", "player": "Pedro", "assist": "Arrascaeta"},
+        {"type": "yellow_card", "minute": 36, "team": "atletico-mineiro", "player": "Junior Alonso"},
+        {"type": "goal", "minute": 54, "team": "atletico-mineiro", "player": "Hulk", "assist": "Gustavo Scarpa"},
+        {"type": "goal", "minute": 81, "team": "flamengo", "player": "Arrascaeta", "assist": "Pedro"}
+      ],
+      "lineups": {
+        "home": ["Rossi", "Leo Ortiz", "Arrascaeta", "Pedro"],
+        "away": ["Everson", "Junior Alonso", "Gustavo Scarpa", "Hulk"]
+      }
+    },
+    {
+      "home_team": "palmeiras",
+      "away_team": "sao-paulo",
+      "slug": "palmeiras-sao-paulo-2026-04-13",
+      "stage": "league",
+      "group": "Serie A",
+      "starts_at": "2026-04-13 18:30:00",
+      "venue": "Allianz Parque",
+      "status": "finished",
+      "score": {"home": 1, "away": 1},
+      "stats": {
+        "possession": {"home": 52, "away": 48},
+        "shots": {"home": 12, "away": 11}
+      },
+      "events": [
+        {"type": "goal", "minute": 28, "team": "palmeiras", "player": "Raphael Veiga", "assist": "Flaco Lopez"},
+        {"type": "yellow_card", "minute": 60, "team": "palmeiras", "player": "Gustavo Gomez"},
+        {"type": "goal", "minute": 72, "team": "sao-paulo", "player": "Calleri", "assist": "Lucas Moura"}
+      ],
+      "lineups": {
+        "home": ["Weverton", "Gustavo Gomez", "Raphael Veiga", "Flaco Lopez"],
+        "away": ["Rafael", "Arboleda", "Lucas Moura", "Calleri"]
+      }
+    },
+    {
+      "home_team": "flamengo",
+      "away_team": "palmeiras",
+      "slug": "flamengo-palmeiras-2026-04-20",
+      "stage": "league",
+      "group": "Serie A",
+      "starts_at": "2026-04-20 16:00:00",
+      "venue": "Maracana",
+      "status": "scheduled"
+    },
+    {
+      "home_team": "sao-paulo",
+      "away_team": "atletico-mineiro",
+      "slug": "sao-paulo-atletico-mineiro-2026-04-20",
+      "stage": "league",
+      "group": "Serie A",
+      "starts_at": "2026-04-20 18:30:00",
+      "venue": "MorumBIS",
+      "status": "scheduled"
+    }
+  ]
+}
