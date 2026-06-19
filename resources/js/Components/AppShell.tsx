@@ -38,14 +38,14 @@ const sidebarItems = [
     { label: 'Artilharia', icon: Shield, href: '/estatisticas' },
     { label: 'Noticias', icon: Newspaper, href: '/noticias' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
-    { label: 'Configuracoes', icon: Settings, href: '/' },
+    { label: 'Configuracoes', icon: Settings, href: '/configuracoes' },
 ];
 const mobileItems = [
     { label: 'Campeonatos', icon: Trophy, href: '/' },
     { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
     { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
-    { label: 'Ajustes', icon: Settings, href: '/' },
+    { label: 'Ajustes', icon: Settings, href: '/configuracoes' },
 ];
 
 export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
@@ -155,9 +155,9 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                                 <Bell className="h-5 w-5" />
                                 <span className="absolute right-1 top-1 grid h-5 w-5 place-items-center rounded-full bg-[#29c65f] text-[10px] font-black">3</span>
                             </button>
-                            <span className="grid h-12 w-12 place-items-center rounded-full bg-[#b76440] text-white">
+                            <Link className="grid h-12 w-12 place-items-center rounded-full bg-[#b76440] text-white transition hover:ring-2 hover:ring-[#29c65f]/60" href="/perfil" aria-label="Perfil">
                                 <UserRound className="h-6 w-6" />
-                            </span>
+                            </Link>
                         </div>
                     </div>
                 </header>
