@@ -7,6 +7,7 @@ use App\Models\GameMatch;
 use App\Models\MatchEvent;
 use App\Models\Player;
 use App\Models\Team;
+use App\Support\SportsDataImportValidation;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -14,25 +15,28 @@ use InvalidArgumentException;
 
 class SportsDataImporter
 {
+    public function __construct(
+        private readonly SportsDataImportValidator $validator,
+    ) {
+    }
+
+    public function validate(string $path): SportsDataImportValidation
+    {
+        return $this->validator->assertValid($this->readPayload($path));
+    }
+
     public function import(string $path): Competition
     {
-        if (! file_exists($path)) {
-            throw new InvalidArgumentException("Arquivo JSON nao encontrado: {$path}");
-        }
-
-        $payload = json_decode(file_get_contents($path), true);
-
-        if (! is_array($payload)) {
-            throw new InvalidArgumentException('JSON invalido para importacao esportiva.');
-        }
+        $payload = $this->readPayload($path);
+        $this->validator->assertValid($payload);
 
         return DB::transaction(function () use ($payload): Competition {
-            $competitionData = $payload['competition'] ?? [];
+            $competitionData = $payload['competition'];
 
             $competition = Competition::query()->updateOrCreate(
-                ['slug' => $competitionData['slug'] ?? Str::slug($competitionData['name'] ?? 'competition')],
+                ['slug' => $competitionData['slug'] ?? Str::slug($competitionData['name'])],
                 [
-                    'name' => $competitionData['name'] ?? 'Competition',
+                    'name' => $competitionData['name'],
                     'sport' => $competitionData['sport'] ?? 'football',
                     'season' => $competitionData['season'] ?? null,
                     'country' => $competitionData['country'] ?? null,
@@ -52,11 +56,29 @@ class SportsDataImporter
 
             $competition->teams()->delete();
 
-            $teamsByKey = $this->createTeams($competition, $payload['teams'] ?? []);
-            $this->createMatches($competition, $teamsByKey, $payload['matches'] ?? []);
+            $teamsByKey = $this->createTeams($competition, $payload['teams']);
+            $this->createMatches($competition, $teamsByKey, $payload['matches']);
 
             return $competition->refresh();
         });
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function readPayload(string $path): array
+    {
+        if (! file_exists($path)) {
+            throw new InvalidArgumentException("Arquivo JSON nao encontrado: {$path}");
+        }
+
+        $payload = json_decode(file_get_contents($path), true);
+
+        if (! is_array($payload)) {
+            throw new InvalidArgumentException('JSON invalido para importacao esportiva.');
+        }
+
+        return $payload;
     }
 
     /**

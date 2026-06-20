@@ -3,6 +3,7 @@ import {
     BarChart3,
     Bell,
     CalendarDays,
+    Database,
     Home,
     ListOrdered,
     Newspaper,
@@ -38,6 +39,7 @@ const sidebarItems = [
     { label: 'Artilharia', icon: Shield, href: '/estatisticas' },
     { label: 'Noticias', icon: Newspaper, href: '/noticias' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
+    { label: 'Importacoes', icon: Database, href: '/importacoes' },
     { label: 'Configuracoes', icon: Settings, href: '/configuracoes' },
 ];
 const mobileItems = [
