@@ -1,16 +1,18 @@
-import { Head } from '@inertiajs/react';
+import { Head, router, usePage } from '@inertiajs/react';
 import {
     AlertTriangle,
     CheckCircle2,
     Clock3,
     Database,
+    FileCode2,
     FileJson,
     ListChecks,
     TerminalSquare,
+    UploadCloud,
     XCircle,
     type LucideIcon,
 } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { AppShell } from '../Components/AppShell';
 
 type ImportStatus = 'running' | 'validated' | 'imported' | 'failed' | string;
@@ -36,11 +38,51 @@ type ImportRecord = {
 
 type Props = {
     imports: ImportRecord[];
+    jsonContract: JsonContract;
+    sources: ImportSource[];
     summary: {
         total: number;
         imported: number;
         validated: number;
         failed: number;
+    };
+};
+
+type JsonField = {
+    path: string;
+    type: string;
+    required: boolean | string;
+    description: string;
+};
+
+type JsonSection = {
+    title: string;
+    description: string;
+    fields: JsonField[];
+};
+
+type JsonContract = {
+    version: string;
+    sections: JsonSection[];
+    rules: string[];
+    example: Record<string, unknown>;
+};
+
+type ImportSource = {
+    key: string;
+    label: string;
+    path: string;
+    description: string;
+    status: string;
+};
+
+type SharedProps = {
+    flash?: {
+        status?: string | null;
+    };
+    errors?: {
+        json_file?: string;
+        source?: string;
     };
 };
 
@@ -50,8 +92,35 @@ const commands = [
     'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-demo.json',
 ];
 
-export default function SportsDataImports({ imports, summary }: Props) {
+export default function SportsDataImports({ imports, jsonContract, sources, summary }: Props) {
+    const { flash, errors } = usePage<SharedProps>().props;
+    const [uploadFile, setUploadFile] = useState<File | null>(null);
+    const [processingKey, setProcessingKey] = useState<string | null>(null);
     const latest = imports[0] ?? null;
+    const runSource = (source: ImportSource, mode: 'validate' | 'import') => {
+        const key = `${mode}:${source.key}`;
+        const endpoint = mode === 'validate' ? '/importacoes/validar' : '/importacoes/importar';
+
+        setProcessingKey(key);
+        router.post(endpoint, { source: source.key }, {
+            preserveScroll: true,
+            onFinish: () => setProcessingKey(null),
+        });
+    };
+    const runUpload = (mode: 'validate' | 'import') => {
+        if (! uploadFile) {
+            return;
+        }
+
+        const endpoint = mode === 'validate' ? '/importacoes/upload/validar' : '/importacoes/upload/importar';
+
+        setProcessingKey(`upload:${mode}`);
+        router.post(endpoint, { json_file: uploadFile }, {
+            forceFormData: true,
+            preserveScroll: true,
+            onFinish: () => setProcessingKey(null),
+        });
+    };
 
     return (
         <AppShell competitionName="Importacoes">
@@ -74,6 +143,117 @@ export default function SportsDataImports({ imports, summary }: Props) {
                     </div>
                 </div>
             </section>
+
+            {(flash?.status || errors?.source || errors?.json_file) && (
+                <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
+                    errors?.source || errors?.json_file
+                        ? 'border-red-300/30 bg-red-500/10 text-red-100'
+                        : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
+                }`}>
+                    {errors?.source ?? errors?.json_file ?? flash?.status}
+                </div>
+            )}
+
+            <div className="mb-6 grid gap-6 xl:grid-cols-[0.95fr_1.05fr]">
+                <Panel title="Enviar JSON" icon={UploadCloud}>
+                    <div className="p-5">
+                        <label className="block rounded-lg border border-dashed border-white/16 bg-white/5 p-5 transition hover:border-[#29c65f]/45" htmlFor="jsonFile">
+                            <span className="block text-sm font-black text-white">Arquivo JSON</span>
+                            <span className="mt-2 block text-sm font-semibold leading-6 text-white/54">
+                                Use um arquivo no mesmo formato das bases demo. O limite atual e 5 MB.
+                            </span>
+                            <input
+                                accept=".json,application/json"
+                                className="mt-4 block w-full rounded-md border border-white/10 bg-[#071018] px-3 py-3 text-sm font-semibold text-white file:mr-4 file:rounded-md file:border-0 file:bg-[#29c65f] file:px-4 file:py-2 file:text-sm file:font-black file:text-white"
+                                id="jsonFile"
+                                onChange={(event) => setUploadFile(event.target.files?.[0] ?? null)}
+                                type="file"
+                            />
+                        </label>
+                        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                            <span className="min-w-0 truncate text-sm font-semibold text-white/58">
+                                {uploadFile?.name ?? 'Nenhum arquivo selecionado'}
+                            </span>
+                            <div className="flex gap-2">
+                                <ActionButton
+                                    disabled={processingKey !== null || ! uploadFile}
+                                    label={processingKey === 'upload:validate' ? 'Validando' : 'Validar upload'}
+                                    onClick={() => runUpload('validate')}
+                                    tone="secondary"
+                                />
+                                <ActionButton
+                                    disabled={processingKey !== null || ! uploadFile}
+                                    label={processingKey === 'upload:import' ? 'Importando' : 'Importar upload'}
+                                    onClick={() => runUpload('import')}
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </Panel>
+
+                <Panel title="Fontes disponiveis" icon={FileJson}>
+                    <div className="grid gap-px bg-white/8">
+                        {sources.map((source) => (
+                            <div key={source.key} className="bg-[#111a24] p-5">
+                                <div className="flex flex-wrap items-start justify-between gap-4">
+                                    <div className="min-w-0">
+                                        <span className="inline-flex rounded-md bg-white/8 px-3 py-1 text-xs font-black uppercase text-white/48">
+                                            {source.status}
+                                        </span>
+                                        <h2 className="mt-3 text-lg font-black text-white">{source.label}</h2>
+                                        <p className="mt-2 text-sm font-semibold leading-6 text-white/56">{source.description}</p>
+                                        <code className="mt-4 block truncate rounded-md bg-[#071018] px-3 py-2 text-xs font-semibold text-white/54">
+                                            {source.path}
+                                        </code>
+                                    </div>
+                                    <div className="flex shrink-0 gap-2">
+                                        <ActionButton
+                                            disabled={processingKey !== null}
+                                            label={processingKey === `validate:${source.key}` ? 'Validando' : 'Validar'}
+                                            onClick={() => runSource(source, 'validate')}
+                                            tone="secondary"
+                                        />
+                                        <ActionButton
+                                            disabled={processingKey !== null}
+                                            label={processingKey === `import:${source.key}` ? 'Importando' : 'Importar'}
+                                            onClick={() => runSource(source, 'import')}
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </Panel>
+            </div>
+
+            <Panel title={`Contrato JSON v${jsonContract.version}`} icon={FileCode2} className="mb-6">
+                <div className="grid gap-6 p-5 xl:grid-cols-[1fr_360px]">
+                    <div className="space-y-5">
+                        {jsonContract.sections.map((section) => (
+                            <ContractSection key={section.title} section={section} />
+                        ))}
+                    </div>
+                    <div className="space-y-5">
+                        <div className="rounded-lg border border-white/10 bg-white/5 p-5">
+                            <h3 className="text-base font-black text-white">Regras de validacao</h3>
+                            <ul className="mt-4 space-y-3 text-sm font-semibold leading-6 text-white/60">
+                                {jsonContract.rules.map((rule) => (
+                                    <li key={rule} className="flex gap-3">
+                                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#29c65f]" aria-hidden="true" />
+                                        <span>{rule}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                        <div className="rounded-lg border border-white/10 bg-white/5 p-5">
+                            <h3 className="text-base font-black text-white">Exemplo minimo</h3>
+                            <pre className="mt-4 max-h-[520px] overflow-auto rounded-md bg-[#071018] p-4 text-xs font-semibold leading-5 text-white/68">
+                                {JSON.stringify(jsonContract.example, null, 2)}
+                            </pre>
+                        </div>
+                    </div>
+                </div>
+            </Panel>
 
             <div className="grid gap-6 xl:grid-cols-[1fr_380px]">
                 <Panel title="Ultimas execucoes" icon={FileJson}>
@@ -207,23 +387,101 @@ function Metric({ icon: Icon, label, value }: { icon: LucideIcon; label: string;
     );
 }
 
+function ContractSection({ section }: { section: JsonSection }) {
+    return (
+        <div className="overflow-hidden rounded-lg border border-white/10 bg-white/5">
+            <header className="border-b border-white/8 px-5 py-4">
+                <h3 className="text-base font-black text-white">{section.title}</h3>
+                <p className="mt-2 text-sm font-semibold leading-6 text-white/54">{section.description}</p>
+            </header>
+            <div className="overflow-x-auto">
+                <table className="min-w-[720px] w-full text-left text-sm">
+                    <thead className="border-b border-white/8 text-xs uppercase text-white/38">
+                        <tr>
+                            <th className="px-5 py-3 font-black">Campo</th>
+                            <th className="px-5 py-3 font-black">Tipo</th>
+                            <th className="px-5 py-3 font-black">Obrigatorio</th>
+                            <th className="px-5 py-3 font-black">Descricao</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-white/8">
+                        {section.fields.map((field) => (
+                            <tr key={`${section.title}-${field.path}`}>
+                                <td className="px-5 py-3 align-top">
+                                    <code className="rounded bg-[#071018] px-2 py-1 text-xs font-bold text-[#9df6b7]">{field.path}</code>
+                                </td>
+                                <td className="px-5 py-3 align-top font-semibold text-white/66">{field.type}</td>
+                                <td className="px-5 py-3 align-top">
+                                    <RequiredBadge value={field.required} />
+                                </td>
+                                <td className="px-5 py-3 align-top font-semibold leading-6 text-white/58">{field.description}</td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    );
+}
+
+function RequiredBadge({ value }: { value: boolean | string }) {
+    if (value === true) {
+        return <span className="rounded-md bg-[#29c65f]/14 px-2 py-1 text-xs font-black text-[#9df6b7]">Sim</span>;
+    }
+
+    if (typeof value === 'string') {
+        return <span className="rounded-md bg-amber-400/12 px-2 py-1 text-xs font-black text-amber-100">{value}</span>;
+    }
+
+    return <span className="rounded-md bg-white/8 px-2 py-1 text-xs font-black text-white/48">Nao</span>;
+}
+
 function Panel({
     title,
     icon: Icon,
     children,
+    className = '',
 }: {
     title: string;
     icon: LucideIcon;
     children: ReactNode;
+    className?: string;
 }) {
     return (
-        <section className="overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10">
+        <section className={`overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10 ${className}`}>
             <header className="flex min-h-[58px] items-center gap-3 border-b border-white/9 px-5">
                 <Icon className="h-5 w-5 text-[#29c65f]" />
                 <h2 className="text-base font-black text-white">{title}</h2>
             </header>
             {children}
         </section>
+    );
+}
+
+function ActionButton({
+    disabled,
+    label,
+    onClick,
+    tone = 'primary',
+}: {
+    disabled: boolean;
+    label: string;
+    onClick: () => void;
+    tone?: 'primary' | 'secondary';
+}) {
+    const className = tone === 'primary'
+        ? 'bg-[#29c65f] text-white hover:bg-[#24b655]'
+        : 'border border-white/10 bg-white/5 text-white hover:bg-white/10';
+
+    return (
+        <button
+            className={`h-10 rounded-md px-4 text-sm font-black transition disabled:cursor-not-allowed disabled:opacity-55 ${className}`}
+            disabled={disabled}
+            onClick={onClick}
+            type="button"
+        >
+            {label}
+        </button>
     );
 }
 

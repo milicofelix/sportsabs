@@ -14,6 +14,9 @@ class HandleInertiaRequests extends Middleware
         return [
             ...parent::share($request),
             'appName' => config('app.name', 'Sports ABS'),
+            'flash' => [
+                'status' => $request->session()->get('status'),
+            ],
         ];
     }
 }
