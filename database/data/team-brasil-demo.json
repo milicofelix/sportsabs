@@ -1,0 +1,21 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "team": {
+    "name": "Brasil",
+    "slug": "brasil",
+    "short_name": "BRA",
+    "country_code": "BRA",
+    "flag": "🇧🇷",
+    "group": "Grupo C",
+    "primary_color": "#1fbf55",
+    "secondary_color": "#f6c945",
+    "source": "Manual Arena ABS",
+    "players": [
+      {"name": "Alisson", "position": "Goleiros", "shirt_number": 1},
+      {"name": "Marquinhos", "position": "Defensores", "shirt_number": 4},
+      {"name": "Bruno Guimaraes", "position": "Meias", "shirt_number": 8},
+      {"name": "Rodrygo", "position": "Atacantes", "shirt_number": 10},
+      {"name": "Vinicius Jr", "position": "Atacantes", "shirt_number": 7}
+    ]
+  }
+}

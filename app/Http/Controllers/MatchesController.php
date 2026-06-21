@@ -4,7 +4,9 @@ namespace App\Http\Controllers;
 
 use App\Models\Competition;
 use App\Models\GameMatch;
+use App\Services\MatchResultUpdater;
 use App\Support\MatchPayload;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Inertia\Response;
@@ -44,5 +46,27 @@ class MatchesController extends Controller
                 ->all(),
             'matches' => $matches,
         ]);
+    }
+
+    public function update(Request $request, GameMatch $match, MatchResultUpdater $matchResultUpdater): RedirectResponse
+    {
+        $validated = $request->validate([
+            'home_score' => ['nullable', 'integer', 'min:0', 'max:99', 'required_with:away_score'],
+            'away_score' => ['nullable', 'integer', 'min:0', 'max:99', 'required_with:home_score'],
+        ]);
+
+        try {
+            $matchResultUpdater->update(
+                $match,
+                array_key_exists('home_score', $validated) ? $validated['home_score'] : null,
+                array_key_exists('away_score', $validated) ? $validated['away_score'] : null,
+            );
+        } catch (\InvalidArgumentException $exception) {
+            return back()->withErrors([
+                'score' => $exception->getMessage(),
+            ]);
+        }
+
+        return back()->with('status', 'Placar atualizado.');
     }
 }

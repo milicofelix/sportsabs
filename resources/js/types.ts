@@ -28,6 +28,7 @@ export type StandingRow = {
     goals_for: number;
     goals_against: number;
     goal_difference: number;
+    fair_play_points?: number | null;
     points: number;
 };
 

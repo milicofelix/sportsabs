@@ -1,5 +1,6 @@
-import { Head, Link } from '@inertiajs/react';
-import { CalendarDays, CheckCircle2, Clock3, Trophy } from 'lucide-react';
+import { Head, Link, router, usePage } from '@inertiajs/react';
+import { CalendarDays, CheckCircle2, Clock3, Save, Trophy } from 'lucide-react';
+import { useState } from 'react';
 import { AppShell } from '../Components/AppShell';
 import { TeamAvatar } from '../Components/TeamAvatar';
 import type { MatchSummary, TeamSummary } from '../types';
@@ -23,6 +24,15 @@ type Props = {
     matches: MatchWithCompetition[];
 };
 
+type SharedProps = {
+    flash?: {
+        status?: string | null;
+    };
+    errors?: {
+        score?: string;
+    };
+};
+
 const statusFilters = [
     { label: 'Todos', value: '' },
     { label: 'Proximos', value: 'scheduled' },
@@ -30,6 +40,7 @@ const statusFilters = [
 ];
 
 export default function Matches({ filters, competitions, matches }: Props) {
+    const { errors, flash } = usePage<SharedProps>().props;
     const scheduledCount = matches.filter((match) => match.status === 'scheduled').length;
     const finishedCount = matches.filter((match) => match.status === 'finished').length;
     const groupedMatches = groupByDate(matches);
@@ -55,6 +66,14 @@ export default function Matches({ filters, competitions, matches }: Props) {
                     </div>
                 </div>
             </section>
+
+            {(flash?.status || errors?.score) && (
+                <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
+                    errors?.score ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
+                }`}>
+                    {errors?.score ?? flash?.status}
+                </div>
+            )}
 
             <section className="mb-6 grid gap-4 xl:grid-cols-[1fr_auto]">
                 <div className="flex gap-3 overflow-x-auto pb-1">
@@ -114,25 +133,87 @@ export default function Matches({ filters, competitions, matches }: Props) {
 
 function MatchListRow({ match }: { match: MatchWithCompetition }) {
     const isFinished = match.status === 'finished';
+    const [homeScore, setHomeScore] = useState(match.home_score ?? '');
+    const [awayScore, setAwayScore] = useState(match.away_score ?? '');
+
+    const save = () => {
+        router.post(`/jogos/${match.slug}/placar`, {
+            home_score: homeScore === '' ? null : Number(homeScore),
+            away_score: awayScore === '' ? null : Number(awayScore),
+        }, {
+            preserveScroll: true,
+        });
+    };
 
     return (
-        <Link
-            href={`/jogos/${match.slug}`}
-            className="grid grid-cols-[130px_1fr_auto_1fr_170px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-lg:grid-cols-[1fr_auto_1fr] max-lg:[&_.match-meta]:hidden"
-        >
+        <div className="grid grid-cols-[130px_1fr_190px_1fr_170px_120px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-xl:grid-cols-[1fr_190px_1fr_110px] max-xl:[&_.match-meta]:hidden">
             <div className="match-meta text-white/54">
                 <span>{formatTime(match.starts_at)}</span>
             </div>
             <TeamInline team={match.home_team} align="right" />
-            <span className={`min-w-20 rounded-md px-3 py-2 text-center font-black ${isFinished ? 'bg-[#29c65f]/62' : 'bg-white/8 text-white/62'}`}>
-                {isFinished ? `${match.home_score} - ${match.away_score}` : 'x'}
-            </span>
+            <ScoreEditor
+                awayScore={awayScore}
+                homeScore={homeScore}
+                isFinished={isFinished}
+                setAwayScore={setAwayScore}
+                setHomeScore={setHomeScore}
+            />
             <TeamInline team={match.away_team} />
             <div className="match-meta text-right">
                 <span className="block font-semibold text-white/72">{match.competition.name}</span>
                 {match.venue && <span className="mt-1 block text-xs text-white/42">{match.venue}</span>}
             </div>
-        </Link>
+            <div className="flex items-center justify-end gap-2">
+                <button
+                    className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
+                    onClick={save}
+                    type="button"
+                >
+                    <Save className="h-4 w-4" />
+                    Salvar
+                </button>
+                <Link className="rounded-md border border-white/10 px-3 py-2 text-xs font-black text-white/62 transition hover:text-white" href={`/jogos/${match.slug}`}>
+                    Ver
+                </Link>
+            </div>
+        </div>
+    );
+}
+
+function ScoreEditor({
+    awayScore,
+    homeScore,
+    isFinished,
+    setAwayScore,
+    setHomeScore,
+}: {
+    awayScore: number | string;
+    homeScore: number | string;
+    isFinished: boolean;
+    setAwayScore: (value: string) => void;
+    setHomeScore: (value: string) => void;
+}) {
+    return (
+        <div className={`grid grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-md px-2 py-1 ${
+            isFinished ? 'bg-[#29c65f]/18 ring-1 ring-[#29c65f]/30' : 'bg-white/8 ring-1 ring-white/10'
+        }`}>
+            <ScoreInput value={homeScore} onChange={setHomeScore} />
+            <span className="text-xs font-black text-white/58">x</span>
+            <ScoreInput value={awayScore} onChange={setAwayScore} />
+        </div>
+    );
+}
+
+function ScoreInput({ onChange, value }: { onChange: (value: string) => void; value: number | string }) {
+    return (
+        <input
+            className="h-8 w-full rounded-md border border-white/10 bg-[#07111a] text-center text-sm font-black text-white outline-none transition focus:border-[#29c65f]"
+            min={0}
+            onChange={(event) => onChange(event.target.value)}
+            placeholder="-"
+            type="number"
+            value={value}
+        />
     );
 }
 

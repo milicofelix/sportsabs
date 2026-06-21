@@ -11,6 +11,35 @@ class StandingsCalculator
     public function forCompetition(Competition $competition): Collection
     {
         $teams = $competition->teams()->orderBy('group_name')->orderBy('name')->get();
+
+        if ($teams->contains(fn ($team) => is_array($team->metadata) && isset($team->metadata['standing']))) {
+            return $teams
+                ->map(fn ($team) => [
+                    'team' => $team,
+                    'played' => $team->metadata['standing']['played'] ?? 0,
+                    'wins' => $team->metadata['standing']['wins'] ?? 0,
+                    'draws' => $team->metadata['standing']['draws'] ?? 0,
+                    'losses' => $team->metadata['standing']['losses'] ?? 0,
+                    'goals_for' => $team->metadata['standing']['goals_for'] ?? 0,
+                    'goals_against' => $team->metadata['standing']['goals_against'] ?? 0,
+                    'goal_difference' => $team->metadata['standing']['goal_difference'] ?? 0,
+                    'fair_play_points' => $team->metadata['standing']['fair_play_points'] ?? null,
+                    'points' => $team->metadata['standing']['points'] ?? 0,
+                    'manual_position' => $team->metadata['standing']['position'] ?? null,
+                ])
+                ->sortBy([
+                    ['team.group_name', 'asc'],
+                    ['points', 'desc'],
+                    ['goal_difference', 'desc'],
+                    ['goals_for', 'desc'],
+                    ['fair_play_points', 'desc'],
+                    ['manual_position', 'asc'],
+                    ['team.name', 'asc'],
+                ])
+                ->values()
+                ->groupBy(fn (array $row) => $row['team']->group_name ?: 'Geral');
+        }
+
         $matches = $competition->matches()
             ->where('status', 'finished')
             ->with(['homeTeam', 'awayTeam'])
@@ -25,6 +54,7 @@ class StandingsCalculator
             'goals_for' => 0,
             'goals_against' => 0,
             'goal_difference' => 0,
+            'fair_play_points' => null,
             'points' => 0,
         ]])->all();
 

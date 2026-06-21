@@ -1,0 +1,1907 @@
+{
+  "competition": {
+    "name": "Copa do Mundo 2026 - Snapshot FIFA",
+    "slug": "copa-do-mundo-2026-fifa-snapshot",
+    "sport": "football",
+    "season": "2026",
+    "country": "Canada, Estados Unidos e Mexico",
+    "starts_on": "2026-06-11",
+    "ends_on": "2026-07-19",
+    "source": "FIFA pasted team snapshot provided by user",
+    "source_file": "pasted-text.txt",
+    "source_captured_at": "2026-06-20",
+    "note": "Arquivo montado a partir do texto anexado da FIFA. Nao inclui elencos, eventos detalhados ou estatisticas nao presentes no anexo."
+  },
+  "teams": [
+    {
+      "name": "México",
+      "slug": "mexico",
+      "short_name": "MEX",
+      "country_code": "MEX",
+      "flag": "🇲🇽",
+      "group": "Grupo A",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 2,
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 3,
+        "goals_against": 0,
+        "goal_difference": 3,
+        "fair_play_points": -5,
+        "points": 6,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "República da Coreia",
+      "slug": "republica-da-coreia",
+      "short_name": "KOR",
+      "country_code": "KOR",
+      "flag": "🇰🇷",
+      "group": "Grupo A",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": -3,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Tchéquia",
+      "slug": "tchequia",
+      "short_name": "CZE",
+      "country_code": "CZE",
+      "flag": "🇨🇿",
+      "group": "Grupo A",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 3,
+        "goal_difference": -1,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "África do Sul",
+      "slug": "africa-do-sul",
+      "short_name": "RSA",
+      "country_code": "RSA",
+      "flag": "🇿🇦",
+      "group": "Grupo A",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 3,
+        "goal_difference": -2,
+        "fair_play_points": -12,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Canadá",
+      "slug": "canada",
+      "short_name": "CAN",
+      "country_code": "CAN",
+      "flag": "🇨🇦",
+      "group": "Grupo B",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 7,
+        "goals_against": 1,
+        "goal_difference": 6,
+        "fair_play_points": -3,
+        "points": 4,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Suíça",
+      "slug": "suica",
+      "short_name": "SUI",
+      "country_code": "SUI",
+      "flag": "🇨🇭",
+      "group": "Grupo B",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 5,
+        "goals_against": 2,
+        "goal_difference": 3,
+        "fair_play_points": -2,
+        "points": 4,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Bósnia e Herzegovina",
+      "slug": "bosnia-e-herzegovina",
+      "short_name": "BIH",
+      "country_code": "BIH",
+      "flag": "🇧🇦",
+      "group": "Grupo B",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 5,
+        "goal_difference": -3,
+        "fair_play_points": -9,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Catar",
+      "slug": "catar",
+      "short_name": "QAT",
+      "country_code": "QAT",
+      "flag": "🇶🇦",
+      "group": "Grupo B",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 2,
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 7,
+        "goal_difference": -6,
+        "fair_play_points": -11,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Marrocos",
+      "slug": "marrocos",
+      "short_name": "MAR",
+      "country_code": "MAR",
+      "flag": "🇲🇦",
+      "group": "Grupo C",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 2,
+        "goals_against": 1,
+        "goal_difference": 1,
+        "fair_play_points": -1,
+        "points": 4,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Brasil",
+      "slug": "brasil",
+      "short_name": "BRA",
+      "country_code": "BRA",
+      "flag": "🇧🇷",
+      "group": "Grupo C",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 2,
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 4,
+        "goals_against": 1,
+        "goal_difference": 3,
+        "fair_play_points": -3,
+        "points": 4,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Escócia",
+      "slug": "escocia",
+      "short_name": "SCO",
+      "country_code": "SCO",
+      "flag": "🏴",
+      "group": "Grupo C",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -4,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Haiti",
+      "slug": "haiti",
+      "short_name": "HAI",
+      "country_code": "HAI",
+      "flag": "🇭🇹",
+      "group": "Grupo C",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 0,
+        "goals_against": 4,
+        "goal_difference": -4,
+        "fair_play_points": -4,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "EUA",
+      "slug": "eua",
+      "short_name": "USA",
+      "country_code": "USA",
+      "flag": "🇺🇸",
+      "group": "Grupo D",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 2,
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 6,
+        "goals_against": 1,
+        "goal_difference": 5,
+        "fair_play_points": -4,
+        "points": 6,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Austrália",
+      "slug": "australia",
+      "short_name": "AUS",
+      "country_code": "AUS",
+      "flag": "🇦🇺",
+      "group": "Grupo D",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": -4,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Turquia",
+      "slug": "turquia",
+      "short_name": "TUR",
+      "country_code": "TUR",
+      "flag": "🇹🇷",
+      "group": "Grupo D",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 2,
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "goals_for": 0,
+        "goals_against": 3,
+        "goal_difference": -3,
+        "fair_play_points": -1,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Paraguai",
+      "slug": "paraguai",
+      "short_name": "PAR",
+      "country_code": "PAR",
+      "flag": "🇵🇾",
+      "group": "Grupo D",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 2,
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 4,
+        "goal_difference": -2,
+        "fair_play_points": -11,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Alemanha",
+      "slug": "alemanha",
+      "short_name": "GER",
+      "country_code": "GER",
+      "flag": "🇩🇪",
+      "group": "Grupo E",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 7,
+        "goals_against": 1,
+        "goal_difference": 6,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Costa do Marfim",
+      "slug": "costa-do-marfim",
+      "short_name": "CIV",
+      "country_code": "CIV",
+      "flag": "🇨🇮",
+      "group": "Grupo E",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 0,
+        "goal_difference": 1,
+        "fair_play_points": -3,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Equador",
+      "slug": "equador",
+      "short_name": "ECU",
+      "country_code": "ECU",
+      "flag": "🇪🇨",
+      "group": "Grupo E",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 0,
+        "goals_against": 1,
+        "goal_difference": -1,
+        "fair_play_points": -1,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Curaçau",
+      "slug": "curacau",
+      "short_name": "CUW",
+      "country_code": "CUW",
+      "flag": "🇨🇼",
+      "group": "Grupo E",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 7,
+        "goal_difference": -6,
+        "fair_play_points": 0,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Suécia",
+      "slug": "suecia",
+      "short_name": "SWE",
+      "country_code": "SWE",
+      "flag": "🇸🇪",
+      "group": "Grupo F",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 5,
+        "goals_against": 1,
+        "goal_difference": 4,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Japão",
+      "slug": "japao",
+      "short_name": "JPN",
+      "country_code": "JPN",
+      "flag": "🇯🇵",
+      "group": "Grupo F",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": 0,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Holanda",
+      "slug": "holanda",
+      "short_name": "NED",
+      "country_code": "NED",
+      "flag": "🇳🇱",
+      "group": "Grupo F",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": -3,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Tunísia",
+      "slug": "tunisia",
+      "short_name": "TUN",
+      "country_code": "TUN",
+      "flag": "🇹🇳",
+      "group": "Grupo F",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 5,
+        "goal_difference": -4,
+        "fair_play_points": -1,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Nova Zelândia",
+      "slug": "nova-zelandia",
+      "short_name": "NZL",
+      "country_code": "NZL",
+      "flag": "🇳🇿",
+      "group": "Grupo G",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": 0,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "RI do Irã",
+      "slug": "ri-do-ira",
+      "short_name": "IRN",
+      "country_code": "IRN",
+      "flag": "🇮🇷",
+      "group": "Grupo G",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 2,
+        "goals_against": 2,
+        "goal_difference": 0,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Bélgica",
+      "slug": "belgica",
+      "short_name": "BEL",
+      "country_code": "BEL",
+      "flag": "🇧🇪",
+      "group": "Grupo G",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -2,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Egito",
+      "slug": "egito",
+      "short_name": "EGY",
+      "country_code": "EGY",
+      "flag": "🇪🇬",
+      "group": "Grupo G",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -2,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Uruguai",
+      "slug": "uruguai",
+      "short_name": "URU",
+      "country_code": "URU",
+      "flag": "🇺🇾",
+      "group": "Grupo H",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": 0,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Arábia Saudita",
+      "slug": "arabia-saudita",
+      "short_name": "KSA",
+      "country_code": "KSA",
+      "flag": "🇸🇦",
+      "group": "Grupo H",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Espanha",
+      "slug": "espanha",
+      "short_name": "ESP",
+      "country_code": "ESP",
+      "flag": "🇪🇸",
+      "group": "Grupo H",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 0,
+        "goals_against": 0,
+        "goal_difference": 0,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Cabo Verde",
+      "slug": "cabo-verde",
+      "short_name": "CPV",
+      "country_code": "CPV",
+      "flag": "🇨🇻",
+      "group": "Grupo H",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 0,
+        "goals_against": 0,
+        "goal_difference": 0,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Noruega",
+      "slug": "noruega",
+      "short_name": "NOR",
+      "country_code": "NOR",
+      "flag": "🇳🇴",
+      "group": "Grupo I",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 4,
+        "goals_against": 1,
+        "goal_difference": 3,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "França",
+      "slug": "franca",
+      "short_name": "FRA",
+      "country_code": "FRA",
+      "flag": "🇫🇷",
+      "group": "Grupo I",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 3,
+        "goals_against": 1,
+        "goal_difference": 2,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Senegal",
+      "slug": "senegal",
+      "short_name": "SEN",
+      "country_code": "SEN",
+      "flag": "🇸🇳",
+      "group": "Grupo I",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 3,
+        "goal_difference": -2,
+        "fair_play_points": 0,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Iraque",
+      "slug": "iraque",
+      "short_name": "IRQ",
+      "country_code": "IRQ",
+      "flag": "🇮🇶",
+      "group": "Grupo I",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 4,
+        "goal_difference": -3,
+        "fair_play_points": -1,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "short_name": "ARG",
+      "country_code": "ARG",
+      "flag": "🇦🇷",
+      "group": "Grupo J",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 3,
+        "goals_against": 0,
+        "goal_difference": 3,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Áustria",
+      "slug": "austria",
+      "short_name": "AUT",
+      "country_code": "AUT",
+      "flag": "🇦🇹",
+      "group": "Grupo J",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 3,
+        "goals_against": 1,
+        "goal_difference": 2,
+        "fair_play_points": -1,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Jordânia",
+      "slug": "jordania",
+      "short_name": "JOR",
+      "country_code": "JOR",
+      "flag": "🇯🇴",
+      "group": "Grupo J",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 3,
+        "goal_difference": -2,
+        "fair_play_points": 0,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Argélia",
+      "slug": "argelia",
+      "short_name": "ALG",
+      "country_code": "ALG",
+      "flag": "🇩🇿",
+      "group": "Grupo J",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 0,
+        "goals_against": 3,
+        "goal_difference": -3,
+        "fair_play_points": 0,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Colômbia",
+      "slug": "colombia",
+      "short_name": "COL",
+      "country_code": "COL",
+      "flag": "🇨🇴",
+      "group": "Grupo K",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 3,
+        "goals_against": 1,
+        "goal_difference": 2,
+        "fair_play_points": -1,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "RD do Congo",
+      "slug": "rd-do-congo",
+      "short_name": "COD",
+      "country_code": "COD",
+      "flag": "🇨🇩",
+      "group": "Grupo K",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -1,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "short_name": "POR",
+      "country_code": "POR",
+      "flag": "🇵🇹",
+      "group": "Grupo K",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 1,
+        "goal_difference": 0,
+        "fair_play_points": -3,
+        "points": 1,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Uzbequistão",
+      "slug": "uzbequistao",
+      "short_name": "UZB",
+      "country_code": "UZB",
+      "flag": "🇺🇿",
+      "group": "Grupo K",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 1,
+        "goals_against": 3,
+        "goal_difference": -2,
+        "fair_play_points": -1,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Inglaterra",
+      "slug": "inglaterra",
+      "short_name": "ENG",
+      "country_code": "ENG",
+      "flag": "🏴",
+      "group": "Grupo L",
+      "fifa_position": 1,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 1,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 4,
+        "goals_against": 2,
+        "goal_difference": 2,
+        "fair_play_points": 0,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Gana",
+      "slug": "gana",
+      "short_name": "GHA",
+      "country_code": "GHA",
+      "flag": "🇬🇭",
+      "group": "Grupo L",
+      "fifa_position": 2,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 2,
+        "played": 1,
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "goals_for": 1,
+        "goals_against": 0,
+        "goal_difference": 1,
+        "fair_play_points": -1,
+        "points": 3,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Panamá",
+      "slug": "panama",
+      "short_name": "PAN",
+      "country_code": "PAN",
+      "flag": "🇵🇦",
+      "group": "Grupo L",
+      "fifa_position": 3,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 3,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 0,
+        "goals_against": 1,
+        "goal_difference": -1,
+        "fair_play_points": -2,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    },
+    {
+      "name": "Croácia",
+      "slug": "croacia",
+      "short_name": "CRO",
+      "country_code": "CRO",
+      "flag": "🇭🇷",
+      "group": "Grupo L",
+      "fifa_position": 4,
+      "source": "FIFA pasted team snapshot 2026-06-20",
+      "standing": {
+        "position": 4,
+        "played": 1,
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "goals_for": 2,
+        "goals_against": 4,
+        "goal_difference": -2,
+        "fair_play_points": 0,
+        "points": 0,
+        "source": "FIFA standings pasted by user 2026-06-20"
+      }
+    }
+  ],
+  "matches": [
+    {
+      "home_team": "eua",
+      "away_team": "paraguai",
+      "slug": "eua-paraguai-2026-06-12",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-12 00:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "australia",
+      "away_team": "turquia",
+      "slug": "australia-turquia-2026-06-13",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-13 00:00:00",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "brasil",
+      "away_team": "marrocos",
+      "slug": "brasil-marrocos-2026-06-13",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-13 00:00:00",
+      "venue": "New York New Jersey Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "haiti",
+      "away_team": "escocia",
+      "slug": "haiti-escocia-2026-06-13",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-13 00:00:00",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "alemanha",
+      "away_team": "curacau",
+      "slug": "alemanha-curacau-2026-06-14",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-14 00:00:00",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 7,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "costa-do-marfim",
+      "away_team": "equador",
+      "slug": "costa-do-marfim-equador-2026-06-14",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-14 00:00:00",
+      "venue": "Philadelphia Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "holanda",
+      "away_team": "japao",
+      "slug": "holanda-japao-2026-06-14",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-14 00:00:00",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "home_team": "suecia",
+      "away_team": "tunisia",
+      "slug": "suecia-tunisia-2026-06-14",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-14 00:00:00",
+      "venue": "Estadio Monterrey",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 5,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "arabia-saudita",
+      "away_team": "uruguai",
+      "slug": "arabia-saudita-uruguai-2026-06-15",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-15 00:00:00",
+      "venue": "Miami Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "belgica",
+      "away_team": "egito",
+      "slug": "belgica-egito-2026-06-15",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-15 00:00:00",
+      "venue": "Seattle Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "espanha",
+      "away_team": "cabo-verde",
+      "slug": "espanha-cabo-verde-2026-06-15",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-15 00:00:00",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "ri-do-ira",
+      "away_team": "nova-zelandia",
+      "slug": "ri-do-ira-nova-zelandia-2026-06-15",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-15 00:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "home_team": "argentina",
+      "away_team": "argelia",
+      "slug": "argentina-argelia-2026-06-16",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-16 00:00:00",
+      "venue": "Kansas City Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "austria",
+      "away_team": "jordania",
+      "slug": "austria-jordania-2026-06-16",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-16 00:00:00",
+      "venue": "San Francisco Bay Area Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 3,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "franca",
+      "away_team": "senegal",
+      "slug": "franca-senegal-2026-06-16",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-16 00:00:00",
+      "venue": "New York New Jersey Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 3,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "iraque",
+      "away_team": "noruega",
+      "slug": "iraque-noruega-2026-06-16",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-16 00:00:00",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 4
+      }
+    },
+    {
+      "home_team": "gana",
+      "away_team": "panama",
+      "slug": "gana-panama-2026-06-17",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-17 00:00:00",
+      "venue": "Toronto Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "inglaterra",
+      "away_team": "croacia",
+      "slug": "inglaterra-croacia-2026-06-17",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-17 00:00:00",
+      "venue": "Dallas Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 4,
+        "away": 2
+      }
+    },
+    {
+      "home_team": "portugal",
+      "away_team": "rd-do-congo",
+      "slug": "portugal-rd-do-congo-2026-06-17",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-17 00:00:00",
+      "venue": "Houston Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "uzbequistao",
+      "away_team": "colombia",
+      "slug": "uzbequistao-colombia-2026-06-17",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-17 00:00:00",
+      "venue": "Mexico City Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 3
+      }
+    },
+    {
+      "home_team": "canada",
+      "away_team": "catar",
+      "slug": "canada-catar-2026-06-18",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-18 00:00:00",
+      "venue": "BC Place Vancouver",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 6,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "mexico",
+      "away_team": "republica-da-coreia",
+      "slug": "mexico-republica-da-coreia-2026-06-18",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-18 00:00:00",
+      "venue": "Estadio Guadalajara",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "suica",
+      "away_team": "bosnia-e-herzegovina",
+      "slug": "suica-bosnia-e-herzegovina-2026-06-18",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-18 00:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "tchequia",
+      "away_team": "africa-do-sul",
+      "slug": "tchequia-africa-do-sul-2026-06-18",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-18 00:00:00",
+      "venue": "Atlanta Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "brasil",
+      "away_team": "haiti",
+      "slug": "brasil-haiti-2026-06-19",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-19 00:00:00",
+      "venue": "Philadelphia Stadium",
+      "status": "live",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "escocia",
+      "away_team": "marrocos",
+      "slug": "escocia-marrocos-2026-06-19",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-19 00:00:00",
+      "venue": "Boston Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "home_team": "eua",
+      "away_team": "australia",
+      "slug": "eua-australia-2026-06-19",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-19 00:00:00",
+      "venue": "Seattle Stadium",
+      "status": "finished",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      },
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "home_team": "alemanha",
+      "away_team": "costa-do-marfim",
+      "slug": "alemanha-costa-do-marfim-2026-06-20",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-20 00:00:00",
+      "venue": "Toronto Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "equador",
+      "away_team": "curacau",
+      "slug": "equador-curacau-2026-06-20",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-20 00:00:00",
+      "venue": "Kansas City Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "holanda",
+      "away_team": "suecia",
+      "slug": "holanda-suecia-2026-06-20",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-20 00:00:00",
+      "venue": "Houston Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "turquia",
+      "away_team": "paraguai",
+      "slug": "turquia-paraguai-2026-06-20",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-20 00:00:00",
+      "venue": "San Francisco Bay Area Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "belgica",
+      "away_team": "ri-do-ira",
+      "slug": "belgica-ri-do-ira-2026-06-21",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-21 00:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "espanha",
+      "away_team": "arabia-saudita",
+      "slug": "espanha-arabia-saudita-2026-06-21",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-21 00:00:00",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "nova-zelandia",
+      "away_team": "egito",
+      "slug": "nova-zelandia-egito-2026-06-21",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-21 00:00:00",
+      "venue": "BC Place Vancouver",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "tunisia",
+      "away_team": "japao",
+      "slug": "tunisia-japao-2026-06-21",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-21 00:00:00",
+      "venue": "Estadio Monterrey",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "uruguai",
+      "away_team": "cabo-verde",
+      "slug": "uruguai-cabo-verde-2026-06-21",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-21 00:00:00",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "argentina",
+      "away_team": "austria",
+      "slug": "argentina-austria-2026-06-22",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-22 00:00:00",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "franca",
+      "away_team": "iraque",
+      "slug": "franca-iraque-2026-06-22",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-22 00:00:00",
+      "venue": "Philadelphia Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "noruega",
+      "away_team": "senegal",
+      "slug": "noruega-senegal-2026-06-22",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-22 00:00:00",
+      "venue": "New York New Jersey Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "colombia",
+      "away_team": "rd-do-congo",
+      "slug": "colombia-rd-do-congo-2026-06-23",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-23 00:00:00",
+      "venue": "Estadio Guadalajara",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "inglaterra",
+      "away_team": "gana",
+      "slug": "inglaterra-gana-2026-06-23",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-23 00:00:00",
+      "venue": "Boston Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "jordania",
+      "away_team": "argelia",
+      "slug": "jordania-argelia-2026-06-23",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-23 00:00:00",
+      "venue": "San Francisco Bay Area Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "panama",
+      "away_team": "croacia",
+      "slug": "panama-croacia-2026-06-23",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-23 00:00:00",
+      "venue": "Toronto Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "portugal",
+      "away_team": "uzbequistao",
+      "slug": "portugal-uzbequistao-2026-06-23",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-23 00:00:00",
+      "venue": "Houston Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "africa-do-sul",
+      "away_team": "republica-da-coreia",
+      "slug": "africa-do-sul-republica-da-coreia-2026-06-24",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Estadio Monterrey",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "bosnia-e-herzegovina",
+      "away_team": "catar",
+      "slug": "bosnia-e-herzegovina-catar-2026-06-24",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Seattle Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "escocia",
+      "away_team": "brasil",
+      "slug": "escocia-brasil-2026-06-24",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Miami Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "marrocos",
+      "away_team": "haiti",
+      "slug": "marrocos-haiti-2026-06-24",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Atlanta Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "suica",
+      "away_team": "canada",
+      "slug": "suica-canada-2026-06-24",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "BC Place Vancouver",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "tchequia",
+      "away_team": "mexico",
+      "slug": "tchequia-mexico-2026-06-24",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Mexico City Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "paraguai",
+      "away_team": "australia",
+      "slug": "paraguai-australia-2026-06-25",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-25 00:00:00",
+      "venue": "San Francisco Bay Area Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    },
+    {
+      "home_team": "turquia",
+      "away_team": "eua",
+      "slug": "turquia-eua-2026-06-25",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-25 00:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "metadata": {
+        "source": "FIFA pasted team snapshot 2026-06-20"
+      }
+    }
+  ]
+}

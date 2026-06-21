@@ -82,7 +82,9 @@ type SharedProps = {
     };
     errors?: {
         json_file?: string;
+        match_json_file?: string;
         source?: string;
+        team_json_file?: string;
     };
 };
 
@@ -94,6 +96,8 @@ const commands = [
 
 export default function SportsDataImports({ imports, jsonContract, sources, summary }: Props) {
     const { flash, errors } = usePage<SharedProps>().props;
+    const [matchUploadFile, setMatchUploadFile] = useState<File | null>(null);
+    const [teamUploadFile, setTeamUploadFile] = useState<File | null>(null);
     const [uploadFile, setUploadFile] = useState<File | null>(null);
     const [processingKey, setProcessingKey] = useState<string | null>(null);
     const latest = imports[0] ?? null;
@@ -103,6 +107,34 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
 
         setProcessingKey(key);
         router.post(endpoint, { source: source.key }, {
+            preserveScroll: true,
+            onFinish: () => setProcessingKey(null),
+        });
+    };
+    const runMatchUpload = (mode: 'validate' | 'import') => {
+        if (! matchUploadFile) {
+            return;
+        }
+
+        const endpoint = mode === 'validate' ? '/importacoes/jogos/validar' : '/importacoes/jogos/importar';
+
+        setProcessingKey(`match-upload:${mode}`);
+        router.post(endpoint, { match_json_file: matchUploadFile }, {
+            forceFormData: true,
+            preserveScroll: true,
+            onFinish: () => setProcessingKey(null),
+        });
+    };
+    const runTeamUpload = (mode: 'validate' | 'import') => {
+        if (! teamUploadFile) {
+            return;
+        }
+
+        const endpoint = mode === 'validate' ? '/importacoes/times/validar' : '/importacoes/times/importar';
+
+        setProcessingKey(`team-upload:${mode}`);
+        router.post(endpoint, { team_json_file: teamUploadFile }, {
+            forceFormData: true,
             preserveScroll: true,
             onFinish: () => setProcessingKey(null),
         });
@@ -144,13 +176,13 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
                 </div>
             </section>
 
-            {(flash?.status || errors?.source || errors?.json_file) && (
+            {(flash?.status || errors?.source || errors?.json_file || errors?.team_json_file || errors?.match_json_file) && (
                 <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
-                    errors?.source || errors?.json_file
+                    errors?.source || errors?.json_file || errors?.team_json_file || errors?.match_json_file
                         ? 'border-red-300/30 bg-red-500/10 text-red-100'
                         : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
                 }`}>
-                    {errors?.source ?? errors?.json_file ?? flash?.status}
+                    {errors?.source ?? errors?.json_file ?? errors?.team_json_file ?? errors?.match_json_file ?? flash?.status}
                 </div>
             )}
 
@@ -188,6 +220,84 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
                                 />
                             </div>
                         </div>
+                    </div>
+                </Panel>
+
+                <Panel title="Importar time" icon={Database}>
+                    <div className="p-5">
+                        <label className="block rounded-lg border border-dashed border-white/16 bg-white/5 p-5 transition hover:border-[#29c65f]/45" htmlFor="teamJsonFile">
+                            <span className="block text-sm font-black text-white">JSON de um time</span>
+                            <span className="mt-2 block text-sm font-semibold leading-6 text-white/54">
+                                Atualiza dados do time e substitui o elenco quando o arquivo trouxer players.
+                            </span>
+                            <input
+                                accept=".json,application/json"
+                                className="mt-4 block w-full rounded-md border border-white/10 bg-[#071018] px-3 py-3 text-sm font-semibold text-white file:mr-4 file:rounded-md file:border-0 file:bg-[#29c65f] file:px-4 file:py-2 file:text-sm file:font-black file:text-white"
+                                id="teamJsonFile"
+                                onChange={(event) => setTeamUploadFile(event.target.files?.[0] ?? null)}
+                                type="file"
+                            />
+                        </label>
+                        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                            <span className="min-w-0 truncate text-sm font-semibold text-white/58">
+                                {teamUploadFile?.name ?? 'Nenhum arquivo de time selecionado'}
+                            </span>
+                            <div className="flex gap-2">
+                                <ActionButton
+                                    disabled={processingKey !== null || ! teamUploadFile}
+                                    label={processingKey === 'team-upload:validate' ? 'Validando' : 'Validar time'}
+                                    onClick={() => runTeamUpload('validate')}
+                                    tone="secondary"
+                                />
+                                <ActionButton
+                                    disabled={processingKey !== null || ! teamUploadFile}
+                                    label={processingKey === 'team-upload:import' ? 'Importando' : 'Importar time'}
+                                    onClick={() => runTeamUpload('import')}
+                                />
+                            </div>
+                        </div>
+                        <code className="mt-4 block truncate rounded-md bg-[#071018] px-3 py-2 text-xs font-semibold text-white/54">
+                            database/data/team-brasil-demo.json
+                        </code>
+                    </div>
+                </Panel>
+
+                <Panel title="Importar jogos/resultados" icon={ListChecks}>
+                    <div className="p-5">
+                        <label className="block rounded-lg border border-dashed border-white/16 bg-white/5 p-5 transition hover:border-[#29c65f]/45" htmlFor="matchJsonFile">
+                            <span className="block text-sm font-black text-white">JSON de jogos</span>
+                            <span className="mt-2 block text-sm font-semibold leading-6 text-white/54">
+                                Insere ou altera jogos. Se o jogo virar finished, a classificacao manual dos times e ajustada.
+                            </span>
+                            <input
+                                accept=".json,application/json"
+                                className="mt-4 block w-full rounded-md border border-white/10 bg-[#071018] px-3 py-3 text-sm font-semibold text-white file:mr-4 file:rounded-md file:border-0 file:bg-[#29c65f] file:px-4 file:py-2 file:text-sm file:font-black file:text-white"
+                                id="matchJsonFile"
+                                onChange={(event) => setMatchUploadFile(event.target.files?.[0] ?? null)}
+                                type="file"
+                            />
+                        </label>
+                        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                            <span className="min-w-0 truncate text-sm font-semibold text-white/58">
+                                {matchUploadFile?.name ?? 'Nenhum arquivo de jogos selecionado'}
+                            </span>
+                            <div className="flex gap-2">
+                                <ActionButton
+                                    disabled={processingKey !== null || ! matchUploadFile}
+                                    label={processingKey === 'match-upload:validate' ? 'Validando' : 'Validar jogos'}
+                                    onClick={() => runMatchUpload('validate')}
+                                    tone="secondary"
+                                />
+                                <ActionButton
+                                    disabled={processingKey !== null || ! matchUploadFile}
+                                    label={processingKey === 'match-upload:import' ? 'Importando' : 'Importar jogos'}
+                                    onClick={() => runMatchUpload('import')}
+                                />
+                            </div>
+                        </div>
+                        <code className="mt-4 block truncate rounded-md bg-[#071018] px-3 py-2 text-xs font-semibold text-white/54">
+                            database/data/match-escocia-brasil-result.json
+                        </code>
                     </div>
                 </Panel>
 

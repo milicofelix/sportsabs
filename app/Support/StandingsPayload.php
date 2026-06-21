@@ -28,6 +28,7 @@ class StandingsPayload
                 'goals_for' => $row['goals_for'],
                 'goals_against' => $row['goals_against'],
                 'goal_difference' => $row['goal_difference'],
+                'fair_play_points' => $row['fair_play_points'] ?? null,
                 'points' => $row['points'],
             ]))
             ->toArray();

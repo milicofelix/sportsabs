@@ -3,7 +3,9 @@
 namespace App\Http\Controllers;
 
 use App\Models\SportsDataImport;
+use App\Services\MatchDataImportRunner;
 use App\Services\SportsDataImportRunner;
+use App\Services\TeamDataImportRunner;
 use App\Support\SportsDataJsonContract;
 use App\Support\SportsDataImportSourceCatalog;
 use Illuminate\Http\RedirectResponse;
@@ -82,6 +84,26 @@ class SportsDataImportsController extends Controller
         return $this->runUploadedFile($request, $runner, false);
     }
 
+    public function validateTeamUpload(Request $request, TeamDataImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedTeamFile($request, $runner, true);
+    }
+
+    public function importTeamUpload(Request $request, TeamDataImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedTeamFile($request, $runner, false);
+    }
+
+    public function validateMatchUpload(Request $request, MatchDataImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedMatchFile($request, $runner, true);
+    }
+
+    public function importMatchUpload(Request $request, MatchDataImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedMatchFile($request, $runner, false);
+    }
+
     private function runSource(
         Request $request,
         SportsDataImportRunner $runner,
@@ -140,6 +162,80 @@ class SportsDataImportsController extends Controller
         $message = $dryRun
             ? "Upload validado: {$result->validation->teamsCount()} times e {$result->validation->matchesCount()} jogos."
             : "Upload importado: {$result->competition?->name}.";
+
+        return back()->with('status', $message);
+    }
+
+    private function runUploadedTeamFile(Request $request, TeamDataImportRunner $runner, bool $dryRun): RedirectResponse
+    {
+        $validated = $request->validate([
+            'team_json_file' => ['required', 'file', 'max:2048'],
+        ]);
+
+        $file = $validated['team_json_file'];
+        $extension = strtolower($file->getClientOriginalExtension());
+
+        if ($extension !== 'json') {
+            return back()->withErrors([
+                'team_json_file' => 'Envie um arquivo de time com extensao .json.',
+            ]);
+        }
+
+        $safeName = Str::slug(pathinfo($file->getClientOriginalName(), PATHINFO_FILENAME));
+        $storedPath = $file->storeAs(
+            'sports-team-imports',
+            Str::uuid().'-'.($safeName ?: 'time').'.json',
+            'local',
+        );
+
+        try {
+            $result = $runner->run(Storage::disk('local')->path($storedPath), $dryRun);
+        } catch (InvalidArgumentException $exception) {
+            return back()->withErrors([
+                'team_json_file' => $exception->getMessage(),
+            ]);
+        }
+
+        $message = $dryRun
+            ? 'JSON de time validado: 1 time.'
+            : "Time importado: {$result->team?->name}.";
+
+        return back()->with('status', $message);
+    }
+
+    private function runUploadedMatchFile(Request $request, MatchDataImportRunner $runner, bool $dryRun): RedirectResponse
+    {
+        $validated = $request->validate([
+            'match_json_file' => ['required', 'file', 'max:2048'],
+        ]);
+
+        $file = $validated['match_json_file'];
+        $extension = strtolower($file->getClientOriginalExtension());
+
+        if ($extension !== 'json') {
+            return back()->withErrors([
+                'match_json_file' => 'Envie um arquivo de jogos com extensao .json.',
+            ]);
+        }
+
+        $safeName = Str::slug(pathinfo($file->getClientOriginalName(), PATHINFO_FILENAME));
+        $storedPath = $file->storeAs(
+            'sports-match-imports',
+            Str::uuid().'-'.($safeName ?: 'jogos').'.json',
+            'local',
+        );
+
+        try {
+            $result = $runner->run(Storage::disk('local')->path($storedPath), $dryRun);
+        } catch (InvalidArgumentException $exception) {
+            return back()->withErrors([
+                'match_json_file' => $exception->getMessage(),
+            ]);
+        }
+
+        $message = $dryRun
+            ? "JSON de jogos validado: {$result->validation->matchesCount()} jogo(s)."
+            : "Jogos importados: {$result->matchesImported}.";
 
         return back()->with('status', $message);
     }

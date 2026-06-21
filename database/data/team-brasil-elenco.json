@@ -1,0 +1,45 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "team": {
+    "name": "Brasil",
+    "slug": "brasil",
+    "short_name": "BRA",
+    "country_code": "BRA",
+    "flag": "🇧🇷",
+    "group": "Grupo C",
+    "primary_color": "#1fbf55",
+    "secondary_color": "#f6c945",
+    "coach": {
+      "name": "Carlo Ancelotti"
+    },
+    "source": "Manual Arena ABS",
+    "players": [
+      {"name": "Alisson", "position": "Goleiros"},
+      {"name": "Weverton", "position": "Goleiros"},
+      {"name": "Ederson", "position": "Goleiros"},
+      {"name": "Gabriel Magalhaes", "position": "Defensores"},
+      {"name": "Marquinhos", "position": "Defensores"},
+      {"name": "Alex Sandro", "position": "Defensores"},
+      {"name": "Danilo", "position": "Defensores"},
+      {"name": "Bremer", "position": "Defensores"},
+      {"name": "Leo Pereira", "position": "Defensores"},
+      {"name": "Douglas Santos", "position": "Defensores"},
+      {"name": "Roger Ibanez", "position": "Defensores"},
+      {"name": "Ederson Silva", "position": "Meias"},
+      {"name": "Casemiro", "position": "Meias"},
+      {"name": "Bruno Guimaraes", "position": "Meias"},
+      {"name": "Fabinho", "position": "Meias"},
+      {"name": "Danilo Santos", "position": "Meias"},
+      {"name": "Lucas Paqueta", "position": "Meias"},
+      {"name": "Vinicius Junior", "position": "Atacantes"},
+      {"name": "Matheus Cunha", "position": "Atacantes"},
+      {"name": "Neymar Jr", "position": "Atacantes"},
+      {"name": "Raphinha", "position": "Atacantes"},
+      {"name": "Endrick", "position": "Atacantes"},
+      {"name": "Luiz Henrique", "position": "Atacantes"},
+      {"name": "Gabriel Martinelli", "position": "Atacantes"},
+      {"name": "Igor Thiago", "position": "Atacantes"},
+      {"name": "Rayan", "position": "Atacantes"}
+    ]
+  }
+}

@@ -84,12 +84,13 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                             <th className="w-16 px-5 py-4 text-left">#</th>
                             <th className="px-4 py-4 text-left">Time</th>
                             <th className="px-4 py-4 text-center">J</th>
-                            <th className="px-4 py-4 text-center">V</th>
+                            <th className="px-4 py-4 text-center">C</th>
                             <th className="px-4 py-4 text-center">E</th>
                             <th className="px-4 py-4 text-center">D</th>
-                            <th className="px-4 py-4 text-center">GP</th>
-                            <th className="px-4 py-4 text-center">GC</th>
-                            <th className="px-4 py-4 text-center">SG</th>
+                            <th className="px-4 py-4 text-center">M</th>
+                            <th className="px-4 py-4 text-center">S</th>
+                            <th className="px-4 py-4 text-center">DG</th>
+                            <th className="px-4 py-4 text-center">PCE</th>
                             <th className="px-5 py-4 text-center">Pts</th>
                         </tr>
                     </thead>
@@ -113,6 +114,7 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                                 <td className="px-4 py-4 text-center">{row.goals_for}</td>
                                 <td className="px-4 py-4 text-center">{row.goals_against}</td>
                                 <td className="px-4 py-4 text-center">{formatGoalDiff(row.goal_difference)}</td>
+                                <td className="px-4 py-4 text-center">{row.fair_play_points ?? '-'}</td>
                                 <td className="px-5 py-4 text-center text-lg font-black text-[#29c65f]">{row.points}</td>
                             </tr>
                         ))}

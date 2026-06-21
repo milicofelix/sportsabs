@@ -1,0 +1,20 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "matches": [
+    {
+      "home_team": "escocia",
+      "away_team": "brasil",
+      "slug": "escocia-brasil-2026-06-24",
+      "stage": "group",
+      "group": "Grupo C",
+      "starts_at": "2026-06-24 00:00:00",
+      "venue": "Miami Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "source": "Manual Arena ABS"
+    }
+  ]
+}

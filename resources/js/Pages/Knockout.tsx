@@ -1,0 +1,505 @@
+import { Head, Link, router, usePage } from '@inertiajs/react';
+import { Maximize2, Minimize2, Save, Trophy } from 'lucide-react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { AppShell } from '../Components/AppShell';
+import { TeamAvatar } from '../Components/TeamAvatar';
+import type { TeamSummary } from '../types';
+
+type CompetitionSummary = {
+    name: string;
+    slug: string;
+    teams_count?: number;
+    matches_count?: number;
+};
+
+type BracketMatch = {
+    code: string;
+    round: string;
+    stage: string;
+    home: TeamSummary | null;
+    away: TeamSummary | null;
+    home_score: number | null;
+    away_score: number | null;
+    starts_at?: string | null;
+    status: string;
+};
+
+type BracketRound = {
+    key: string;
+    label: string;
+    matches: BracketMatch[];
+};
+
+type Props = {
+    competition: CompetitionSummary;
+    competitions: CompetitionSummary[];
+    bracket: {
+        rounds: BracketRound[];
+    };
+};
+
+type SharedProps = {
+    flash?: {
+        status?: string | null;
+    };
+    errors?: {
+        score?: string;
+    };
+};
+
+const layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J74', 'J77', 'J73', 'J75', 'J83', 'J84', 'J81', 'J82'], level: 'round32' },
+        { title: '', codes: ['J89', 'J90', 'J93', 'J94'], level: 'round16' },
+        { title: 'Quartas de final', codes: ['J97', 'J98'], level: 'quarter' },
+        { title: 'Semifinal', codes: ['J101'], level: 'semi' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J102'], level: 'semi' },
+        { title: 'Quartas de final', codes: ['J99', 'J100'], level: 'quarter' },
+        { title: '', codes: ['J91', 'J92', 'J95', 'J96'], level: 'round16' },
+        { title: 'Oitavas de final', codes: ['J76', 'J78', 'J79', 'J80', 'J86', 'J88', 'J85', 'J87'], level: 'round32' },
+    ],
+};
+
+const levelSpacing: Record<string, { gap: number; paddingTop: number }> = {
+    round32: { gap: 20, paddingTop: 0 },
+    round16: { gap: 94, paddingTop: 77 },
+    quarter: { gap: 315, paddingTop: 214 },
+    semi: { gap: 0, paddingTop: 462 },
+};
+
+export default function Knockout({ bracket, competition, competitions }: Props) {
+    const { errors, flash } = usePage<SharedProps>().props;
+    const bracketScrollerRef = useRef<HTMLElement | null>(null);
+    const [isFocusMode, setIsFocusMode] = useState(false);
+    const matches = Object.fromEntries(bracket.rounds.flatMap((round) => round.matches).map((match) => [match.code, match]));
+    const finalMatch = matches.J104;
+    const thirdPlaceMatch = matches.J103;
+
+    useEffect(() => {
+        const scroller = bracketScrollerRef.current;
+
+        if (!scroller) {
+            return;
+        }
+
+        scroller.scrollLeft = Math.max((scroller.scrollWidth - scroller.clientWidth) / 2, 0);
+    }, [competition.slug, isFocusMode]);
+
+    useEffect(() => {
+        document.body.style.overflow = isFocusMode ? 'hidden' : '';
+
+        const closeOnEscape = (event: KeyboardEvent) => {
+            if (event.key === 'Escape') {
+                setIsFocusMode(false);
+            }
+        };
+
+        window.addEventListener('keydown', closeOnEscape);
+
+        return () => {
+            document.body.style.overflow = '';
+            window.removeEventListener('keydown', closeOnEscape);
+        };
+    }, [isFocusMode]);
+
+    return (
+        <AppShell competitionName="Mata-mata">
+            <Head title="Mata-mata" />
+
+            <section className="mb-6 rounded-lg border border-white/10 bg-slate-900/80 p-6 shadow-2xl shadow-black/10">
+                <div className="flex flex-wrap items-start justify-between gap-5">
+                    <div>
+                        <p className="text-sm font-black uppercase text-emerald-400">{competition.name}</p>
+                        <h1 className="mt-2 text-3xl font-black text-white">Chave do mata-mata</h1>
+                        <p className="mt-3 max-w-2xl text-sm font-medium leading-6 text-white/62">
+                            Edite o placar, salve o resultado e o vencedor avanca automaticamente na chave.
+                        </p>
+                    </div>
+                    <div className="rounded-lg border border-white/10 bg-white/5 p-4 text-white">
+                        <Trophy className="mb-3 h-5 w-5 text-emerald-400" />
+                        <span className="block text-2xl font-black">{bracket.rounds.reduce((total, round) => total + round.matches.length, 0)}</span>
+                        <span className="mt-1 block text-xs font-bold uppercase text-white/50">Jogos</span>
+                    </div>
+                </div>
+            </section>
+
+            {(flash?.status || errors?.score) && (
+                <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
+                    errors?.score ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-emerald-400/35 bg-emerald-500/10 text-emerald-100'
+                }`}>
+                    {errors?.score ?? flash?.status}
+                </div>
+            )}
+
+            <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
+                {competitions.map((item) => (
+                    <Link
+                        key={item.slug}
+                        className={`whitespace-nowrap rounded-md border px-4 py-2 text-sm font-black transition ${
+                            competition.slug === item.slug
+                                ? 'border-emerald-400/60 bg-emerald-500/15 text-emerald-400'
+                                : 'border-white/10 bg-white/5 text-white/62 hover:text-white'
+                        }`}
+                        href={`/mata-mata?competition=${item.slug}`}
+                    >
+                        {item.name}
+                    </Link>
+                ))}
+            </section>
+
+            <section
+                ref={bracketScrollerRef}
+                className={`${isFocusMode ? 'fixed inset-0 z-[80] overflow-auto rounded-none border-0 p-6' : 'overflow-x-auto rounded-lg border border-white/10 p-8 shadow-2xl shadow-black/15'} bg-slate-100`}
+                style={{
+                    backgroundColor: '#f1f5f9',
+                    height: isFocusMode ? '100dvh' : undefined,
+                    zIndex: isFocusMode ? 80 : undefined,
+                }}
+            >
+                <div
+                    className="sticky left-0 top-0 z-20 mb-8 flex min-w-[320px] items-center justify-between gap-4 rounded-lg border bg-white/92 p-3 shadow-lg shadow-slate-900/10 backdrop-blur"
+                    style={{ backgroundColor: 'rgba(255, 255, 255, 0.92)', borderColor: '#cbd5e1' }}
+                >
+                    <div>
+                        <p className="text-xs font-black uppercase text-emerald-600" style={{ color: '#059669' }}>{competition.name}</p>
+                        <h2 className="text-xl font-black text-slate-950" style={{ color: '#0f172a' }}>Chave do mata-mata</h2>
+                    </div>
+                    <button
+                        aria-label={isFocusMode ? 'Sair da tela cheia' : 'Expandir chave em tela cheia'}
+                        className="inline-flex h-10 w-10 items-center justify-center rounded-md border bg-white text-slate-700 shadow-sm transition hover:border-emerald-500 hover:text-emerald-700"
+                        onClick={() => setIsFocusMode((current) => !current)}
+                        style={{ borderColor: '#cbd5e1', color: '#334155' }}
+                        title={isFocusMode ? 'Sair da tela cheia' : 'Expandir chave'}
+                        type="button"
+                    >
+                        {isFocusMode ? <Minimize2 className="h-5 w-5" /> : <Maximize2 className="h-5 w-5" />}
+                    </button>
+                </div>
+
+                <div className="min-w-[2400px]">
+                    <div
+                        className="grid items-start gap-7"
+                        style={{ gridTemplateColumns: 'repeat(4, 220px) 520px repeat(4, 220px)' }}
+                    >
+                        {layout.left.map((column) => (
+                            <BracketColumn key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="left" />
+                        ))}
+
+                        <CenterPodium competition={competition} finalMatch={finalMatch} thirdPlaceMatch={thirdPlaceMatch} />
+
+                        {layout.right.map((column) => (
+                            <BracketColumn key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="right" />
+                        ))}
+                    </div>
+                </div>
+            </section>
+        </AppShell>
+    );
+}
+
+function BracketColumn({
+    column,
+    competitionSlug,
+    matches,
+    side,
+}: {
+    column: { title: string; codes: string[]; level: string };
+    competitionSlug: string;
+    matches: Record<string, BracketMatch>;
+    side: 'left' | 'right';
+}) {
+    const spacing = levelSpacing[column.level];
+
+    return (
+        <div className="relative">
+            {column.title && (
+                <h3
+                    className="absolute left-0 right-0 h-5 text-center text-sm font-bold text-slate-600"
+                    style={{ color: '#475569', top: spacing.paddingTop }}
+                >
+                    {column.title}
+                </h3>
+            )}
+            <div className="flex flex-col" style={{ gap: spacing.gap, paddingTop: spacing.paddingTop + 40 }}>
+                {column.codes.map((code) => (
+                    <Connector key={code} side={side}>
+                        <MatchCard compact competitionSlug={competitionSlug} match={matches[code]} side={side} />
+                    </Connector>
+                ))}
+            </div>
+        </div>
+    );
+}
+
+function CenterPodium({
+    competition,
+    finalMatch,
+    thirdPlaceMatch,
+}: {
+    competition: CompetitionSummary;
+    finalMatch?: BracketMatch;
+    thirdPlaceMatch?: BracketMatch;
+}) {
+    return (
+        <div className="pt-24">
+            <div className="relative mx-auto mb-6 flex items-center justify-center overflow-visible" style={{ height: 300 }}>
+                <div
+                    className="absolute inset-x-10 bottom-6 h-20 rounded-full blur-md"
+                    style={{ background: 'radial-gradient(circle, rgba(157,116,24,0.34), rgba(157,116,24,0) 70%)' }}
+                />
+                <img
+                    alt="Taca da Copa do Mundo"
+                    className="relative z-10 w-auto object-contain"
+                    style={{ filter: 'drop-shadow(0 26px 30px rgba(126,91,8,0.34))', height: 300 }}
+                    src="/images/world-cup-trophy.png"
+                />
+            </div>
+
+            <div className="space-y-7">
+                {finalMatch && (
+                    <div>
+                        <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Final</h3>
+                        <FinalMatchCard competitionSlug={competition.slug} match={finalMatch} />
+                    </div>
+                )}
+
+                {thirdPlaceMatch && (
+                    <div>
+                        <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Decisao do 3º lugar</h3>
+                        <MatchCard competitionSlug={competition.slug} match={thirdPlaceMatch} side="center" />
+                    </div>
+                )}
+            </div>
+        </div>
+    );
+}
+
+function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; match: BracketMatch }) {
+    const [homeScore, setHomeScore] = useState(match.home_score ?? '');
+    const [awayScore, setAwayScore] = useState(match.away_score ?? '');
+    const locked = !match.home || !match.away;
+
+    const save = () => {
+        if (locked || !competitionSlug) {
+            return;
+        }
+
+        router.post(`/mata-mata/${competitionSlug}/placar`, {
+            code: match.code,
+            home_score: Number(homeScore),
+            away_score: Number(awayScore),
+        }, {
+            preserveScroll: true,
+        });
+    };
+
+    return (
+        <article
+            className="rounded-md border bg-white p-3 shadow-lg shadow-slate-900/10"
+            style={{ borderColor: '#cbd5e1', color: '#0f172a' }}
+        >
+            <div className="mb-3 flex items-center justify-between text-[11px] font-black" style={{ color: '#475569' }}>
+                <span>{match.code}</span>
+                <span>{formatDate(match.starts_at)}</span>
+            </div>
+            <div className="grid items-center gap-2" style={{ gridTemplateColumns: '1fr 40px 1fr' }}>
+                <FinalTeamLine align="right" score={homeScore} setScore={setHomeScore} team={match.home} />
+                <span className="text-center text-xs font-black" style={{ color: '#64748b' }}>x</span>
+                <FinalTeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
+            </div>
+            <button
+                className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
+                disabled={locked}
+                onClick={save}
+                style={{ backgroundColor: locked ? '#cbd5e1' : '#22c55e', color: locked ? '#64748b' : '#ffffff' }}
+                type="button"
+            >
+                <Save className="h-4 w-4" />
+                Salvar placar
+            </button>
+        </article>
+    );
+}
+
+function FinalTeamLine({
+    align = 'left',
+    score,
+    setScore,
+    team,
+}: {
+    align?: 'left' | 'right';
+    score: number | string;
+    setScore: (value: string) => void;
+    team: TeamSummary | null;
+}) {
+    return (
+        <div className={`grid items-center gap-2 ${align === 'right' ? 'text-right' : ''}`} style={{ gridTemplateColumns: align === 'right' ? '44px 1fr' : '1fr 44px' }}>
+            {align === 'left' && (
+                <div className="flex h-10 min-w-0 items-center gap-2 rounded-md border bg-slate-50 px-2" style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}>
+                    {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
+                    <span className="truncate text-xs font-black" style={{ color: team ? '#0f172a' : '#64748b' }}>
+                        {team?.short_name ?? team?.name ?? 'A definir'}
+                    </span>
+                </div>
+            )}
+            <input
+                className="h-10 rounded-md border bg-white text-center text-sm font-black outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
+                disabled={!team}
+                min={0}
+                onChange={(event) => setScore(event.target.value)}
+                style={{
+                    backgroundColor: team ? '#ffffff' : '#f1f5f9',
+                    borderColor: '#cbd5e1',
+                    color: team ? '#0f172a' : '#94a3b8',
+                }}
+                type="number"
+                value={score}
+            />
+            {align === 'right' && (
+                <div className="flex h-10 min-w-0 items-center justify-end gap-2 rounded-md border bg-slate-50 px-2" style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}>
+                    <span className="truncate text-xs font-black" style={{ color: team ? '#0f172a' : '#64748b' }}>
+                        {team?.short_name ?? team?.name ?? 'A definir'}
+                    </span>
+                    {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
+                </div>
+            )}
+        </div>
+    );
+}
+
+function Connector({ children, side }: { children: ReactNode; side: 'left' | 'right' }) {
+    const sideClass = side === 'left' ? 'after:right-[-28px]' : 'after:left-[-28px]';
+
+    return (
+        <div className={`relative after:absolute after:top-1/2 after:h-px after:w-7 after:bg-slate-400 ${sideClass}`}>
+            {children}
+        </div>
+    );
+}
+
+function MatchCard({
+    compact = false,
+    competitionSlug,
+    match,
+    side,
+}: {
+    compact?: boolean;
+    competitionSlug: string;
+    match?: BracketMatch;
+    side: 'left' | 'right' | 'center';
+}) {
+    const [homeScore, setHomeScore] = useState(match?.home_score ?? '');
+    const [awayScore, setAwayScore] = useState(match?.away_score ?? '');
+    const locked = !match?.home || !match?.away;
+
+    const save = () => {
+        if (locked || !match || !competitionSlug) {
+            return;
+        }
+
+        router.post(`/mata-mata/${competitionSlug}/placar`, {
+            code: match.code,
+            home_score: Number(homeScore),
+            away_score: Number(awayScore),
+        }, {
+            preserveScroll: true,
+        });
+    };
+
+    if (!match) {
+        return null;
+    }
+
+    return (
+        <article
+            className="relative rounded-md border border-slate-300 bg-white p-2 text-slate-950 shadow-lg shadow-slate-900/10"
+            style={{ borderColor: '#cbd5e1', color: '#0f172a' }}
+        >
+            <div className="mb-2 flex items-center justify-between gap-2 text-[11px] font-black text-slate-600" style={{ color: '#475569' }}>
+                <span className={`${side === 'right' ? 'order-2' : ''}`}>{match.code}</span>
+                <span>{formatDate(match.starts_at)}</span>
+            </div>
+            <TeamLine score={homeScore} setScore={setHomeScore} team={match.home} />
+            <TeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
+            {!compact && (
+                <button
+                    className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
+                    disabled={locked}
+                    onClick={save}
+                    style={{ backgroundColor: locked ? '#cbd5e1' : '#22c55e', color: locked ? '#64748b' : '#ffffff' }}
+                    type="button"
+                >
+                    <Save className="h-4 w-4" />
+                    Salvar placar
+                </button>
+            )}
+            {compact && (
+                <button
+                    className="mt-2 h-7 w-full rounded-md border border-slate-300 text-[11px] font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+                    disabled={locked || !competitionSlug}
+                    onClick={save}
+                    style={{
+                        backgroundColor: locked ? '#f1f5f9' : '#ffffff',
+                        borderColor: locked ? '#e2e8f0' : '#cbd5e1',
+                        color: locked ? '#94a3b8' : '#475569',
+                    }}
+                    type="button"
+                >
+                    Salvar
+                </button>
+            )}
+        </article>
+    );
+}
+
+function TeamLine({
+    score,
+    setScore,
+    team,
+}: {
+    score: number | string;
+    setScore: (value: string) => void;
+    team: TeamSummary | null;
+}) {
+    return (
+        <div className="mt-1 grid items-center gap-2" style={{ gridTemplateColumns: '1fr 44px' }}>
+            <div
+                className="flex h-9 min-w-0 items-center gap-2 rounded-md border border-slate-300 bg-slate-50 px-2"
+                style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}
+            >
+                {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
+                <span className={`truncate text-xs font-black ${team ? 'text-slate-950' : 'text-slate-500'}`} style={{ color: team ? '#0f172a' : '#64748b' }}>
+                    {team?.short_name ?? team?.name ?? 'A definir'}
+                </span>
+            </div>
+            <input
+                className="h-9 rounded-md border border-slate-300 bg-white text-center text-sm font-black text-slate-950 outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
+                disabled={!team}
+                min={0}
+                onChange={(event) => setScore(event.target.value)}
+                style={{
+                    backgroundColor: team ? '#ffffff' : '#f1f5f9',
+                    borderColor: '#cbd5e1',
+                    color: team ? '#0f172a' : '#94a3b8',
+                }}
+                type="number"
+                value={score}
+            />
+        </div>
+    );
+}
+
+function formatDate(value?: string | null) {
+    if (!value) {
+        return 'A definir';
+    }
+
+    return new Intl.DateTimeFormat('pt-BR', {
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        month: '2-digit',
+    }).format(new Date(value));
+}

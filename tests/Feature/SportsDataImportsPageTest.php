@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Models\Competition;
 use App\Models\SportsDataImport;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -35,7 +36,7 @@ class SportsDataImportsPageTest extends TestCase
                 ->where('imports.0.teams_count', 4)
                 ->where('jsonContract.version', '1.0')
                 ->where('jsonContract.sections.0.title', 'Raiz do arquivo')
-                ->where('sources.0.key', 'world-cup-2026-demo')
+                ->where('sources.0.key', 'world-cup-2026-fifa-snapshot')
             );
     }
 
@@ -106,11 +107,75 @@ class SportsDataImportsPageTest extends TestCase
         ]);
     }
 
+    public function test_it_validates_an_uploaded_team_json_file_from_the_interface(): void
+    {
+        Storage::fake('local');
+        $this->createCompetition();
+
+        $this->post('/importacoes/times/validar', [
+            'team_json_file' => $this->uploadedTeamJson(),
+        ])->assertRedirect();
+
+        $this->assertDatabaseHas('sports_data_imports', [
+            'status' => SportsDataImport::STATUS_VALIDATED,
+            'dry_run' => true,
+            'teams_count' => 1,
+            'matches_count' => 0,
+        ]);
+        $this->assertDatabaseMissing('teams', [
+            'slug' => 'brasil',
+        ]);
+    }
+
+    public function test_it_imports_an_uploaded_team_json_file_from_the_interface(): void
+    {
+        Storage::fake('local');
+        $this->createCompetition();
+
+        $this->post('/importacoes/times/importar', [
+            'team_json_file' => $this->uploadedTeamJson(),
+        ])->assertRedirect();
+
+        $this->assertDatabaseHas('sports_data_imports', [
+            'status' => SportsDataImport::STATUS_IMPORTED,
+            'dry_run' => false,
+            'teams_count' => 1,
+            'matches_count' => 0,
+        ]);
+        $this->assertDatabaseHas('teams', [
+            'slug' => 'brasil',
+            'name' => 'Brasil',
+            'short_name' => 'BRA',
+        ]);
+        $this->assertDatabaseHas('players', [
+            'name' => 'Alisson',
+            'shirt_number' => 1,
+        ]);
+    }
+
+    private function createCompetition(): Competition
+    {
+        return Competition::query()->create([
+            'name' => 'Copa do Mundo 2026 - Snapshot FIFA',
+            'slug' => 'copa-do-mundo-2026-fifa-snapshot',
+            'sport' => 'football',
+            'season' => '2026',
+        ]);
+    }
+
     private function uploadedWorldCupJson(): UploadedFile
     {
         return UploadedFile::fake()->createWithContent(
             'world-cup-2026-demo.json',
             file_get_contents(database_path('data/world-cup-2026-demo.json')),
+        );
+    }
+
+    private function uploadedTeamJson(): UploadedFile
+    {
+        return UploadedFile::fake()->createWithContent(
+            'team-brasil-demo.json',
+            file_get_contents(database_path('data/team-brasil-demo.json')),
         );
     }
 }

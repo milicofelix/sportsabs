@@ -13,6 +13,13 @@ class SportsDataImportSourceCatalog
     {
         return [
             [
+                'key' => 'world-cup-2026-fifa-snapshot',
+                'label' => 'Copa do Mundo 2026 - Snapshot FIFA',
+                'path' => 'database/data/world-cup-2026-fifa-snapshot.json',
+                'description' => 'Base montada a partir do texto FIFA anexado, com 48 selecoes, grupos, jogos anteriores e proximos jogos disponiveis no snapshot.',
+                'status' => 'Snapshot FIFA',
+            ],
+            [
                 'key' => 'world-cup-2026-demo',
                 'label' => 'Copa do Mundo 2026',
                 'path' => 'database/data/world-cup-2026-demo.json',
