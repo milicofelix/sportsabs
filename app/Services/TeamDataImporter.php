@@ -36,6 +36,24 @@ class TeamDataImporter
                 ->firstOrFail();
             $teamData = $payload['team'];
             $slug = $teamData['slug'] ?? Str::slug($teamData['name']);
+            $existing = Team::query()
+                ->where('competition_id', $competition->id)
+                ->where('slug', $slug)
+                ->first();
+            $metadata = [
+                ...($existing?->metadata ?? []),
+                ...Arr::except($teamData, [
+                    'name',
+                    'slug',
+                    'short_name',
+                    'country_code',
+                    'flag',
+                    'crest_url',
+                    'group',
+                    'group_name',
+                    'players',
+                ]),
+            ];
 
             $team = Team::query()->updateOrCreate(
                 [
@@ -49,17 +67,7 @@ class TeamDataImporter
                     'flag' => $teamData['flag'] ?? null,
                     'crest_url' => $teamData['crest_url'] ?? null,
                     'group_name' => $teamData['group'] ?? $teamData['group_name'] ?? null,
-                    'metadata' => Arr::except($teamData, [
-                        'name',
-                        'slug',
-                        'short_name',
-                        'country_code',
-                        'flag',
-                        'crest_url',
-                        'group',
-                        'group_name',
-                        'players',
-                    ]),
+                    'metadata' => $metadata,
                 ],
             );
 

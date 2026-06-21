@@ -12,7 +12,7 @@ class MatchPayload
         return [
             'slug' => $match->slug,
             'status' => $match->status,
-            'starts_at' => $match->starts_at?->toIso8601String(),
+            'starts_at' => DateTimePayload::local($match->starts_at),
             'venue' => $match->venue,
             'home_score' => $match->home_score,
             'away_score' => $match->away_score,

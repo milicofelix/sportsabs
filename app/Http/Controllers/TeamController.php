@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\GameMatch;
 use App\Models\Team;
+use App\Support\DateTimePayload;
 use App\Support\StandingsCalculator;
 use Inertia\Inertia;
 use Inertia\Response;
@@ -58,7 +59,7 @@ class TeamController extends Controller
             'matches' => $matches->map(fn (GameMatch $match) => [
                 'slug' => $match->slug,
                 'status' => $match->status,
-                'starts_at' => $match->starts_at?->toIso8601String(),
+                'starts_at' => DateTimePayload::local($match->starts_at),
                 'home_score' => $match->home_score,
                 'away_score' => $match->away_score,
                 'home_team' => $this->teamPayload($match->homeTeam),

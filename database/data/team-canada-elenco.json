@@ -1,0 +1,45 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "team": {
+    "name": "Canadá",
+    "slug": "canada",
+    "short_name": "CAN",
+    "country_code": "CAN",
+    "flag": "🇨🇦",
+    "group": "Grupo B",
+    "primary_color": "#d80621",
+    "secondary_color": "#ffffff",
+    "coach": {
+      "name": "Jesse Alan Marsch"
+    },
+    "source": "Manual Arena ABS",
+    "players": [
+      {"name": "Dayne St. Clair", "position": "Goleiros"},
+      {"name": "Maxime Crepeau", "position": "Goleiros"},
+      {"name": "Owen Goodman", "position": "Goleiros"},
+      {"name": "Alistair Johnston", "position": "Defensores"},
+      {"name": "Alfie Jones", "position": "Defensores"},
+      {"name": "Luc de Fougerolles", "position": "Defensores"},
+      {"name": "Joel Waterman", "position": "Defensores"},
+      {"name": "Derek Cornelius", "position": "Defensores"},
+      {"name": "Moise Bombito", "position": "Defensores"},
+      {"name": "Alphonso Davies", "position": "Defensores"},
+      {"name": "Richie Laryea", "position": "Defensores"},
+      {"name": "Niko Sigur", "position": "Defensores"},
+      {"name": "Mathieu Choiniere", "position": "Meias"},
+      {"name": "Stephen Eustaquio", "position": "Meias"},
+      {"name": "Ismael Kone", "position": "Meias"},
+      {"name": "Liam Millar", "position": "Meias"},
+      {"name": "Jacob Shaffelburg", "position": "Meias"},
+      {"name": "Jonathan Osorio", "position": "Meias"},
+      {"name": "Nathan Saliba", "position": "Meias"},
+      {"name": "Cyle Larin", "position": "Atacantes"},
+      {"name": "Jonathan David", "position": "Atacantes"},
+      {"name": "Tani Oluwaseyi", "position": "Atacantes"},
+      {"name": "Tajon Buchanan", "position": "Atacantes"},
+      {"name": "Ali Ahmed", "position": "Atacantes"},
+      {"name": "Promise David", "position": "Atacantes"},
+      {"name": "Jayden Nelson", "position": "Atacantes"}
+    ]
+  }
+}
