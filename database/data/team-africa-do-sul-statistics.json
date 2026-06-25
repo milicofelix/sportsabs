@@ -1,0 +1,240 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "team_slug": "africa-do-sul",
+  "statistics": [
+    {
+      "rank": 85,
+      "name": "Teboho Mokoena",
+      "country_code": "RSA",
+      "position_code": "MF",
+      "goals": 1,
+      "assists": 0,
+      "minutes_played": 202
+    },
+    {
+      "rank": 141,
+      "name": "Sipho Chaine",
+      "country_code": "RSA",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Bradley Cross",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Ricardo Goss",
+      "country_code": "RSA",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Samukele Kabini",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Olwethu Makhanya",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Thabang Matuludi",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Tshepang Moremi",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 141,
+      "name": "Khulumani Ndamane",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 573,
+      "name": "Kamogelo Sebelebele",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 13
+    },
+    {
+      "rank": 609,
+      "name": "Themba Zwane",
+      "country_code": "RSA",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 19
+    },
+    {
+      "rank": 737,
+      "name": "Relebohile Mofokeng",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 52
+    },
+    {
+      "rank": 738,
+      "name": "Evidence Makgopa",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 52
+    },
+    {
+      "rank": 740,
+      "name": "Sphephelo Sithole",
+      "country_code": "RSA",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 52
+    },
+    {
+      "rank": 756,
+      "name": "Lyle Foster",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 59
+    },
+    {
+      "rank": 843,
+      "name": "Thapelo Maseko",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 88
+    },
+    {
+      "rank": 905,
+      "name": "Nkosinathi Sibisi",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 101
+    },
+    {
+      "rank": 996,
+      "name": "Jayden Adams",
+      "country_code": "RSA",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 114
+    },
+    {
+      "rank": 100,
+      "name": "Oswin Appollis",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 122
+    },
+    {
+      "rank": 102,
+      "name": "Thalente Mbatha",
+      "country_code": "RSA",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 142
+    },
+    {
+      "rank": 103,
+      "name": "Iqraam Rayners",
+      "country_code": "RSA",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 150
+    },
+    {
+      "rank": 109,
+      "name": "Aubrey Modiba",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 181
+    },
+    {
+      "rank": 114,
+      "name": "Mbekezeli Mbokazi",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 202
+    },
+    {
+      "rank": 114,
+      "name": "Khuliso Mudau",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 202
+    },
+    {
+      "rank": 114,
+      "name": "Ime Okon",
+      "country_code": "RSA",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 202
+    },
+    {
+      "rank": 114,
+      "name": "Ronwen Williams",
+      "country_code": "RSA",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 202
+    }
+  ]
+}

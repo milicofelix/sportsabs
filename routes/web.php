@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\FavoritesController;
+use App\Http\Controllers\GroupAnalysesController;
 use App\Http\Controllers\KnockoutController;
 use App\Http\Controllers\MatchController;
 use App\Http\Controllers\MatchesController;
@@ -21,6 +22,7 @@ Route::get('/competicoes/{competition:slug}', DashboardController::class)->name(
 Route::get('/favoritos', FavoritesController::class)->name('favorites');
 Route::get('/jogos', MatchesController::class)->name('matches.index');
 Route::get('/classificacao', StandingsController::class)->name('standings');
+Route::get('/analises', GroupAnalysesController::class)->name('group-analyses');
 Route::get('/mata-mata', [KnockoutController::class, 'index'])->name('knockout');
 Route::post('/mata-mata/{competition:slug}/placar', [KnockoutController::class, 'update'])->name('knockout.update');
 Route::get('/estatisticas', StatisticsController::class)->name('statistics');
@@ -35,6 +37,8 @@ Route::post('/importacoes/upload/validar', [SportsDataImportsController::class, 
 Route::post('/importacoes/upload/importar', [SportsDataImportsController::class, 'importUpload'])->name('imports.upload.import');
 Route::post('/importacoes/times/validar', [SportsDataImportsController::class, 'validateTeamUpload'])->name('imports.teams.validate');
 Route::post('/importacoes/times/importar', [SportsDataImportsController::class, 'importTeamUpload'])->name('imports.teams.import');
+Route::post('/importacoes/times/estatisticas/validar', [SportsDataImportsController::class, 'validateTeamStatisticsUpload'])->name('imports.team-statistics.validate');
+Route::post('/importacoes/times/estatisticas/importar', [SportsDataImportsController::class, 'importTeamStatisticsUpload'])->name('imports.team-statistics.import');
 Route::post('/importacoes/jogos/validar', [SportsDataImportsController::class, 'validateMatchUpload'])->name('imports.matches.validate');
 Route::post('/importacoes/jogos/importar', [SportsDataImportsController::class, 'importMatchUpload'])->name('imports.matches.import');
 Route::get('/times', TeamsController::class)->name('teams.index');

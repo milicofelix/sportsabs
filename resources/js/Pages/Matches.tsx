@@ -146,7 +146,7 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
     };
 
     return (
-        <div className="grid grid-cols-[130px_1fr_190px_1fr_170px_120px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-xl:grid-cols-[1fr_190px_1fr_110px] max-xl:[&_.match-meta]:hidden">
+        <div className="grid grid-cols-[130px_minmax(150px,1fr)_190px_minmax(150px,1fr)_minmax(160px,220px)_160px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-xl:grid-cols-[minmax(0,1fr)_190px_minmax(0,1fr)_160px] max-xl:[&_.match-meta]:hidden max-md:grid-cols-[minmax(0,1fr)_150px_minmax(0,1fr)] max-md:[&_.match-actions]:col-span-3">
             <div className="match-meta text-white/54">
                 <span>{formatTime(match.starts_at)}</span>
             </div>
@@ -163,16 +163,16 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
                 <span className="block font-semibold text-white/72">{match.competition.name}</span>
                 {match.venue && <span className="mt-1 block text-xs text-white/42">{match.venue}</span>}
             </div>
-            <div className="flex items-center justify-end gap-2">
+            <div className="match-actions flex min-w-0 items-center justify-end gap-2">
                 <button
-                    className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
+                    className="inline-flex h-9 w-[92px] shrink-0 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
                     onClick={save}
                     type="button"
                 >
                     <Save className="h-4 w-4" />
                     Salvar
                 </button>
-                <Link className="rounded-md border border-white/10 px-3 py-2 text-xs font-black text-white/62 transition hover:text-white" href={`/jogos/${match.slug}`}>
+                <Link className="inline-flex h-9 w-11 shrink-0 items-center justify-center rounded-md border border-white/10 text-xs font-black text-white/62 transition hover:text-white" href={`/jogos/${match.slug}`}>
                     Ver
                 </Link>
             </div>

@@ -1,6 +1,7 @@
 import { Head, router, usePage } from '@inertiajs/react';
 import {
     AlertTriangle,
+    BarChart3,
     CheckCircle2,
     Clock3,
     Database,
@@ -84,6 +85,7 @@ type SharedProps = {
         json_file?: string;
         match_json_file?: string;
         source?: string;
+        team_statistics_json_file?: string;
         team_json_file?: string;
     };
 };
@@ -92,11 +94,15 @@ const commands = [
     'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-demo.json --dry-run',
     'docker compose exec -T app php artisan sports:import-json database/data/brasileirao-serie-a-demo.json --dry-run',
     'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-demo.json',
+    'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-africa-do-sul-statistics.json --dry-run',
+    'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-argentina-statistics.json --dry-run',
+    'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-alemanha-statistics.json --dry-run',
 ];
 
 export default function SportsDataImports({ imports, jsonContract, sources, summary }: Props) {
     const { flash, errors } = usePage<SharedProps>().props;
     const [matchUploadFile, setMatchUploadFile] = useState<File | null>(null);
+    const [teamStatisticsUploadFile, setTeamStatisticsUploadFile] = useState<File | null>(null);
     const [teamUploadFile, setTeamUploadFile] = useState<File | null>(null);
     const [uploadFile, setUploadFile] = useState<File | null>(null);
     const [processingKey, setProcessingKey] = useState<string | null>(null);
@@ -139,6 +145,20 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
             onFinish: () => setProcessingKey(null),
         });
     };
+    const runTeamStatisticsUpload = (mode: 'validate' | 'import') => {
+        if (! teamStatisticsUploadFile) {
+            return;
+        }
+
+        const endpoint = mode === 'validate' ? '/importacoes/times/estatisticas/validar' : '/importacoes/times/estatisticas/importar';
+
+        setProcessingKey(`team-statistics-upload:${mode}`);
+        router.post(endpoint, { team_statistics_json_file: teamStatisticsUploadFile }, {
+            forceFormData: true,
+            preserveScroll: true,
+            onFinish: () => setProcessingKey(null),
+        });
+    };
     const runUpload = (mode: 'validate' | 'import') => {
         if (! uploadFile) {
             return;
@@ -176,13 +196,13 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
                 </div>
             </section>
 
-            {(flash?.status || errors?.source || errors?.json_file || errors?.team_json_file || errors?.match_json_file) && (
+            {(flash?.status || errors?.source || errors?.json_file || errors?.team_json_file || errors?.team_statistics_json_file || errors?.match_json_file) && (
                 <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
-                    errors?.source || errors?.json_file || errors?.team_json_file || errors?.match_json_file
+                    errors?.source || errors?.json_file || errors?.team_json_file || errors?.team_statistics_json_file || errors?.match_json_file
                         ? 'border-red-300/30 bg-red-500/10 text-red-100'
                         : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
                 }`}>
-                    {errors?.source ?? errors?.json_file ?? errors?.team_json_file ?? errors?.match_json_file ?? flash?.status}
+                    {errors?.source ?? errors?.json_file ?? errors?.team_json_file ?? errors?.team_statistics_json_file ?? errors?.match_json_file ?? flash?.status}
                 </div>
             )}
 
@@ -258,6 +278,45 @@ export default function SportsDataImports({ imports, jsonContract, sources, summ
                         </div>
                         <code className="mt-4 block truncate rounded-md bg-[#071018] px-3 py-2 text-xs font-semibold text-white/54">
                             database/data/team-brasil-demo.json
+                        </code>
+                    </div>
+                </Panel>
+
+                <Panel title="Importar estatisticas do time" icon={BarChart3}>
+                    <div className="p-5">
+                        <label className="block rounded-lg border border-dashed border-white/16 bg-white/5 p-5 transition hover:border-[#29c65f]/45" htmlFor="teamStatisticsJsonFile">
+                            <span className="block text-sm font-black text-white">JSON de estatisticas por equipe</span>
+                            <span className="mt-2 block text-sm font-semibold leading-6 text-white/54">
+                                Atualiza estatisticas dos jogadores do time. Se o jogador ainda nao existir, ele sera criado com a posicao informada.
+                            </span>
+                            <input
+                                accept=".json,application/json"
+                                className="mt-4 block w-full rounded-md border border-white/10 bg-[#071018] px-3 py-3 text-sm font-semibold text-white file:mr-4 file:rounded-md file:border-0 file:bg-[#29c65f] file:px-4 file:py-2 file:text-sm file:font-black file:text-white"
+                                id="teamStatisticsJsonFile"
+                                onChange={(event) => setTeamStatisticsUploadFile(event.target.files?.[0] ?? null)}
+                                type="file"
+                            />
+                        </label>
+                        <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                            <span className="min-w-0 truncate text-sm font-semibold text-white/58">
+                                {teamStatisticsUploadFile?.name ?? 'Nenhum arquivo de estatisticas selecionado'}
+                            </span>
+                            <div className="flex gap-2">
+                                <ActionButton
+                                    disabled={processingKey !== null || ! teamStatisticsUploadFile}
+                                    label={processingKey === 'team-statistics-upload:validate' ? 'Validando' : 'Validar estatisticas'}
+                                    onClick={() => runTeamStatisticsUpload('validate')}
+                                    tone="secondary"
+                                />
+                                <ActionButton
+                                    disabled={processingKey !== null || ! teamStatisticsUploadFile}
+                                    label={processingKey === 'team-statistics-upload:import' ? 'Importando' : 'Importar estatisticas'}
+                                    onClick={() => runTeamStatisticsUpload('import')}
+                                />
+                            </div>
+                        </div>
+                        <code className="mt-4 block truncate rounded-md bg-[#071018] px-3 py-2 text-xs font-semibold text-white/54">
+                            database/data/team-africa-do-sul-statistics.json
                         </code>
                     </div>
                 </Panel>

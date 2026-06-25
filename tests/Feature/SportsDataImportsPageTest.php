@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Competition;
 use App\Models\SportsDataImport;
+use App\Models\Team;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
@@ -153,6 +154,35 @@ class SportsDataImportsPageTest extends TestCase
         ]);
     }
 
+    public function test_it_imports_an_uploaded_team_statistics_json_file_from_the_interface(): void
+    {
+        Storage::fake('local');
+        $competition = $this->createCompetition();
+        Team::query()->create([
+            'competition_id' => $competition->id,
+            'name' => 'África do Sul',
+            'slug' => 'africa-do-sul',
+            'short_name' => 'RSA',
+            'country_code' => 'RSA',
+            'group_name' => 'Grupo A',
+        ]);
+
+        $this->post('/importacoes/times/estatisticas/importar', [
+            'team_statistics_json_file' => $this->uploadedTeamStatisticsJson(),
+        ])->assertRedirect();
+
+        $this->assertDatabaseHas('sports_data_imports', [
+            'status' => SportsDataImport::STATUS_IMPORTED,
+            'dry_run' => false,
+            'teams_count' => 1,
+            'matches_count' => 0,
+        ]);
+        $this->assertDatabaseHas('players', [
+            'name' => 'Teboho Mokoena',
+            'position' => 'Meio-campista',
+        ]);
+    }
+
     private function createCompetition(): Competition
     {
         return Competition::query()->create([
@@ -176,6 +206,14 @@ class SportsDataImportsPageTest extends TestCase
         return UploadedFile::fake()->createWithContent(
             'team-brasil-demo.json',
             file_get_contents(database_path('data/team-brasil-demo.json')),
+        );
+    }
+
+    private function uploadedTeamStatisticsJson(): UploadedFile
+    {
+        return UploadedFile::fake()->createWithContent(
+            'team-africa-do-sul-statistics.json',
+            file_get_contents(database_path('data/team-africa-do-sul-statistics.json')),
         );
     }
 }

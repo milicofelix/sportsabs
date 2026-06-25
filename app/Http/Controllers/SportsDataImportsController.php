@@ -6,6 +6,7 @@ use App\Models\SportsDataImport;
 use App\Services\MatchDataImportRunner;
 use App\Services\SportsDataImportRunner;
 use App\Services\TeamDataImportRunner;
+use App\Services\TeamStatisticsImportRunner;
 use App\Support\SportsDataJsonContract;
 use App\Support\SportsDataImportSourceCatalog;
 use Illuminate\Http\RedirectResponse;
@@ -92,6 +93,16 @@ class SportsDataImportsController extends Controller
     public function importTeamUpload(Request $request, TeamDataImportRunner $runner): RedirectResponse
     {
         return $this->runUploadedTeamFile($request, $runner, false);
+    }
+
+    public function validateTeamStatisticsUpload(Request $request, TeamStatisticsImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedTeamStatisticsFile($request, $runner, true);
+    }
+
+    public function importTeamStatisticsUpload(Request $request, TeamStatisticsImportRunner $runner): RedirectResponse
+    {
+        return $this->runUploadedTeamStatisticsFile($request, $runner, false);
     }
 
     public function validateMatchUpload(Request $request, MatchDataImportRunner $runner): RedirectResponse
@@ -199,6 +210,43 @@ class SportsDataImportsController extends Controller
         $message = $dryRun
             ? 'JSON de time validado: 1 time.'
             : "Time importado: {$result->team?->name}.";
+
+        return back()->with('status', $message);
+    }
+
+    private function runUploadedTeamStatisticsFile(Request $request, TeamStatisticsImportRunner $runner, bool $dryRun): RedirectResponse
+    {
+        $validated = $request->validate([
+            'team_statistics_json_file' => ['required', 'file', 'max:2048'],
+        ]);
+
+        $file = $validated['team_statistics_json_file'];
+        $extension = strtolower($file->getClientOriginalExtension());
+
+        if ($extension !== 'json') {
+            return back()->withErrors([
+                'team_statistics_json_file' => 'Envie um arquivo de estatisticas com extensao .json.',
+            ]);
+        }
+
+        $safeName = Str::slug(pathinfo($file->getClientOriginalName(), PATHINFO_FILENAME));
+        $storedPath = $file->storeAs(
+            'sports-team-statistics-imports',
+            Str::uuid().'-'.($safeName ?: 'estatisticas-time').'.json',
+            'local',
+        );
+
+        try {
+            $result = $runner->run(Storage::disk('local')->path($storedPath), $dryRun);
+        } catch (InvalidArgumentException $exception) {
+            return back()->withErrors([
+                'team_statistics_json_file' => $exception->getMessage(),
+            ]);
+        }
+
+        $message = $dryRun
+            ? 'JSON de estatisticas validado: 1 time.'
+            : "Estatisticas importadas: {$result->team?->name} ({$result->playersImported} jogadores).";
 
         return back()->with('status', $message);
     }

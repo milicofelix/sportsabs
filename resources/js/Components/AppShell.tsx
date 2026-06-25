@@ -2,6 +2,7 @@ import { Link } from '@inertiajs/react';
 import {
     BarChart3,
     Bell,
+    Brain,
     CalendarDays,
     Database,
     Home,
@@ -27,6 +28,7 @@ const tabs = [
     { label: 'Inicio', href: '/' },
     { label: 'Jogos', href: '/jogos' },
     { label: 'Classificacao', href: '/classificacao' },
+    { label: 'Analises', href: '/analises' },
     { label: 'Times', href: '/times' },
     { label: 'Estatisticas', href: '/estatisticas' },
     { label: 'Noticias', href: '/noticias' },
@@ -35,6 +37,7 @@ const sidebarItems = [
     { label: 'Inicio', icon: Home, href: '/' },
     { label: 'Jogos', icon: CalendarDays, href: '/jogos' },
     { label: 'Classificacao', icon: ListOrdered, href: '/classificacao' },
+    { label: 'Analises IA', icon: Brain, href: '/analises' },
     { label: 'Mata-mata', icon: Network, href: '/mata-mata' },
     { label: 'Times', icon: Trophy, href: '/times' },
     { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },

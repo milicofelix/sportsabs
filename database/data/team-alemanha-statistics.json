@@ -1,0 +1,240 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "team_slug": "alemanha",
+  "statistics": [
+    {
+      "rank": 4,
+      "name": "Deniz Undav",
+      "country_code": "GER",
+      "position_code": "FW",
+      "goals": 3,
+      "assists": 2,
+      "minutes_played": 69
+    },
+    {
+      "rank": 23,
+      "name": "Kai Havertz",
+      "country_code": "GER",
+      "position_code": "FW",
+      "goals": 2,
+      "assists": 0,
+      "minutes_played": 192
+    },
+    {
+      "rank": 32,
+      "name": "Felix Nmecha",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 1,
+      "assists": 1,
+      "minutes_played": 181
+    },
+    {
+      "rank": 33,
+      "name": "Nathaniel Brown",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 1,
+      "assists": 1,
+      "minutes_played": 181
+    },
+    {
+      "rank": 71,
+      "name": "Jamal Musiala",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 1,
+      "assists": 0,
+      "minutes_played": 135
+    },
+    {
+      "rank": 74,
+      "name": "Nico Schlotterbeck",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 1,
+      "assists": 0,
+      "minutes_played": 152
+    },
+    {
+      "rank": 97,
+      "name": "Joshua Kimmich",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 2,
+      "minutes_played": 191
+    },
+    {
+      "rank": 106,
+      "name": "Nadiem Amiri",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 1,
+      "minutes_played": 37
+    },
+    {
+      "rank": 148,
+      "name": "Florian Wirtz",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 1,
+      "minutes_played": 204
+    },
+    {
+      "rank": 150,
+      "name": "Oliver Baumann",
+      "country_code": "GER",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Maximilian Beier",
+      "country_code": "GER",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Pascal Gross",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Alexander Nuebel",
+      "country_code": "GER",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Assan Ouedraogo",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Angelo Stiller",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Malick Thiaw",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 150,
+      "name": "Nick Woltemade",
+      "country_code": "GER",
+      "position_code": "FW",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 0
+    },
+    {
+      "rank": 560,
+      "name": "Waldemar Anton",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 12
+    },
+    {
+      "rank": 615,
+      "name": "David Raum",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 22
+    },
+    {
+      "rank": 666,
+      "name": "Leon Goretzka",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 35
+    },
+    {
+      "rank": 674,
+      "name": "Jamie Leweling",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 37
+    },
+    {
+      "rank": 797,
+      "name": "Antonio Ruediger",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 75
+    },
+    {
+      "rank": 104,
+      "name": "Leroy Sane",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 166
+    },
+    {
+      "rank": 104,
+      "name": "Aleksandar Pavlovic",
+      "country_code": "GER",
+      "position_code": "MF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 167
+    },
+    {
+      "rank": 107,
+      "name": "Jonathan Tah",
+      "country_code": "GER",
+      "position_code": "DF",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 181
+    },
+    {
+      "rank": 117,
+      "name": "Manuel Neuer",
+      "country_code": "GER",
+      "position_code": "GK",
+      "goals": 0,
+      "assists": 0,
+      "minutes_played": 204
+    }
+  ]
+}
