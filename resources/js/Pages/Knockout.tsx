@@ -49,16 +49,16 @@ type SharedProps = {
 
 const layout = {
     left: [
-        { title: 'Oitavas de final', codes: ['J74', 'J77', 'J73', 'J75', 'J83', 'J84', 'J81', 'J82'], level: 'round32' },
-        { title: '', codes: ['J89', 'J90', 'J93', 'J94'], level: 'round16' },
+        { title: 'Segundas de final', codes: ['J74', 'J77', 'J73', 'J75', 'J83', 'J84', 'J81', 'J82'], level: 'round32' },
+        { title: 'Oitavas de final', codes: ['J89', 'J90', 'J93', 'J94'], level: 'round16' },
         { title: 'Quartas de final', codes: ['J97', 'J98'], level: 'quarter' },
         { title: 'Semifinal', codes: ['J101'], level: 'semi' },
     ],
     right: [
         { title: 'Semifinal', codes: ['J102'], level: 'semi' },
         { title: 'Quartas de final', codes: ['J99', 'J100'], level: 'quarter' },
-        { title: '', codes: ['J91', 'J92', 'J95', 'J96'], level: 'round16' },
-        { title: 'Oitavas de final', codes: ['J76', 'J78', 'J79', 'J80', 'J86', 'J88', 'J85', 'J87'], level: 'round32' },
+        { title: 'Oitavas de final', codes: ['J91', 'J92', 'J95', 'J96'], level: 'round16' },
+        { title: 'Segundas de final', codes: ['J76', 'J78', 'J79', 'J80', 'J86', 'J88', 'J85', 'J87'], level: 'round32' },
     ],
 };
 

@@ -242,7 +242,7 @@ class KnockoutBracket
     private function roundLabel(string $round): string
     {
         return [
-            'round_of_32' => 'Oitavas de final',
+            'round_of_32' => 'Segundas de final',
             'round_of_16' => 'Oitavas de final',
             'quarter_final' => 'Quartas de final',
             'semi_final' => 'Semifinal',

@@ -21,6 +21,8 @@ class KnockoutPageTest extends TestCase
             ->assertInertia(fn ($page) => $page
                 ->component('Knockout')
                 ->where('competition.slug', 'copa-teste')
+                ->where('bracket.rounds.0.label', 'Segundas de final')
+                ->where('bracket.rounds.1.label', 'Oitavas de final')
             );
 
         $this->post("/mata-mata/{$competition->slug}/placar", [

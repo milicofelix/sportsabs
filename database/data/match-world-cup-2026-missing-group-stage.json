@@ -1,0 +1,231 @@
+{
+  "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+  "matches": [
+    {
+      "home_team": "africa-do-sul",
+      "away_team": "mexico",
+      "slug": "africa-do-sul-mexico-2026-06-24",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-24 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "republica-da-coreia",
+      "away_team": "tchequia",
+      "slug": "republica-da-coreia-tchequia-2026-06-24",
+      "stage": "group",
+      "group": "Grupo A",
+      "starts_at": "2026-06-24 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "canada",
+      "away_team": "bosnia-e-herzegovina",
+      "slug": "canada-bosnia-e-herzegovina-2026-06-24",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-24 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "suica",
+      "away_team": "catar",
+      "slug": "suica-catar-2026-06-24",
+      "stage": "group",
+      "group": "Grupo B",
+      "starts_at": "2026-06-24 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "paraguai",
+      "away_team": "australia",
+      "slug": "paraguai-australia-2026-06-25",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-25 23:00:00",
+      "venue": "San Francisco Bay Area Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "turquia",
+      "away_team": "eua",
+      "slug": "turquia-eua-2026-06-25",
+      "stage": "group",
+      "group": "Grupo D",
+      "starts_at": "2026-06-25 23:00:00",
+      "venue": "Los Angeles Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "equador",
+      "away_team": "alemanha",
+      "slug": "equador-alemanha-2026-06-25",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-25 17:00:00",
+      "venue": "New York New Jersey Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "curacau",
+      "away_team": "costa-do-marfim",
+      "slug": "curacau-costa-do-marfim-2026-06-25",
+      "stage": "group",
+      "group": "Grupo E",
+      "starts_at": "2026-06-25 17:00:00",
+      "venue": "Philadelphia Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "japao",
+      "away_team": "suecia",
+      "slug": "japao-suecia-2026-06-25",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-25 20:00:00",
+      "venue": "Dallas Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "tunisia",
+      "away_team": "holanda",
+      "slug": "tunisia-holanda-2026-06-25",
+      "stage": "group",
+      "group": "Grupo F",
+      "starts_at": "2026-06-25 20:00:00",
+      "venue": "Kansas City Stadium",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "nova-zelandia",
+      "away_team": "belgica",
+      "slug": "nova-zelandia-belgica-2026-06-26",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "ri-do-ira",
+      "away_team": "egito",
+      "slug": "ri-do-ira-egito-2026-06-26",
+      "stage": "group",
+      "group": "Grupo G",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "uruguai",
+      "away_team": "espanha",
+      "slug": "uruguai-espanha-2026-06-26",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "arabia-saudita",
+      "away_team": "cabo-verde",
+      "slug": "arabia-saudita-cabo-verde-2026-06-26",
+      "stage": "group",
+      "group": "Grupo H",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "noruega",
+      "away_team": "franca",
+      "slug": "noruega-franca-2026-06-26",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "senegal",
+      "away_team": "iraque",
+      "slug": "senegal-iraque-2026-06-26",
+      "stage": "group",
+      "group": "Grupo I",
+      "starts_at": "2026-06-26 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "argentina",
+      "away_team": "jordania",
+      "slug": "argentina-jordania-2026-06-27",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "austria",
+      "away_team": "argelia",
+      "slug": "austria-argelia-2026-06-27",
+      "stage": "group",
+      "group": "Grupo J",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "colombia",
+      "away_team": "portugal",
+      "slug": "colombia-portugal-2026-06-27",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "rd-do-congo",
+      "away_team": "uzbequistao",
+      "slug": "rd-do-congo-uzbequistao-2026-06-27",
+      "stage": "group",
+      "group": "Grupo K",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "inglaterra",
+      "away_team": "panama",
+      "slug": "inglaterra-panama-2026-06-27",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    },
+    {
+      "home_team": "gana",
+      "away_team": "croacia",
+      "slug": "gana-croacia-2026-06-27",
+      "stage": "group",
+      "group": "Grupo L",
+      "starts_at": "2026-06-27 00:00:00",
+      "status": "scheduled",
+      "source": "Arena ABS missing group stage patch"
+    }
+  ]
+}

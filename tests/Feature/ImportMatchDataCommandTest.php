@@ -58,6 +58,40 @@ class ImportMatchDataCommandTest extends TestCase
         $this->assertSame(2, $escociaStanding['losses']);
     }
 
+    public function test_it_imports_missing_group_stage_matches_patch(): void
+    {
+        $this->artisan('sports:import-json', [
+            'path' => database_path('data/world-cup-2026-fifa-snapshot.json'),
+        ])->assertExitCode(Command::SUCCESS);
+
+        $this->artisan('sports:import-match-json', [
+            'path' => database_path('data/match-world-cup-2026-missing-group-stage.json'),
+        ])
+            ->expectsOutput('Jogos importados: 22')
+            ->assertExitCode(Command::SUCCESS);
+
+        $this->assertDatabaseHas('matches', [
+            'slug' => 'equador-alemanha-2026-06-25',
+            'stage' => 'group',
+            'status' => 'scheduled',
+        ]);
+        $this->assertDatabaseHas('matches', [
+            'slug' => 'japao-suecia-2026-06-25',
+            'stage' => 'group',
+            'status' => 'scheduled',
+        ]);
+
+        $groupTotals = GameMatch::query()
+            ->where('stage', 'group')
+            ->selectRaw('group_name, count(*) as total')
+            ->groupBy('group_name')
+            ->pluck('total', 'group_name')
+            ->all();
+
+        $this->assertCount(12, $groupTotals);
+        $this->assertSame(array_fill_keys(array_keys($groupTotals), 6), $groupTotals);
+    }
+
     private function createCompetitionWithTeams(): Competition
     {
         $competition = Competition::query()->create([
