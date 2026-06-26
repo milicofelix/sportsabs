@@ -92,6 +92,53 @@ class ImportMatchDataCommandTest extends TestCase
         $this->assertSame(array_fill_keys(array_keys($groupTotals), 6), $groupTotals);
     }
 
+    public function test_it_replaces_group_stage_matches_and_clears_manual_standings(): void
+    {
+        $this->artisan('sports:import-json', [
+            'path' => database_path('data/world-cup-2026-fifa-snapshot.json'),
+        ])->assertExitCode(Command::SUCCESS);
+
+        $competition = Competition::query()->where('slug', 'copa-do-mundo-2026-fifa-snapshot')->firstOrFail();
+        $mexico = Team::query()->where('slug', 'mexico')->firstOrFail();
+        $africaDoSul = Team::query()->where('slug', 'africa-do-sul')->firstOrFail();
+
+        GameMatch::query()->create([
+            'competition_id' => $competition->id,
+            'home_team_id' => $africaDoSul->id,
+            'away_team_id' => $mexico->id,
+            'slug' => 'africa-do-sul-mexico-2026-06-24',
+            'stage' => 'group',
+            'group_name' => 'Grupo A',
+            'starts_at' => '2026-06-24 00:00:00',
+            'status' => 'scheduled',
+        ]);
+
+        $expectedDeletedMatches = GameMatch::query()->where('stage', 'group')->count();
+
+        $this->artisan('sports:import-match-json', [
+            'path' => database_path('data/match-world-cup-2026-official-group-stage.json'),
+            '--replace-group-stage' => true,
+        ])
+            ->expectsOutput("Jogos de grupo substituidos: {$expectedDeletedMatches}")
+            ->expectsOutput('Classificacao manual removida para recalculo pelos placares.')
+            ->expectsOutput('Jogos importados: 72')
+            ->assertExitCode(Command::SUCCESS);
+
+        $this->assertDatabaseMissing('matches', [
+            'slug' => 'africa-do-sul-mexico-2026-06-24',
+        ]);
+        $this->assertDatabaseHas('matches', [
+            'slug' => 'equador-alemanha-2026-06-25',
+            'stage' => 'group',
+            'starts_at' => '2026-06-25 17:00:00',
+            'status' => 'finished',
+            'home_score' => 2,
+            'away_score' => 1,
+        ]);
+        $this->assertSame(72, GameMatch::query()->where('stage', 'group')->count());
+        $this->assertArrayNotHasKey('standing', Team::query()->where('slug', 'mexico')->firstOrFail()->metadata);
+    }
+
     private function createCompetitionWithTeams(): Competition
     {
         $competition = Competition::query()->create([

@@ -13,7 +13,7 @@ class MatchDataImportRunner
     ) {
     }
 
-    public function run(string $path, bool $dryRun = false): MatchDataImportRunResult
+    public function run(string $path, bool $dryRun = false, ?callable $beforeImport = null): MatchDataImportRunResult
     {
         $importRun = SportsDataImport::query()->create([
             'source_path' => $path,
@@ -36,6 +36,8 @@ class MatchDataImportRunner
 
                 return new MatchDataImportRunResult($importRun->refresh(), $validation);
             }
+
+            $beforeImport?->call($this);
 
             $matchesImported = $this->importer->import($path);
 
