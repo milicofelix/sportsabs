@@ -90,4 +90,50 @@ class ManualStandingsTest extends TestCase
         $this->assertSame('paraguai', $standings['Grupo D'][1]['team']['slug']);
         $this->assertSame('australia', $standings['Grupo D'][2]['team']['slug']);
     }
+
+    public function test_standings_payload_marks_direct_third_place_and_eliminated_statuses(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa Teste',
+            'slug' => 'copa-teste',
+            'sport' => 'football',
+        ]);
+
+        foreach ([
+            ['México', 'mexico', 1, 7, 4, 4],
+            ['Coreia', 'coreia', 2, 4, 0, 2],
+            ['Tchéquia', 'tchequia', 3, 2, -1, 2],
+            ['África do Sul', 'africa-do-sul', 4, 1, -3, 1],
+        ] as [$name, $slug, $position, $points, $goalDifference, $goalsFor]) {
+            Team::query()->create([
+                'competition_id' => $competition->id,
+                'name' => $name,
+                'slug' => $slug,
+                'group_name' => 'Grupo A',
+                'metadata' => [
+                    'standing' => [
+                        'position' => $position,
+                        'played' => 3,
+                        'wins' => intdiv($points, 3),
+                        'draws' => $points % 3,
+                        'losses' => 0,
+                        'goals_for' => $goalsFor,
+                        'goals_against' => $goalsFor - $goalDifference,
+                        'goal_difference' => $goalDifference,
+                        'fair_play_points' => 0,
+                        'points' => $points,
+                    ],
+                ],
+            ]);
+        }
+
+        $standings = app(StandingsPayload::class)->forCompetition($competition);
+
+        $this->assertSame('direct', $standings['Grupo A'][0]['qualification_status']);
+        $this->assertSame('Classifica', $standings['Grupo A'][1]['qualification_label']);
+        $this->assertSame('third_qualified', $standings['Grupo A'][2]['qualification_status']);
+        $this->assertSame('Índice técnico', $standings['Grupo A'][2]['qualification_label']);
+        $this->assertSame('eliminated', $standings['Grupo A'][3]['qualification_status']);
+        $this->assertSame('Eliminado', $standings['Grupo A'][3]['qualification_label']);
+    }
 }

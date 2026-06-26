@@ -20,10 +20,10 @@ class GroupAnalysesPageTest extends TestCase
             'sport' => 'football',
             'season' => '2026',
         ]);
-        $holanda = $this->team($competition, 'Holanda', 'holanda', 1, 4, 4, 7, 3);
-        $japao = $this->team($competition, 'Japão', 'japao', 2, 4, 4, 6, 2);
-        $suecia = $this->team($competition, 'Suécia', 'suecia', 3, 3, 0, 6, 6);
-        $tunisia = $this->team($competition, 'Tunísia', 'tunisia', 4, 0, -8, 1, 9);
+        $holanda = $this->team($competition, 'Holanda', 'holanda', 1, 7, 6, 10, 4, played: 3);
+        $japao = $this->team($competition, 'Japão', 'japao', 2, 5, 4, 7, 3, played: 3);
+        $suecia = $this->team($competition, 'Suécia', 'suecia', 3, 4, 0, 7, 7, played: 3);
+        $tunisia = $this->team($competition, 'Tunísia', 'tunisia', 4, 0, -10, 2, 12, played: 3);
 
         GameMatch::query()->create([
             'competition_id' => $competition->id,
@@ -52,6 +52,7 @@ class GroupAnalysesPageTest extends TestCase
                 ->component('GroupAnalyses')
                 ->where('competition.slug', 'copa-teste')
                 ->where('groups.0.group', 'Grupo F')
+                ->where('groups.0.teams.2.status', 'Índice técnico')
                 ->where('groups.0.teams.3.status', 'Eliminado')
             );
     }
@@ -65,20 +66,21 @@ class GroupAnalysesPageTest extends TestCase
             'season' => '2026',
         ]);
 
-        $this->team($competition, 'México', 'mexico', 1, 6, 3, 3, 0, 'Grupo A');
-        $this->team($competition, 'Coreia', 'coreia', 2, 3, 0, 2, 2, 'Grupo A');
-        $this->team($competition, 'Tchéquia', 'tchequia', 3, 1, -1, 2, 3, 'Grupo A');
-        $this->team($competition, 'África do Sul', 'africa-do-sul', 4, 1, -2, 1, 3, 'Grupo A');
+        $this->team($competition, 'México', 'mexico', 1, 7, 4, 4, 0, 'Grupo A', played: 3);
+        $this->team($competition, 'Coreia', 'coreia', 2, 4, 0, 2, 2, 'Grupo A', played: 3);
+        $this->team($competition, 'Tchéquia', 'tchequia', 3, 2, -1, 2, 3, 'Grupo A', played: 3);
+        $this->team($competition, 'África do Sul', 'africa-do-sul', 4, 1, -3, 1, 4, 'Grupo A', played: 3);
 
         $this->get('/analises?competition='.$competition->slug)
             ->assertOk()
             ->assertInertia(fn ($page) => $page
                 ->where('groups.0.tone', 'confirmado')
                 ->where('groups.0.teams.0.status', '1º confirmado')
+                ->where('groups.0.teams.2.status', 'Índice técnico')
             );
     }
 
-    private function team(Competition $competition, string $name, string $slug, int $position, int $points, int $goalDifference, int $goalsFor, int $goalsAgainst, string $group = 'Grupo F'): Team
+    private function team(Competition $competition, string $name, string $slug, int $position, int $points, int $goalDifference, int $goalsFor, int $goalsAgainst, string $group = 'Grupo F', int $played = 2): Team
     {
         return Team::query()->create([
             'competition_id' => $competition->id,
@@ -89,7 +91,7 @@ class GroupAnalysesPageTest extends TestCase
             'metadata' => [
                 'standing' => [
                     'position' => $position,
-                    'played' => 2,
+                    'played' => $played,
                     'wins' => $points >= 3 ? 1 : 0,
                     'draws' => $points % 3,
                     'losses' => $position === 4 ? 2 : 0,

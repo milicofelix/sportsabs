@@ -83,6 +83,7 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                         <tr>
                             <th className="w-16 px-5 py-4 text-left">#</th>
                             <th className="px-4 py-4 text-left">Time</th>
+                            <th className="px-4 py-4 text-left">Status</th>
                             <th className="px-4 py-4 text-center">J</th>
                             <th className="px-4 py-4 text-center">C</th>
                             <th className="px-4 py-4 text-center">E</th>
@@ -96,8 +97,8 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                     </thead>
                     <tbody>
                         {rows.map((row) => (
-                            <tr key={row.team.slug} className="border-t border-white/8">
-                                <td className="border-l-2 border-l-[#29c65f] px-5 py-4 font-black text-white/70">{row.position}</td>
+                            <tr key={row.team.slug} className={`border-t border-white/8 ${rowBackground(row)}`}>
+                                <td className={`border-l-2 px-5 py-4 font-black text-white/70 ${rowBorder(row)}`}>{row.position}</td>
                                 <td className="px-4 py-4">
                                     <div className="flex items-center gap-3">
                                         <FavoriteTeamButton teamSlug={row.team.slug} variant="icon" />
@@ -106,6 +107,9 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                                             {row.team.name}
                                         </Link>
                                     </div>
+                                </td>
+                                <td className="px-4 py-4">
+                                    <QualificationBadge row={row} />
                                 </td>
                                 <td className="px-4 py-4 text-center">{row.played}</td>
                                 <td className="px-4 py-4 text-center">{row.wins}</td>
@@ -123,6 +127,64 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
             </div>
         </section>
     );
+}
+
+function QualificationBadge({ row }: { row: StandingRow }) {
+    const className = badgeClass(row.qualification_status);
+
+    return (
+        <span className={`inline-flex min-w-28 justify-center rounded-md border px-2.5 py-1.5 text-[11px] font-black uppercase ${className}`}>
+            {row.qualification_label ?? 'A definir'}
+        </span>
+    );
+}
+
+function badgeClass(status?: string) {
+    if (status === 'direct') {
+        return 'border-[#29c65f]/35 bg-[#29c65f]/14 text-[#a7f8bf]';
+    }
+
+    if (status === 'third_qualified') {
+        return 'border-cyan-300/30 bg-cyan-400/12 text-cyan-100';
+    }
+
+    if (status === 'eliminated') {
+        return 'border-red-300/30 bg-red-500/12 text-red-100';
+    }
+
+    return 'border-amber-300/30 bg-amber-400/10 text-amber-100';
+}
+
+function rowBackground(row: StandingRow) {
+    if (row.qualification_status === 'direct') {
+        return 'bg-[#29c65f]/[0.045]';
+    }
+
+    if (row.qualification_status === 'third_qualified') {
+        return 'bg-cyan-400/[0.045]';
+    }
+
+    if (row.qualification_status === 'eliminated') {
+        return 'bg-red-500/[0.04]';
+    }
+
+    return '';
+}
+
+function rowBorder(row: StandingRow) {
+    if (row.qualification_status === 'direct') {
+        return 'border-l-[#29c65f]';
+    }
+
+    if (row.qualification_status === 'third_qualified') {
+        return 'border-l-cyan-300';
+    }
+
+    if (row.qualification_status === 'eliminated') {
+        return 'border-l-red-400';
+    }
+
+    return 'border-l-amber-300';
 }
 
 function Metric({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: string | number }) {

@@ -18,6 +18,7 @@ type GroupTeamStatus = {
     goal_difference: number;
     max_points: number;
     status: string;
+    qualification_status?: string;
 };
 
 type RemainingMatch = {
@@ -162,6 +163,7 @@ function GroupAnalysisCard({ group }: { group: GroupAnalysis }) {
                                 <tr>
                                     <th className="py-3 text-left">#</th>
                                     <th className="py-3 text-left">Time</th>
+                                    <th className="py-3 text-left">Status</th>
                                     <th className="py-3 text-center">J</th>
                                     <th className="py-3 text-center">M</th>
                                     <th className="py-3 text-center">S</th>
@@ -171,13 +173,18 @@ function GroupAnalysisCard({ group }: { group: GroupAnalysis }) {
                             </thead>
                             <tbody className="divide-y divide-white/8">
                                 {group.standings.map((row) => (
-                                    <tr key={row.team.slug}>
+                                    <tr key={row.team.slug} className={analysisRowBackground(row.qualification_status)}>
                                         <td className="py-3 pr-3 font-black text-white/62">{row.position}</td>
                                         <td className="py-3">
                                             <Link className="flex items-center gap-3 font-black hover:text-[#29c65f]" href={`/times/${row.team.slug}`}>
                                                 <TeamAvatar team={row.team} />
                                                 {row.team.name}
                                             </Link>
+                                        </td>
+                                        <td className="py-3">
+                                            <span className={`inline-flex min-w-28 justify-center rounded-md border px-2.5 py-1.5 text-[11px] font-black uppercase ${statusBadgeClass(row.qualification_status)}`}>
+                                                {row.qualification_label ?? 'A definir'}
+                                            </span>
                                         </td>
                                         <td className="py-3 text-center">{row.played}</td>
                                         <td className="py-3 text-center">{row.goals_for}</td>
@@ -242,11 +249,7 @@ function GroupAnalysisCard({ group }: { group: GroupAnalysis }) {
 }
 
 function TeamStatus({ team }: { team: GroupTeamStatus }) {
-    const statusClass = team.status === 'Eliminado'
-        ? 'border-red-300/25 bg-red-400/10 text-red-100'
-        : team.status === 'Na zona' || team.status === '1º confirmado'
-            ? 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#a7f8bf]'
-            : 'border-amber-300/25 bg-amber-400/10 text-amber-100';
+    const statusClass = statusBadgeClass(team.qualification_status, team.status);
 
     return (
         <div className="flex items-center justify-between gap-3 rounded-md border border-white/10 bg-[#0d1720] p-3">
@@ -260,6 +263,38 @@ function TeamStatus({ team }: { team: GroupTeamStatus }) {
             <span className={`whitespace-nowrap rounded-md border px-2.5 py-1.5 text-[11px] font-black uppercase ${statusClass}`}>{team.status}</span>
         </div>
     );
+}
+
+function statusBadgeClass(status?: string, label?: string) {
+    if (status === 'direct' || label === '1º confirmado') {
+        return 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#a7f8bf]';
+    }
+
+    if (status === 'third_qualified') {
+        return 'border-cyan-300/30 bg-cyan-400/12 text-cyan-100';
+    }
+
+    if (status === 'eliminated') {
+        return 'border-red-300/25 bg-red-400/10 text-red-100';
+    }
+
+    return 'border-amber-300/25 bg-amber-400/10 text-amber-100';
+}
+
+function analysisRowBackground(status?: string) {
+    if (status === 'direct') {
+        return 'bg-[#29c65f]/[0.045]';
+    }
+
+    if (status === 'third_qualified') {
+        return 'bg-cyan-400/[0.045]';
+    }
+
+    if (status === 'eliminated') {
+        return 'bg-red-500/[0.04]';
+    }
+
+    return '';
 }
 
 function Metric({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: number }) {

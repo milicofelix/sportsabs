@@ -34,13 +34,13 @@ class GroupAnalysisAgent
         $leader = $rows[0] ?? null;
         $second = $rows[1] ?? null;
         $third = $rows[2] ?? null;
-        $secondPoints = $second['points'] ?? 0;
-        $leaderConfirmed = $this->isEarlyGroupWinner($leader);
+        $thirdPoints = $third['points'] ?? 0;
+        $leaderConfirmed = $this->isGroupWinnerConfirmed($leader, collect($rows));
         $contenders = collect($rows)
-            ->filter(fn (array $row) => $this->maxPoints($row) >= $secondPoints)
+            ->filter(fn (array $row) => $this->maxPoints($row) >= $thirdPoints && ($row['qualification_status'] ?? null) !== 'eliminated')
             ->values();
         $eliminated = collect($rows)
-            ->filter(fn (array $row) => $this->maxPoints($row) < $secondPoints)
+            ->filter(fn (array $row) => ($row['qualification_status'] ?? null) === 'eliminated')
             ->values();
         $decisiveMatch = $this->decisiveMatch($remainingMatches, $contenders);
 
@@ -56,7 +56,8 @@ class GroupAnalysisAgent
                 'points' => $row['points'],
                 'goal_difference' => $row['goal_difference'],
                 'max_points' => $this->maxPoints($row),
-                'status' => $this->teamStatus($row, $secondPoints, $leaderConfirmed),
+                'status' => $this->teamStatus($row, $leaderConfirmed),
+                'qualification_status' => $row['qualification_status'] ?? 'outside',
             ])->all(),
             'remaining_matches' => $remainingMatches->map(fn (GameMatch $match) => [
                 'slug' => $match->slug,
@@ -75,15 +76,15 @@ class GroupAnalysisAgent
         }
 
         if ($leaderConfirmed) {
-            return "{$leader['team']['name']} ja esta confirmado em primeiro; a outra vaga segue em disputa";
+            return "{$leader['team']['name']} ja esta confirmado em primeiro; as demais vagas seguem em disputa";
         }
 
         if ($contenders->count() >= 3) {
-            return "{$leader['team']['name']}, {$second['team']['name']} e {$third['team']['name']} disputam a classificacao";
+            return "{$leader['team']['name']}, {$second['team']['name']} e {$third['team']['name']} estao na zona de classificacao";
         }
 
         if ($eliminated->count() > 0) {
-            return "{$leader['team']['name']} e {$second['team']['name']} controlam a zona de classificacao";
+            return "{$leader['team']['name']}, {$second['team']['name']} e {$third['team']['name']} controlam a zona de classificacao";
         }
 
         return "Disputa aberta no topo do grupo";
@@ -91,7 +92,7 @@ class GroupAnalysisAgent
 
     private function summary(string $groupName, ?array $leader, ?array $second, ?array $third, Collection $contenders, Collection $eliminated, ?GameMatch $decisiveMatch, Collection $remainingMatches, bool $leaderConfirmed): string
     {
-        if (! $leader || ! $second) {
+        if (! $leader || ! $second || ! $third) {
             return "{$groupName} ainda precisa de mais dados para uma analise consistente.";
         }
 
@@ -102,11 +103,11 @@ class GroupAnalysisAgent
 
         if ($leaderConfirmed) {
             $parts[] = "{$leader['team']['name']} ja esta matematicamente confirmado em primeiro lugar do {$groupName} e aparece no mata-mata aguardando adversario.";
-            $parts[] = "A disputa principal agora fica pela segunda vaga, com {$second['team']['name']} na zona de classificacao e {$third['team']['name']} ainda tentando pressionar.";
+            $parts[] = "{$second['team']['name']} esta na zona direta, enquanto {$third['team']['name']} briga pelo indice tecnico dos melhores terceiros.";
         } elseif ($contenders->count() >= 3 && $third) {
-            $parts[] = "A classificacao esta bem disputada: {$leader['team']['name']}, {$second['team']['name']} e {$third['team']['name']} ainda brigam diretamente pelas primeiras posicoes.";
+            $parts[] = "A classificacao esta bem disputada: {$leader['team']['name']} e {$second['team']['name']} ocupam as vagas diretas, enquanto {$third['team']['name']} aparece na corrida pelo indice tecnico.";
         } else {
-            $parts[] = "{$leader['team']['name']} lidera o {$groupName}, enquanto {$second['team']['name']} ocupa a segunda posicao.";
+            $parts[] = "{$leader['team']['name']} lidera o {$groupName}, {$second['team']['name']} ocupa a segunda posicao e {$third['team']['name']} fecha a zona de classificacao no momento.";
         }
 
         if (! $leaderConfirmed) {
@@ -122,7 +123,7 @@ class GroupAnalysisAgent
 
         if ($eliminated->isNotEmpty()) {
             $names = $eliminated->pluck('team.name')->join(', ', ' e ');
-            $parts[] = "{$names} ja nao alcanca a pontuacao atual do segundo colocado e aparece em situacao de eliminacao.";
+            $parts[] = "{$names} aparece em situacao de eliminacao.";
         }
 
         return implode(' ', $parts);
@@ -133,10 +134,10 @@ class GroupAnalysisAgent
         return array_values(array_filter([
             $leaderConfirmed && $leader ? "{$leader['team']['name']} ja esta confirmado em primeiro lugar." : null,
             $leader ? "{$leader['team']['name']} tem {$leader['points']} pontos e saldo ".($leader['goal_difference'] > 0 ? '+'.$leader['goal_difference'] : $leader['goal_difference']).'.' : null,
-            ! $leaderConfirmed && $contenders->count() >= 3 && $third ? "{$third['team']['name']} ainda tem margem para entrar na zona de classificacao." : null,
-            $leaderConfirmed && $third ? "{$third['team']['name']} ainda mira a segunda vaga do grupo." : null,
+            ! $leaderConfirmed && $third ? "{$third['team']['name']} ocupa a zona de indice tecnico no momento." : null,
+            $leaderConfirmed && $third ? "{$third['team']['name']} ainda mira consolidar vaga pelo indice tecnico." : null,
             $decisiveMatch ? "Confronto direto: {$decisiveMatch->homeTeam->name} x {$decisiveMatch->awayTeam->name}." : null,
-            $eliminated->isNotEmpty() ? 'Ha time sem alcance matematico para o top 2 atual.' : null,
+            $eliminated->isNotEmpty() ? 'Ha time fora da zona de classificacao ao mata-mata.' : null,
         ]));
     }
 
@@ -150,17 +151,19 @@ class GroupAnalysisAgent
         });
     }
 
-    private function teamStatus(array $row, int $secondPoints, bool $leaderConfirmed): string
+    private function teamStatus(array $row, bool $leaderConfirmed): string
     {
         if ($leaderConfirmed && $row['position'] === 1) {
             return '1º confirmado';
         }
 
-        if ($row['position'] <= 2) {
-            return 'Na zona';
-        }
-
-        return $this->maxPoints($row) >= $secondPoints ? 'Ainda disputa' : 'Eliminado';
+        return $row['qualification_label'] ?? match ($row['qualification_status'] ?? 'outside') {
+            'direct' => 'Classifica',
+            'third_qualified' => 'Índice técnico',
+            'third_risk' => '3º em risco',
+            'eliminated' => 'Eliminado',
+            default => 'Fora da zona',
+        };
     }
 
     private function maxPoints(array $row): int
@@ -181,13 +184,19 @@ class GroupAnalysisAgent
         return $eliminated->isNotEmpty() ? 'definindo' : 'aberto';
     }
 
-    private function isEarlyGroupWinner(?array $leader): bool
+    private function isGroupWinnerConfirmed(?array $leader, Collection $rows): bool
     {
         if (! $leader) {
             return false;
         }
 
-        return ($leader['played'] ?? 0) >= 2 && ($leader['points'] ?? 0) >= 6;
+        if (($leader['played'] ?? 0) >= 3) {
+            return true;
+        }
+
+        return $rows
+            ->reject(fn (array $row) => $row['team']['slug'] === $leader['team']['slug'])
+            ->every(fn (array $row) => $this->maxPoints($row) < $leader['points']);
     }
 
     private function teamPayload($team): array

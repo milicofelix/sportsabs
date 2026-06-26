@@ -30,6 +30,8 @@ export type StandingRow = {
     goal_difference: number;
     fair_play_points?: number | null;
     points: number;
+    qualification_status?: 'direct' | 'third_qualified' | 'third_risk' | 'outside' | 'eliminated' | string;
+    qualification_label?: string;
 };
 
 export type TopScorer = {
