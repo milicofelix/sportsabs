@@ -134,6 +134,75 @@ class KnockoutPageTest extends TestCase
         $this->assertNull($j76['home']);
     }
 
+    public function test_it_allocates_current_qualified_third_place_teams_without_repeating_them(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa Teste',
+            'slug' => 'copa-teste',
+            'sport' => 'football',
+        ]);
+
+        foreach ([
+            'A' => [['mexico', 'Mexico', 7, 4], ['coreia', 'Coreia', 4, 1], ['coreia-terceira', 'Coreia 3', 3, -1], ['africa-do-sul', 'Africa do Sul', 1, -4]],
+            'B' => [['canada', 'Canada', 7, 6], ['suica', 'Suica', 5, 3], ['bosnia', 'Bosnia', 4, -1], ['catar', 'Catar', 0, -8]],
+            'C' => [['brasil', 'Brasil', 7, 6], ['marrocos', 'Marrocos', 7, 3], ['escocia', 'Escocia', 3, -3], ['haiti', 'Haiti', 0, -6]],
+            'D' => [['eua', 'EUA', 6, 4], ['australia', 'Australia', 4, 0], ['paraguai', 'Paraguai', 4, -2], ['turquia', 'Turquia', 3, -2]],
+            'E' => [['alemanha', 'Alemanha', 6, 6], ['costa-do-marfim', 'Costa do Marfim', 6, 2], ['equador', 'Equador', 4, 0], ['curacau', 'Curacao', 1, -8]],
+            'F' => [['holanda', 'Holanda', 7, 6], ['japao', 'Japao', 5, 4], ['suecia', 'Suecia', 4, 0], ['tunisia', 'Tunisia', 0, -10]],
+            'G' => [['nova-zelandia', 'Nova Zelandia', 4, 1], ['belgica', 'Belgica', 4, 1], ['ira', 'Ira', 3, 0], ['egito', 'Egito', 2, -2]],
+            'H' => [['espanha', 'Espanha', 5, 2], ['arabia-saudita', 'Arabia Saudita', 4, 1], ['uruguai', 'Uruguai', 2, -1], ['cabo-verde', 'Cabo Verde', 2, -2]],
+            'I' => [['franca', 'Franca', 7, 5], ['noruega', 'Noruega', 6, 4], ['senegal', 'Senegal', 3, 2], ['iraque', 'Iraque', 1, -6]],
+            'J' => [['argentina', 'Argentina', 6, 3], ['austria', 'Austria', 6, 2], ['argelia', 'Argelia', 3, -2], ['jordania', 'Jordania', 3, -3]],
+            'K' => [['colombia', 'Colombia', 7, 4], ['portugal', 'Portugal', 5, 2], ['congo', 'Congo', 4, 1], ['uzbequistao', 'Uzbequistao', 0, -7]],
+            'L' => [['inglaterra', 'Inglaterra', 6, 4], ['croacia', 'Croacia', 4, 1], ['gana', 'Gana', 4, 0], ['panama', 'Panama', 2, -5]],
+        ] as $group => $teams) {
+            foreach ($teams as $index => [$slug, $name, $points, $goalDifference]) {
+                $this->createStandingTeam($competition, "Grupo {$group}", $slug, $name, $index + 1, $points, $goalDifference);
+            }
+        }
+
+        $matches = collect(app(KnockoutBracket::class)->forCompetition($competition)['matches']);
+        $j79 = $matches->firstWhere('code', 'J79');
+        $j77 = $matches->firstWhere('code', 'J77');
+
+        $this->assertSame('mexico', $j79['home']['slug']);
+        $this->assertSame('equador', $j79['away']['slug']);
+        $this->assertSame('franca', $j77['home']['slug']);
+        $this->assertSame('suecia', $j77['away']['slug']);
+
+        $thirdPlaceAwaySlugs = $matches
+            ->whereIn('code', ['J74', 'J77', 'J79', 'J80', 'J81', 'J82', 'J85', 'J87'])
+            ->pluck('away.slug')
+            ->all();
+
+        $this->assertSameSize($thirdPlaceAwaySlugs, array_unique($thirdPlaceAwaySlugs));
+    }
+
+    private function createStandingTeam(Competition $competition, string $group, string $slug, string $name, int $position, int $points, int $goalDifference): void
+    {
+        Team::query()->create([
+            'competition_id' => $competition->id,
+            'name' => $name,
+            'slug' => $slug,
+            'short_name' => strtoupper(substr($slug, 0, 3)),
+            'group_name' => $group,
+            'metadata' => [
+                'standing' => [
+                    'position' => $position,
+                    'played' => 3,
+                    'wins' => intdiv($points, 3),
+                    'draws' => $points % 3,
+                    'losses' => 0,
+                    'goals_for' => 5 + $goalDifference,
+                    'goals_against' => 5,
+                    'goal_difference' => $goalDifference,
+                    'fair_play_points' => 0,
+                    'points' => $points,
+                ],
+            ],
+        ]);
+    }
+
     private function createCompetition(): Competition
     {
         $competition = Competition::query()->create([

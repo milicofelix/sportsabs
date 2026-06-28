@@ -26,11 +26,12 @@ class KnockoutBracket
         $losers = [];
         $winners = [];
         $matches = [];
+        $thirdPlaceAllocation = $this->thirdPlaceAllocation($standings);
 
         foreach ($this->definitions() as $definition) {
             $stored = $storedMatches->get($definition['code']);
-            $home = $this->resolveSlot($definition['home'], $standings, $winners, $losers);
-            $away = $this->resolveSlot($definition['away'], $standings, $winners, $losers);
+            $home = $this->resolveSlot($definition['home'], $standings, $winners, $losers, $definition, $thirdPlaceAllocation);
+            $away = $this->resolveSlot($definition['away'], $standings, $winners, $losers, $definition, $thirdPlaceAllocation);
 
             if ($stored) {
                 $home = $this->teamPayload($stored->homeTeam);
@@ -120,7 +121,7 @@ class KnockoutBracket
         );
     }
 
-    private function resolveSlot(string $slot, array $standings, array $winners, array $losers): ?array
+    private function resolveSlot(string $slot, array $standings, array $winners, array $losers, array $definition, array $thirdPlaceAllocation): ?array
     {
         if (str_starts_with($slot, 'W')) {
             return $winners['J'.substr($slot, 1)] ?? null;
@@ -135,7 +136,7 @@ class KnockoutBracket
         }
 
         if (preg_match('/^3([A-L]+)$/', $slot, $matches)) {
-            return $this->resolveThirdPlaceSlot($matches[1], $standings);
+            return $this->resolveThirdPlaceSlot($matches[1], $standings, $definition, $thirdPlaceAllocation);
         }
 
         return null;
@@ -174,7 +175,7 @@ class KnockoutBracket
         return ($leader['played'] ?? 0) >= 2 && ($leader['points'] ?? 0) >= 6;
     }
 
-    private function resolveThirdPlaceSlot(string $groups, array $standings): ?array
+    private function resolveThirdPlaceSlot(string $groups, array $standings, array $definition, array $thirdPlaceAllocation): ?array
     {
         $candidates = collect(str_split($groups))
             ->map(fn (string $group) => $standings['Grupo '.$group][2] ?? null)
@@ -185,7 +186,102 @@ class KnockoutBracket
             return null;
         }
 
+        $winnerSlot = $definition['home'];
+        $allocatedGroup = $thirdPlaceAllocation[$winnerSlot] ?? null;
+
+        if ($allocatedGroup && str_contains($groups, $allocatedGroup)) {
+            return $standings['Grupo '.$allocatedGroup][2]['team'] ?? null;
+        }
+
         return $this->bestThirdPlaceCandidate($candidates);
+    }
+
+    private function thirdPlaceAllocation(array $standings): array
+    {
+        $groups = collect($standings)
+            ->map(fn (array $rows, string $groupName) => [
+                'group' => str_replace('Grupo ', '', $groupName),
+                'row' => $rows[2] ?? null,
+            ])
+            ->filter(fn (array $group) => ($group['row']['qualification_status'] ?? null) === 'third_qualified')
+            ->pluck('group')
+            ->sort()
+            ->values()
+            ->implode('');
+
+        return $this->officialThirdPlaceAllocationMap()[$groups]
+            ?? $this->fallbackThirdPlaceAllocation($standings, $groups);
+    }
+
+    private function fallbackThirdPlaceAllocation(array $standings, string $qualifiedGroups): array
+    {
+        if (strlen($qualifiedGroups) !== 8) {
+            return [];
+        }
+
+        $definitions = collect($this->definitions())
+            ->filter(fn (array $definition) => preg_match('/^1[A-L]$/', $definition['home']) && preg_match('/^3([A-L]+)$/', $definition['away']))
+            ->mapWithKeys(fn (array $definition) => [
+                $definition['home'] => collect(str_split(substr($definition['away'], 1)))
+                    ->intersect(str_split($qualifiedGroups))
+                    ->values()
+                    ->all(),
+            ])
+            ->all();
+
+        return $this->solveThirdPlaceAllocation($definitions);
+    }
+
+    private function solveThirdPlaceAllocation(array $definitions, array $used = [], array $allocation = []): array
+    {
+        if ($definitions === []) {
+            return $allocation;
+        }
+
+        uasort($definitions, fn (array $left, array $right) => count(array_diff($left, $used)) <=> count(array_diff($right, $used)));
+        $winnerSlot = array_key_first($definitions);
+        $candidates = array_values(array_diff($definitions[$winnerSlot], $used));
+        unset($definitions[$winnerSlot]);
+
+        foreach ($candidates as $group) {
+            $resolved = $this->solveThirdPlaceAllocation(
+                $definitions,
+                [...$used, $group],
+                [...$allocation, $winnerSlot => $group],
+            );
+
+            if ($resolved !== []) {
+                return $resolved;
+            }
+        }
+
+        return [];
+    }
+
+    private function officialThirdPlaceAllocationMap(): array
+    {
+        return [
+            'BDEFIJKL' => [
+                '1A' => 'E',
+                '1B' => 'J',
+                '1D' => 'B',
+                '1E' => 'D',
+                '1G' => 'I',
+                '1I' => 'F',
+                '1K' => 'L',
+                '1L' => 'K',
+            ],
+            'BDEFGIKL' => [
+                '1A' => 'E',
+                '1B' => 'G',
+                '1D' => 'B',
+                '1E' => 'D',
+                '1G' => 'I',
+                '1I' => 'F',
+                '1K' => 'L',
+                '1L' => 'K',
+            ],
+        ];
     }
 
     private function bestThirdPlaceCandidate(Collection $candidates): ?array

@@ -1,6 +1,7 @@
 import { Head, Link } from '@inertiajs/react';
 import { motion } from 'motion/react';
 import { ChevronDown, ChevronRight } from 'lucide-react';
+import { useMemo, useState } from 'react';
 import { AppShell } from '../Components/AppShell';
 import { FavoriteTeamButton } from '../Components/FavoriteTeamButton';
 import { TeamAvatar } from '../Components/TeamAvatar';
@@ -51,7 +52,10 @@ const newsItems = [
 ];
 
 export default function Dashboard({ competition, competitions, standings, upcomingMatches, recentMatches, topScorers, topAssists, cards }: Props) {
-    const [groupName, rows] = Object.entries(standings)[0] ?? ['Grupo A', []];
+    const groupNames = useMemo(() => Object.keys(standings), [standings]);
+    const [selectedGroup, setSelectedGroup] = useState(groupNames[0] ?? 'Grupo A');
+    const activeGroup = standings[selectedGroup] ? selectedGroup : (groupNames[0] ?? 'Grupo A');
+    const rows = standings[activeGroup] ?? [];
 
     return (
         <AppShell competitionName={competition.name}>
@@ -63,7 +67,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                 <div className="grid gap-6">
                     <section className="grid gap-6 xl:grid-cols-[minmax(0,0.95fr)_minmax(380px,1fr)]">
                         <HeroCard competitionName={competition.name} />
-                        <Panel title="Proximos jogos" action="Ver todos">
+                        <Panel title="Proximos jogos" action="Ver todos" actionHref="/jogos?status=scheduled">
                             <div className="divide-y divide-white/9">
                                 {upcomingMatches.slice(0, 3).map((match) => (
                                     <UpcomingMatch key={match.slug} match={match} />
@@ -72,9 +76,9 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                         </Panel>
                     </section>
 
-                    <StandingsPanel groupName={groupName} rows={rows.slice(0, 4)} />
+                    <StandingsPanel groupName={activeGroup} groupNames={groupNames} onGroupChange={setSelectedGroup} rows={rows.slice(0, 4)} />
 
-                    <Panel title="Ultimos resultados" action="Ver todos">
+                    <Panel title="Ultimos resultados" action="Ver todos" actionHref="/jogos?status=finished">
                         <div className="divide-y divide-white/8">
                             {recentMatches.map((match) => (
                                 <ResultRow key={match.slug} match={match} />
@@ -86,6 +90,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                 <aside className="grid content-start gap-6">
                     <RankingPanel
                         title="Artilharia"
+                        actionHref="/estatisticas"
                         rows={topScorers.map((scorer) => ({
                             key: `${scorer.player_name}-${scorer.team?.slug}`,
                             name: scorer.player_name,
@@ -95,6 +100,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                     />
                     <RankingPanel
                         title="Assistencias"
+                        actionHref="/estatisticas"
                         rows={topAssists.map((assistant) => ({
                             key: `${assistant.player_name}-${assistant.team?.slug}`,
                             name: assistant.player_name,
@@ -104,6 +110,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                     />
                     <RankingPanel
                         title="Cartoes"
+                        actionHref="/estatisticas"
                         rows={cards.map((card) => ({
                             key: `${card.player_name}-${card.team?.slug}`,
                             name: card.player_name,
@@ -170,23 +177,44 @@ function HeroCard({ competitionName }: { competitionName: string }) {
                 <p className="mt-5 text-sm font-medium leading-6 text-white/72">
                     Acompanhe todas as emocoes da Copa do Mundo 2026 em tempo real.
                 </p>
-                <button className="mt-7 h-11 rounded-md border border-white/14 bg-white/8 px-5 text-sm font-black text-white transition hover:bg-white/14" type="button">
+                <Link className="mt-7 inline-flex h-11 items-center rounded-md border border-white/14 bg-white/8 px-5 text-sm font-black text-white transition hover:bg-white/14" href="/jogos">
                     Ver jogos
-                </button>
+                </Link>
             </div>
         </motion.div>
     );
 }
 
-function StandingsPanel({ groupName, rows }: { groupName: string; rows: StandingRow[] }) {
+function StandingsPanel({
+    groupName,
+    groupNames,
+    onGroupChange,
+    rows,
+}: {
+    groupName: string;
+    groupNames: string[];
+    onGroupChange: (groupName: string) => void;
+    rows: StandingRow[];
+}) {
     return (
         <Panel
             title="Classificacao - Grupos"
             headerSlot={
-                <button className="flex h-10 items-center gap-3 rounded-md border border-white/12 px-4 text-sm font-medium text-white/82" type="button">
-                    {groupName}
-                    <ChevronDown className="h-4 w-4" />
-                </button>
+                <div className="relative">
+                    <select
+                        aria-label="Selecionar grupo"
+                        className="h-10 appearance-none rounded-md border border-white/12 bg-[#0d1720] pl-4 pr-10 text-sm font-medium text-white/82 outline-none transition hover:border-[#29c65f]/45 focus:border-[#29c65f]/70"
+                        onChange={(event) => onGroupChange(event.target.value)}
+                        value={groupName}
+                    >
+                        {groupNames.map((item) => (
+                            <option key={item} value={item}>
+                                {item}
+                            </option>
+                        ))}
+                    </select>
+                    <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/58" />
+                </div>
             }
         >
             <div className="overflow-x-auto">
@@ -234,10 +262,10 @@ function StandingsPanel({ groupName, rows }: { groupName: string; rows: Standing
                 </table>
             </div>
             <div className="flex justify-center border-t border-white/8 px-5 py-4">
-                <button className="flex items-center gap-2 text-sm font-medium text-white hover:text-[#29c65f]" type="button">
+                <Link className="flex items-center gap-2 text-sm font-medium text-white hover:text-[#29c65f]" href="/classificacao">
                     Ver classificacao completa
                     <ChevronRight className="h-4 w-4" />
-                </button>
+                </Link>
             </div>
         </Panel>
     );
@@ -281,13 +309,15 @@ function ResultRow({ match }: { match: MatchSummary }) {
 
 function RankingPanel({
     title,
+    actionHref,
     rows,
 }: {
     title: string;
+    actionHref: string;
     rows: Array<{ key: string; name: string; team: TeamSummary | null; value: number; meta?: string }>;
 }) {
     return (
-        <Panel title={title} action="Ver todos">
+        <Panel title={title} action="Ver todos" actionHref={actionHref}>
             <div className="divide-y divide-white/8">
                 {rows.map((row, index) => (
                     <div key={row.key} className="grid grid-cols-[28px_44px_1fr_46px] items-center gap-3 px-5 py-4 text-sm text-white">
@@ -311,7 +341,7 @@ function RankingPanel({
 
 function NewsPanel() {
     return (
-        <Panel title="Noticias em destaque" action="Ver todas">
+        <Panel title="Noticias em destaque" action="Ver todas" actionHref="/noticias">
             <div className="divide-y divide-white/8 px-5">
                 {newsItems.map((item) => (
                     <article key={item.title} className="grid grid-cols-[150px_1fr] gap-4 py-4 max-sm:grid-cols-1">
@@ -332,11 +362,13 @@ function NewsPanel() {
 function Panel({
     title,
     action,
+    actionHref,
     headerSlot,
     children,
 }: {
     title: string;
     action?: string;
+    actionHref?: string;
     headerSlot?: React.ReactNode;
     children: React.ReactNode;
 }) {
@@ -344,7 +376,13 @@ function Panel({
         <section className="overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10">
             <header className="flex min-h-[58px] items-center justify-between gap-4 border-b border-white/9 px-5">
                 <h2 className="text-base font-black text-white">{title}</h2>
-                {headerSlot ?? (action && <button className="text-sm font-black text-[#29c65f]" type="button">{action}</button>)}
+                {headerSlot ?? (
+                    action && (
+                        <Link className="text-sm font-black text-[#29c65f] transition hover:text-[#a7f8bf]" href={actionHref ?? '#'}>
+                            {action}
+                        </Link>
+                    )
+                )}
             </header>
             {children}
         </section>
