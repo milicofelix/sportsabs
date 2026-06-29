@@ -1,5 +1,6 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
 import { Maximize2, Minimize2, Save, Trophy } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { AppShell } from '../Components/AppShell';
 import { TeamAvatar } from '../Components/TeamAvatar';
@@ -96,6 +97,11 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     const finalMatch = matches.J104 ?? matches.J64;
     const thirdPlaceMatch = matches.J103 ?? matches.J63;
     const sideColumnCount = visualLayout.left.length;
+    const champion = winnerTeam(finalMatch);
+    const championSignature = champion && finalMatch
+        ? `${competition.slug}-${finalMatch.code}-${champion.slug}-${finalMatch.home_score}-${finalMatch.away_score}-${finalMatch.home_penalty_score ?? 'x'}-${finalMatch.away_penalty_score ?? 'x'}`
+        : null;
+    const [celebration, setCelebration] = useState<{ signature: string; team: TeamSummary } | null>(null);
 
     useEffect(() => {
         const scroller = bracketScrollerRef.current;
@@ -124,9 +130,29 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
         };
     }, [isFocusMode]);
 
+    useEffect(() => {
+        if (!champion || !championSignature) {
+            return;
+        }
+
+        const storageKey = `arena-abs-champion-celebration:${championSignature}`;
+
+        if (window.sessionStorage.getItem(storageKey)) {
+            return;
+        }
+
+        window.sessionStorage.setItem(storageKey, 'shown');
+        setCelebration({ signature: championSignature, team: champion });
+
+        const timeout = window.setTimeout(() => setCelebration(null), 5600);
+
+        return () => window.clearTimeout(timeout);
+    }, [champion, championSignature]);
+
     return (
         <AppShell competitionName="Mata-mata">
             <Head title="Mata-mata" />
+            <ChampionCelebration celebration={celebration} />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-slate-900/80 p-6 shadow-2xl shadow-black/10">
                 <div className="flex flex-wrap items-start justify-between gap-5">
@@ -307,6 +333,7 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
     const regularScoreIncomplete = homeScore === '' || awayScore === '';
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
+    const winner = winnerSide(match);
 
     useEffect(() => {
         setHomeScore(match.home_score ?? '');
@@ -332,18 +359,20 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
     };
 
     return (
-        <article
+        <motion.article
+            animate={winner ? { boxShadow: ['0 10px 18px rgba(15, 23, 42, 0.10)', '0 0 34px rgba(245, 158, 11, 0.40)', '0 10px 18px rgba(15, 23, 42, 0.10)'] } : undefined}
             className="rounded-md border bg-white p-3 shadow-lg shadow-slate-900/10"
-            style={{ borderColor: '#cbd5e1', color: '#0f172a' }}
+            style={{ borderColor: winner ? '#f59e0b' : '#cbd5e1', color: '#0f172a' }}
+            transition={{ duration: 1.8, repeat: winner ? 2 : 0 }}
         >
             <div className="mb-3 flex items-center justify-between text-[11px] font-black" style={{ color: '#475569' }}>
                 <span>{match.code}</span>
                 <span>{formatDate(match.starts_at)}</span>
             </div>
             <div className="grid items-center gap-2" style={{ gridTemplateColumns: '1fr 40px 1fr' }}>
-                <FinalTeamLine align="right" score={homeScore} setScore={setHomeScore} team={match.home} />
+                <FinalTeamLine align="right" isWinner={winner === 'home'} score={homeScore} setScore={setHomeScore} team={match.home} />
                 <span className="text-center text-xs font-black" style={{ color: '#64748b' }}>x</span>
-                <FinalTeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
+                <FinalTeamLine isWinner={winner === 'away'} score={awayScore} setScore={setAwayScore} team={match.away} />
             </div>
             {showPenaltyFields && (
                 <PenaltyScoreFields
@@ -364,7 +393,7 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
                 <Save className="h-4 w-4" />
                 Salvar placar
             </button>
-        </article>
+        </motion.article>
     );
 }
 
@@ -373,8 +402,10 @@ function FinalTeamLine({
     score,
     setScore,
     team,
+    isWinner = false,
 }: {
     align?: 'left' | 'right';
+    isWinner?: boolean;
     score: number | string;
     setScore: (value: string) => void;
     team: TeamSummary | null;
@@ -382,12 +413,23 @@ function FinalTeamLine({
     return (
         <div className={`grid items-center gap-2 ${align === 'right' ? 'text-right' : ''}`} style={{ gridTemplateColumns: align === 'right' ? '44px 1fr' : '1fr 44px' }}>
             {align === 'left' && (
-                <div className="flex h-10 min-w-0 items-center gap-2 rounded-md border bg-slate-50 px-2" style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}>
+                <motion.div
+                    animate={isWinner ? { scale: [1, 1.04, 1] } : undefined}
+                    className="flex h-10 min-w-0 items-center gap-2 rounded-md border bg-slate-50 px-2"
+                    style={{ backgroundColor: isWinner ? '#ecfdf5' : '#f8fafc', borderColor: isWinner ? '#10b981' : '#cbd5e1' }}
+                    transition={{ duration: 0.9, repeat: isWinner ? 1 : 0 }}
+                >
                     {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
-                    <span className="truncate text-xs font-black" style={{ color: team ? '#0f172a' : '#64748b' }}>
+                    <motion.span
+                        key={`${team?.slug ?? 'empty'}-${isWinner ? 'winner' : 'regular'}`}
+                        animate={team ? { opacity: 1, x: 0 } : undefined}
+                        className="truncate text-xs font-black"
+                        initial={team ? { opacity: 0, x: -8 } : undefined}
+                        style={{ color: isWinner ? '#047857' : team ? '#0f172a' : '#64748b' }}
+                    >
                         {team?.short_name ?? team?.name ?? 'A definir'}
-                    </span>
-                </div>
+                    </motion.span>
+                </motion.div>
             )}
             <input
                 className="h-10 rounded-md border bg-white text-center text-sm font-black outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
@@ -403,12 +445,23 @@ function FinalTeamLine({
                 value={score}
             />
             {align === 'right' && (
-                <div className="flex h-10 min-w-0 items-center justify-end gap-2 rounded-md border bg-slate-50 px-2" style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}>
-                    <span className="truncate text-xs font-black" style={{ color: team ? '#0f172a' : '#64748b' }}>
+                <motion.div
+                    animate={isWinner ? { scale: [1, 1.04, 1] } : undefined}
+                    className="flex h-10 min-w-0 items-center justify-end gap-2 rounded-md border bg-slate-50 px-2"
+                    style={{ backgroundColor: isWinner ? '#ecfdf5' : '#f8fafc', borderColor: isWinner ? '#10b981' : '#cbd5e1' }}
+                    transition={{ duration: 0.9, repeat: isWinner ? 1 : 0 }}
+                >
+                    <motion.span
+                        key={`${team?.slug ?? 'empty'}-${isWinner ? 'winner' : 'regular'}`}
+                        animate={team ? { opacity: 1, x: 0 } : undefined}
+                        className="truncate text-xs font-black"
+                        initial={team ? { opacity: 0, x: 8 } : undefined}
+                        style={{ color: isWinner ? '#047857' : team ? '#0f172a' : '#64748b' }}
+                    >
                         {team?.short_name ?? team?.name ?? 'A definir'}
-                    </span>
+                    </motion.span>
                     {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
-                </div>
+                </motion.div>
             )}
         </div>
     );
@@ -443,6 +496,7 @@ function MatchCard({
     const regularScoreIncomplete = homeScore === '' || awayScore === '';
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
+    const winner = winnerSide(match);
 
     useEffect(() => {
         setHomeScore(match?.home_score ?? '');
@@ -472,16 +526,18 @@ function MatchCard({
     }
 
     return (
-        <article
+        <motion.article
+            animate={winner ? { y: [0, -2, 0], boxShadow: ['0 10px 18px rgba(15, 23, 42, 0.10)', '0 0 28px rgba(16, 185, 129, 0.30)', '0 10px 18px rgba(15, 23, 42, 0.10)'] } : undefined}
             className="relative rounded-md border border-slate-300 bg-white p-2 text-slate-950 shadow-lg shadow-slate-900/10"
-            style={{ borderColor: '#cbd5e1', color: '#0f172a' }}
+            style={{ borderColor: winner ? '#10b981' : '#cbd5e1', color: '#0f172a' }}
+            transition={{ duration: 1.15, repeat: winner ? 1 : 0 }}
         >
             <div className="mb-2 flex items-center justify-between gap-2 text-[11px] font-black text-slate-600" style={{ color: '#475569' }}>
                 <span className={`${side === 'right' ? 'order-2' : ''}`}>{match.code}</span>
                 <span>{formatDate(match.starts_at)}</span>
             </div>
-            <TeamLine score={homeScore} setScore={setHomeScore} team={match.home} />
-            <TeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
+            <TeamLine isWinner={winner === 'home'} score={homeScore} setScore={setHomeScore} team={match.home} />
+            <TeamLine isWinner={winner === 'away'} score={awayScore} setScore={setAwayScore} team={match.away} />
             {showPenaltyFields && (
                 <PenaltyScoreFields
                     awayPenaltyScore={awayPenaltyScore}
@@ -519,7 +575,7 @@ function MatchCard({
                     Salvar
                 </button>
             )}
-        </article>
+        </motion.article>
     );
 }
 
@@ -527,22 +583,32 @@ function TeamLine({
     score,
     setScore,
     team,
+    isWinner = false,
 }: {
+    isWinner?: boolean;
     score: number | string;
     setScore: (value: string) => void;
     team: TeamSummary | null;
 }) {
     return (
         <div className="mt-1 grid items-center gap-2" style={{ gridTemplateColumns: '1fr 44px' }}>
-            <div
+            <motion.div
+                animate={isWinner ? { scale: [1, 1.03, 1] } : undefined}
                 className="flex h-9 min-w-0 items-center gap-2 rounded-md border border-slate-300 bg-slate-50 px-2"
-                style={{ backgroundColor: '#f8fafc', borderColor: '#cbd5e1' }}
+                style={{ backgroundColor: isWinner ? '#ecfdf5' : '#f8fafc', borderColor: isWinner ? '#10b981' : '#cbd5e1' }}
+                transition={{ duration: 0.85, repeat: isWinner ? 1 : 0 }}
             >
                 {team ? <TeamAvatar team={team} size="sm" variant="light" /> : <span className="h-5 w-5 rounded-sm bg-slate-100 ring-1 ring-slate-300" />}
-                <span className={`truncate text-xs font-black ${team ? 'text-slate-950' : 'text-slate-500'}`} style={{ color: team ? '#0f172a' : '#64748b' }}>
+                <motion.span
+                    key={`${team?.slug ?? 'empty'}-${isWinner ? 'winner' : 'regular'}`}
+                    animate={team ? { opacity: 1, x: 0 } : undefined}
+                    className={`truncate text-xs font-black ${team ? 'text-slate-950' : 'text-slate-500'}`}
+                    initial={team ? { opacity: 0, x: -8 } : undefined}
+                    style={{ color: isWinner ? '#047857' : team ? '#0f172a' : '#64748b' }}
+                >
                     {team?.short_name ?? team?.name ?? 'A definir'}
-                </span>
-            </div>
+                </motion.span>
+            </motion.div>
             <input
                 className="h-9 rounded-md border border-slate-300 bg-white text-center text-sm font-black text-slate-950 outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
                 disabled={!team}
@@ -558,6 +624,95 @@ function TeamLine({
             />
         </div>
     );
+}
+
+function ChampionCelebration({ celebration }: { celebration: { signature: string; team: TeamSummary } | null }) {
+    const particles = Array.from({ length: 34 }, (_, index) => ({
+        id: index,
+        delay: (index % 10) * 0.08,
+        left: `${4 + ((index * 13) % 92)}%`,
+        rotate: (index % 2 === 0 ? 1 : -1) * (80 + index * 7),
+        size: 7 + (index % 5) * 3,
+    }));
+
+    return (
+        <AnimatePresence>
+            {celebration && (
+                <motion.div
+                    animate={{ opacity: 1 }}
+                    className="pointer-events-none fixed inset-0 z-[120] overflow-hidden"
+                    exit={{ opacity: 0 }}
+                    initial={{ opacity: 0 }}
+                    key={celebration.signature}
+                >
+                    <div className="absolute inset-0 bg-slate-950/35 backdrop-blur-[1px]" />
+                    {particles.map((particle) => (
+                        <motion.span
+                            animate={{
+                                opacity: [0, 1, 1, 0],
+                                rotate: particle.rotate,
+                                y: ['-12vh', '105vh'],
+                            }}
+                            className="absolute top-0 rounded-[2px]"
+                            initial={{ opacity: 0, y: '-12vh' }}
+                            key={particle.id}
+                            style={{
+                                backgroundColor: ['#22c55e', '#f59e0b', '#38bdf8', '#f43f5e', '#facc15'][particle.id % 5],
+                                height: particle.size * 1.8,
+                                left: particle.left,
+                                width: particle.size,
+                            }}
+                            transition={{ delay: particle.delay, duration: 3.6 + (particle.id % 4) * 0.24, ease: 'easeOut' }}
+                        />
+                    ))}
+                    <motion.div
+                        animate={{ opacity: 1, scale: 1, y: 0 }}
+                        className="absolute left-1/2 top-1/2 w-[min(92vw,520px)] -translate-x-1/2 -translate-y-1/2 rounded-lg border border-amber-300/70 bg-slate-950/92 p-7 text-center shadow-2xl shadow-amber-500/20"
+                        exit={{ opacity: 0, scale: 0.96, y: 18 }}
+                        initial={{ opacity: 0, scale: 0.88, y: 26 }}
+                        transition={{ duration: 0.55, ease: 'easeOut' }}
+                    >
+                        <motion.div
+                            animate={{ rotate: [0, -4, 4, 0], scale: [1, 1.08, 1] }}
+                            className="mx-auto mb-4 flex h-20 w-20 items-center justify-center rounded-full border border-amber-300/60 bg-amber-400/15"
+                            transition={{ duration: 1.1, repeat: 3 }}
+                        >
+                            <Trophy className="h-10 w-10 text-amber-300" />
+                        </motion.div>
+                        <p className="text-xs font-black uppercase tracking-[0.24em] text-emerald-300">Campeao definido</p>
+                        <h2 className="mt-3 text-3xl font-black text-white">{celebration.team.flag} {celebration.team.name}</h2>
+                        <p className="mt-3 text-sm font-bold text-white/70">Festa na Arena ABS. A chave tem dono.</p>
+                    </motion.div>
+                </motion.div>
+            )}
+        </AnimatePresence>
+    );
+}
+
+function winnerTeam(match?: BracketMatch): TeamSummary | null {
+    const side = winnerSide(match);
+
+    if (!match || !side) {
+        return null;
+    }
+
+    return side === 'home' ? match.home : match.away;
+}
+
+function winnerSide(match?: BracketMatch): 'home' | 'away' | null {
+    if (!match || match.status !== 'finished' || match.home_score === null || match.away_score === null) {
+        return null;
+    }
+
+    if (match.home_score === match.away_score) {
+        if (match.home_penalty_score === null || match.away_penalty_score === null || match.home_penalty_score === match.away_penalty_score) {
+            return null;
+        }
+
+        return match.home_penalty_score > match.away_penalty_score ? 'home' : 'away';
+    }
+
+    return match.home_score > match.away_score ? 'home' : 'away';
 }
 
 function PenaltyScoreFields({
