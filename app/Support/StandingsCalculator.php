@@ -42,6 +42,7 @@ class StandingsCalculator
 
         $matches = $competition->matches()
             ->where('status', 'finished')
+            ->where('stage', 'group')
             ->with(['homeTeam', 'awayTeam'])
             ->get();
 

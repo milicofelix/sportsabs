@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Competition;
+use App\Models\GameMatch;
 use App\Models\Team;
 use App\Support\StandingsPayload;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -18,6 +19,11 @@ class ManualStandingsTest extends TestCase
             'name' => 'Copa Teste',
             'slug' => 'copa-teste',
             'sport' => 'football',
+            'metadata' => [
+                'format' => [
+                    'qualified_third_place_count' => 8,
+                ],
+            ],
         ]);
 
         Team::query()->create([
@@ -54,6 +60,11 @@ class ManualStandingsTest extends TestCase
             'name' => 'Copa Teste',
             'slug' => 'copa-teste',
             'sport' => 'football',
+            'metadata' => [
+                'format' => [
+                    'qualified_third_place_count' => 8,
+                ],
+            ],
         ]);
 
         foreach ([
@@ -97,6 +108,11 @@ class ManualStandingsTest extends TestCase
             'name' => 'Copa Teste',
             'slug' => 'copa-teste',
             'sport' => 'football',
+            'metadata' => [
+                'format' => [
+                    'qualified_third_place_count' => 8,
+                ],
+            ],
         ]);
 
         foreach ([
@@ -135,5 +151,105 @@ class ManualStandingsTest extends TestCase
         $this->assertSame('Índice técnico', $standings['Grupo A'][2]['qualification_label']);
         $this->assertSame('eliminated', $standings['Grupo A'][3]['qualification_status']);
         $this->assertSame('Eliminado', $standings['Grupo A'][3]['qualification_label']);
+    }
+
+    public function test_world_cup_2022_standings_ignore_knockout_matches(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa do Mundo 2022',
+            'slug' => 'copa-do-mundo-2022',
+            'sport' => 'football',
+            'season' => '2022',
+        ]);
+
+        $holanda = Team::query()->create([
+            'competition_id' => $competition->id,
+            'name' => 'Holanda',
+            'slug' => 'holanda',
+            'group_name' => 'Grupo A',
+        ]);
+        $senegal = Team::query()->create([
+            'competition_id' => $competition->id,
+            'name' => 'Senegal',
+            'slug' => 'senegal',
+            'group_name' => 'Grupo A',
+        ]);
+        $eua = Team::query()->create([
+            'competition_id' => $competition->id,
+            'name' => 'EUA',
+            'slug' => 'eua',
+            'group_name' => 'Grupo B',
+        ]);
+
+        GameMatch::query()->create([
+            'competition_id' => $competition->id,
+            'home_team_id' => $senegal->id,
+            'away_team_id' => $holanda->id,
+            'slug' => 'senegal-holanda',
+            'stage' => 'group',
+            'status' => 'finished',
+            'home_score' => 0,
+            'away_score' => 2,
+        ]);
+        GameMatch::query()->create([
+            'competition_id' => $competition->id,
+            'home_team_id' => $holanda->id,
+            'away_team_id' => $eua->id,
+            'slug' => 'holanda-eua',
+            'stage' => 'round_of_16',
+            'status' => 'finished',
+            'home_score' => 3,
+            'away_score' => 1,
+        ]);
+
+        $standings = app(StandingsPayload::class)->forCompetition($competition);
+
+        $this->assertSame(1, $standings['Grupo A'][0]['played']);
+        $this->assertSame(3, $standings['Grupo A'][0]['points']);
+    }
+
+    public function test_world_cup_2022_marks_only_top_two_as_qualified(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa do Mundo 2022',
+            'slug' => 'copa-do-mundo-2022',
+            'sport' => 'football',
+            'season' => '2022',
+        ]);
+
+        foreach ([
+            ['Holanda', 'holanda', 1, 7],
+            ['Senegal', 'senegal', 2, 6],
+            ['Equador', 'equador', 3, 4],
+            ['Catar', 'catar', 4, 0],
+        ] as [$name, $slug, $position, $points]) {
+            Team::query()->create([
+                'competition_id' => $competition->id,
+                'name' => $name,
+                'slug' => $slug,
+                'group_name' => 'Grupo A',
+                'metadata' => [
+                    'standing' => [
+                        'position' => $position,
+                        'played' => 3,
+                        'wins' => intdiv($points, 3),
+                        'draws' => $points % 3,
+                        'losses' => 0,
+                        'goals_for' => $points,
+                        'goals_against' => 0,
+                        'goal_difference' => $points,
+                        'fair_play_points' => 0,
+                        'points' => $points,
+                    ],
+                ],
+            ]);
+        }
+
+        $standings = app(StandingsPayload::class)->forCompetition($competition);
+
+        $this->assertSame('direct', $standings['Grupo A'][0]['qualification_status']);
+        $this->assertSame('direct', $standings['Grupo A'][1]['qualification_status']);
+        $this->assertSame('eliminated', $standings['Grupo A'][2]['qualification_status']);
+        $this->assertSame('Eliminado', $standings['Grupo A'][2]['qualification_label']);
     }
 }

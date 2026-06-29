@@ -49,7 +49,7 @@ type SharedProps = {
     };
 };
 
-const layout = {
+const worldCup2026Layout = {
     left: [
         { title: 'Segundas de final', codes: ['J74', 'J77', 'J73', 'J75', 'J83', 'J84', 'J81', 'J82'], level: 'round32' },
         { title: 'Oitavas de final', codes: ['J89', 'J90', 'J93', 'J94'], level: 'round16' },
@@ -64,11 +64,27 @@ const layout = {
     ],
 };
 
+const worldCup2022Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J49', 'J50', 'J53', 'J54'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J55', 'J56', 'J51', 'J52'], level: 'round16Base' },
+    ],
+};
+
 const levelSpacing: Record<string, { gap: number; paddingTop: number }> = {
     round32: { gap: 20, paddingTop: 0 },
     round16: { gap: 94, paddingTop: 77 },
     quarter: { gap: 315, paddingTop: 214 },
     semi: { gap: 0, paddingTop: 462 },
+    round16Base: { gap: 20, paddingTop: 0 },
+    quarterBase: { gap: 94, paddingTop: 77 },
+    semiBase: { gap: 0, paddingTop: 214 },
 };
 
 export default function Knockout({ bracket, competition, competitions }: Props) {
@@ -76,8 +92,10 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     const bracketScrollerRef = useRef<HTMLElement | null>(null);
     const [isFocusMode, setIsFocusMode] = useState(false);
     const matches = Object.fromEntries(bracket.rounds.flatMap((round) => round.matches).map((match) => [match.code, match]));
-    const finalMatch = matches.J104;
-    const thirdPlaceMatch = matches.J103;
+    const visualLayout = matches.J49 ? worldCup2022Layout : worldCup2026Layout;
+    const finalMatch = matches.J104 ?? matches.J64;
+    const thirdPlaceMatch = matches.J103 ?? matches.J63;
+    const sideColumnCount = visualLayout.left.length;
 
     useEffect(() => {
         const scroller = bracketScrollerRef.current;
@@ -183,15 +201,17 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                 <div className="min-w-[2400px]">
                     <div
                         className="grid items-start gap-7"
-                        style={{ gridTemplateColumns: 'repeat(4, 220px) 520px repeat(4, 220px)' }}
+                        style={{
+                            gridTemplateColumns: `repeat(${sideColumnCount}, 220px) 520px repeat(${sideColumnCount}, 220px)`,
+                        }}
                     >
-                        {layout.left.map((column) => (
+                        {visualLayout.left.map((column) => (
                             <BracketColumn key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="left" />
                         ))}
 
                         <CenterPodium competition={competition} finalMatch={finalMatch} thirdPlaceMatch={thirdPlaceMatch} />
 
-                        {layout.right.map((column) => (
+                        {visualLayout.right.map((column) => (
                             <BracketColumn key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="right" />
                         ))}
                     </div>

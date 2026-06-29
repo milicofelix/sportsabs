@@ -18,6 +18,7 @@ class KnockoutBracket
     public function forCompetition(Competition $competition): array
     {
         $standings = $this->standingsPayload->forCompetition($competition);
+        $definitions = $this->definitionsForCompetition($competition);
         $storedMatches = $competition->matches()
             ->whereIn('stage', ['round_of_32', 'round_of_16', 'quarter_final', 'semi_final', 'third_place', 'final'])
             ->with(['homeTeam', 'awayTeam'])
@@ -26,10 +27,11 @@ class KnockoutBracket
         $losers = [];
         $winners = [];
         $matches = [];
-        $thirdPlaceAllocation = $this->thirdPlaceAllocation($standings);
+        $thirdPlaceAllocation = $this->thirdPlaceAllocation($standings, $definitions);
 
-        foreach ($this->definitions() as $definition) {
-            $stored = $storedMatches->get($definition['code']);
+        foreach ($definitions as $definition) {
+            $stored = $storedMatches->get($definition['code'])
+                ?? (isset($definition['stored_slug']) ? $storedMatches->get($definition['stored_slug']) : null);
             $home = $this->resolveSlot($definition['home'], $standings, $winners, $losers, $definition, $thirdPlaceAllocation);
             $away = $this->resolveSlot($definition['away'], $standings, $winners, $losers, $definition, $thirdPlaceAllocation);
 
@@ -109,7 +111,7 @@ class KnockoutBracket
         GameMatch::query()->updateOrCreate(
             [
                 'competition_id' => $competition->id,
-                'slug' => Str::slug('knockout-'.$code),
+                'slug' => $match['stored_slug'] ?? Str::slug('knockout-'.$code),
             ],
             [
                 'home_team_id' => $home->id,
@@ -135,7 +137,7 @@ class KnockoutBracket
 
     private function deleteDependentMatches(Competition $competition, string $code): void
     {
-        $dependentCodes = collect($this->definitions())
+        $dependentCodes = collect($this->definitionsForCompetition($competition))
             ->filter(fn (array $definition) => in_array('W'.substr($code, 1), [$definition['home'], $definition['away']], true)
                 || in_array('L'.substr($code, 1), [$definition['home'], $definition['away']], true))
             ->pluck('code')
@@ -229,7 +231,7 @@ class KnockoutBracket
         return $this->bestThirdPlaceCandidate($candidates);
     }
 
-    private function thirdPlaceAllocation(array $standings): array
+    private function thirdPlaceAllocation(array $standings, array $definitions): array
     {
         $groups = collect($standings)
             ->map(fn (array $rows, string $groupName) => [
@@ -243,16 +245,16 @@ class KnockoutBracket
             ->implode('');
 
         return $this->officialThirdPlaceAllocationMap()[$groups]
-            ?? $this->fallbackThirdPlaceAllocation($standings, $groups);
+            ?? $this->fallbackThirdPlaceAllocation($standings, $groups, $definitions);
     }
 
-    private function fallbackThirdPlaceAllocation(array $standings, string $qualifiedGroups): array
+    private function fallbackThirdPlaceAllocation(array $standings, string $qualifiedGroups, array $definitions): array
     {
         if (strlen($qualifiedGroups) !== 8) {
             return [];
         }
 
-        $definitions = collect($this->definitions())
+        $definitions = collect($definitions)
             ->filter(fn (array $definition) => preg_match('/^1[A-L]$/', $definition['home']) && preg_match('/^3([A-L]+)$/', $definition['away']))
             ->mapWithKeys(fn (array $definition) => [
                 $definition['home'] => collect(str_split(substr($definition['away'], 1)))
@@ -388,7 +390,38 @@ class KnockoutBracket
         ][$round] ?? $round;
     }
 
-    private function definitions(): array
+    private function definitionsForCompetition(Competition $competition): array
+    {
+        if ((int) $competition->season === 2022 || str_contains($competition->slug, '2022')) {
+            return $this->worldCup2022Definitions();
+        }
+
+        return $this->worldCup2026Definitions();
+    }
+
+    private function worldCup2022Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'holanda-eua-2022-12-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '2022-12-03 12:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'argentina-australia-2022-12-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '2022-12-03 16:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'inglaterra-senegal-2022-12-04', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '2022-12-04 16:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'franca-polonia-2022-12-04', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '2022-12-04 12:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'japao-croacia-2022-12-05', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '2022-12-05 12:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'brasil-republica-da-coreia-2022-12-05', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '2022-12-05 16:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'marrocos-espanha-2022-12-06', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '2022-12-06 12:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'portugal-suica-2022-12-06', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '2022-12-06 16:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'holanda-argentina-2022-12-09', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W50', 'starts_at' => '2022-12-09 16:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'croacia-brasil-2022-12-09', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '2022-12-09 12:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'marrocos-portugal-2022-12-10', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W56', 'starts_at' => '2022-12-10 12:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'inglaterra-franca-2022-12-10', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W52', 'starts_at' => '2022-12-10 16:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'argentina-croacia-2022-12-13', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '2022-12-13 16:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'franca-marrocos-2022-12-14', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '2022-12-14 16:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'croacia-marrocos-2022-12-17', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2022-12-17 12:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'argentina-franca-2022-12-18', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2022-12-18 12:00:00'],
+        ];
+    }
+
+    private function worldCup2026Definitions(): array
     {
         return [
             ['code' => 'J73', 'round' => 'round_of_32', 'stage' => 'round_of_32', 'home' => '2A', 'away' => '2B', 'starts_at' => '2026-06-28 16:00:00'],

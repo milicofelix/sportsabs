@@ -32,11 +32,11 @@ class StandingsPayload
                 'fair_play_points' => $row['fair_play_points'] ?? null,
                 'points' => $row['points'],
             ]));
-        $qualifiedThirds = $this->qualifiedThirdPlaceSlugs($groups);
+        $qualifiedThirds = $this->qualifiedThirdPlaceSlugs($competition, $groups);
 
         return $groups
-            ->map(fn (Collection $rows) => $rows->map(function (array $row) use ($qualifiedThirds, $rows): array {
-                $status = $this->qualificationStatus($row, $qualifiedThirds, $rows);
+            ->map(fn (Collection $rows) => $rows->map(function (array $row) use ($competition, $qualifiedThirds, $rows): array {
+                $status = $this->qualificationStatus($competition, $row, $qualifiedThirds, $rows);
 
                 return [
                     ...$row,
@@ -47,8 +47,12 @@ class StandingsPayload
             ->toArray();
     }
 
-    private function qualifiedThirdPlaceSlugs(Collection $groups): array
+    private function qualifiedThirdPlaceSlugs(Competition $competition, Collection $groups): array
     {
+        if (! $this->usesBestThirdPlaceQualification($competition, $groups)) {
+            return [];
+        }
+
         return $groups
             ->map(fn (Collection $rows) => $rows->firstWhere('position', 3))
             ->filter()
@@ -64,13 +68,13 @@ class StandingsPayload
             ->all();
     }
 
-    private function qualificationStatus(array $row, array $qualifiedThirds, Collection $groupRows): array
+    private function qualificationStatus(Competition $competition, array $row, array $qualifiedThirds, Collection $groupRows): array
     {
         if ($row['position'] <= 2) {
             return ['status' => 'direct', 'label' => 'Classifica'];
         }
 
-        if ($row['position'] === 3) {
+        if ($row['position'] === 3 && $this->usesBestThirdPlaceQualification($competition, collect())) {
             if (in_array($row['team']['slug'], $qualifiedThirds, true)) {
                 return ['status' => 'third_qualified', 'label' => 'Índice técnico'];
             }
@@ -84,5 +88,14 @@ class StandingsPayload
             'status' => $groupComplete ? 'eliminated' : 'outside',
             'label' => $groupComplete ? 'Eliminado' : 'Fora da zona',
         ];
+    }
+
+    private function usesBestThirdPlaceQualification(Competition $competition, Collection $groups): bool
+    {
+        if (($competition->metadata['format']['qualified_third_place_count'] ?? null) !== null) {
+            return (int) $competition->metadata['format']['qualified_third_place_count'] > 0;
+        }
+
+        return $competition->teams()->count() > 32 && $competition->teams()->distinct('group_name')->count('group_name') >= 12;
     }
 }

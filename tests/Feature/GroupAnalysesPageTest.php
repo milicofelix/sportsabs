@@ -19,6 +19,11 @@ class GroupAnalysesPageTest extends TestCase
             'slug' => 'copa-teste',
             'sport' => 'football',
             'season' => '2026',
+            'metadata' => [
+                'format' => [
+                    'qualified_third_place_count' => 8,
+                ],
+            ],
         ]);
         $holanda = $this->team($competition, 'Holanda', 'holanda', 1, 7, 6, 10, 4, played: 3);
         $japao = $this->team($competition, 'Japão', 'japao', 2, 5, 4, 7, 3, played: 3);
@@ -64,6 +69,11 @@ class GroupAnalysesPageTest extends TestCase
             'slug' => 'copa-teste',
             'sport' => 'football',
             'season' => '2026',
+            'metadata' => [
+                'format' => [
+                    'qualified_third_place_count' => 8,
+                ],
+            ],
         ]);
 
         $this->team($competition, 'México', 'mexico', 1, 7, 4, 4, 0, 'Grupo A', played: 3);
