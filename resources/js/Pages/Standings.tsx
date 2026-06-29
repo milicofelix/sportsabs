@@ -62,14 +62,14 @@ export default function Standings({ filters, competition, competitions, standing
 
             <section className="grid gap-6">
                 {groups.map(([groupName, rows]) => (
-                    <StandingsTable key={groupName} groupName={groupName} rows={rows} />
+                    <StandingsTable key={groupName} competitionSlug={competition.slug} groupName={groupName} rows={rows} />
                 ))}
             </section>
         </AppShell>
     );
 }
 
-function StandingsTable({ groupName, rows }: { groupName: string; rows: StandingRow[] }) {
+function StandingsTable({ competitionSlug, groupName, rows }: { competitionSlug: string; groupName: string; rows: StandingRow[] }) {
     return (
         <section className="overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10">
             <header className="flex min-h-[58px] items-center gap-3 border-b border-white/9 px-5">
@@ -102,7 +102,7 @@ function StandingsTable({ groupName, rows }: { groupName: string; rows: Standing
                                 <td className="px-4 py-4">
                                     <div className="flex items-center gap-3">
                                         <FavoriteTeamButton teamSlug={row.team.slug} variant="icon" />
-                                        <Link href={`/times/${row.team.slug}`} className="flex items-center gap-3 font-black hover:text-[#29c65f]">
+                                        <Link href={`/times/${row.team.slug}?competition=${competitionSlug}`} className="flex items-center gap-3 font-black hover:text-[#29c65f]">
                                             <TeamAvatar team={row.team} />
                                             {row.team.name}
                                         </Link>

@@ -1372,7 +1372,7 @@
             "slug": "escocia",
             "short_name": "SCO",
             "country_code": "SCO",
-            "flag": "🏴",
+            "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
             "group": "Grupo C",
             "coach": {
                 "name": "Steve Clarke"
@@ -6812,7 +6812,7 @@
             "slug": "inglaterra",
             "short_name": "ENG",
             "country_code": "ENG",
-            "flag": "🏴",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
             "group": "Grupo L",
             "coach": {
                 "name": "Thomas Tuchel"

@@ -159,7 +159,7 @@
             "slug": "inglaterra",
             "short_name": "ENG",
             "country_code": "ENG",
-            "flag": "🏴",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
             "group": "Grupo B"
         },
         {
@@ -191,7 +191,7 @@
             "slug": "pais-de-gales",
             "short_name": "WAL",
             "country_code": "WAL",
-            "flag": "🏴",
+            "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
             "group": "Grupo B"
         },
         {

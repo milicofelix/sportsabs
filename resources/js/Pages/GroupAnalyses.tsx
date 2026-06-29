@@ -117,7 +117,7 @@ export default function GroupAnalyses({ competition, competitions, filters, grou
 
             <section>
                 {activeGroup ? (
-                    <GroupAnalysisCard group={activeGroup} />
+                    <GroupAnalysisCard competitionSlug={competition.slug} group={activeGroup} />
                 ) : (
                     <div className="rounded-lg border border-white/10 bg-[#111a24]/82 p-8 text-center text-white/62">
                         Nenhum grupo encontrado para esta competicao.
@@ -128,7 +128,7 @@ export default function GroupAnalyses({ competition, competitions, filters, grou
     );
 }
 
-function GroupAnalysisCard({ group }: { group: GroupAnalysis }) {
+function GroupAnalysisCard({ competitionSlug, group }: { competitionSlug: string; group: GroupAnalysis }) {
     const tone = toneStyles[group.tone] ?? toneStyles.aberto;
 
     return (
@@ -176,7 +176,7 @@ function GroupAnalysisCard({ group }: { group: GroupAnalysis }) {
                                     <tr key={row.team.slug} className={analysisRowBackground(row.qualification_status)}>
                                         <td className="py-3 pr-3 font-black text-white/62">{row.position}</td>
                                         <td className="py-3">
-                                            <Link className="flex items-center gap-3 font-black hover:text-[#29c65f]" href={`/times/${row.team.slug}`}>
+                                            <Link className="flex items-center gap-3 font-black hover:text-[#29c65f]" href={`/times/${row.team.slug}?competition=${competitionSlug}`}>
                                                 <TeamAvatar team={row.team} />
                                                 {row.team.name}
                                             </Link>

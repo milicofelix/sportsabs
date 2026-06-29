@@ -21,7 +21,7 @@ $teams = [
     'Croatia' => ['name' => 'Croácia', 'slug' => 'croacia', 'short_name' => 'CRO', 'country_code' => 'CRO', 'flag' => '🇭🇷'],
     'Denmark' => ['name' => 'Dinamarca', 'slug' => 'dinamarca', 'short_name' => 'DEN', 'country_code' => 'DEN', 'flag' => '🇩🇰'],
     'Ecuador' => ['name' => 'Equador', 'slug' => 'equador', 'short_name' => 'ECU', 'country_code' => 'ECU', 'flag' => '🇪🇨'],
-    'England' => ['name' => 'Inglaterra', 'slug' => 'inglaterra', 'short_name' => 'ENG', 'country_code' => 'ENG', 'flag' => '🏴'],
+    'England' => ['name' => 'Inglaterra', 'slug' => 'inglaterra', 'short_name' => 'ENG', 'country_code' => 'ENG', 'flag' => '🏴󠁧󠁢󠁥󠁮󠁧󠁿'],
     'France' => ['name' => 'França', 'slug' => 'franca', 'short_name' => 'FRA', 'country_code' => 'FRA', 'flag' => '🇫🇷'],
     'Germany' => ['name' => 'Alemanha', 'slug' => 'alemanha', 'short_name' => 'GER', 'country_code' => 'GER', 'flag' => '🇩🇪'],
     'Ghana' => ['name' => 'Gana', 'slug' => 'gana', 'short_name' => 'GHA', 'country_code' => 'GHA', 'flag' => '🇬🇭'],
@@ -42,7 +42,7 @@ $teams = [
     'Tunisia' => ['name' => 'Tunísia', 'slug' => 'tunisia', 'short_name' => 'TUN', 'country_code' => 'TUN', 'flag' => '🇹🇳'],
     'United States' => ['name' => 'EUA', 'slug' => 'eua', 'short_name' => 'USA', 'country_code' => 'USA', 'flag' => '🇺🇸'],
     'Uruguay' => ['name' => 'Uruguai', 'slug' => 'uruguai', 'short_name' => 'URU', 'country_code' => 'URU', 'flag' => '🇺🇾'],
-    'Wales' => ['name' => 'País de Gales', 'slug' => 'pais-de-gales', 'short_name' => 'WAL', 'country_code' => 'WAL', 'flag' => '🏴'],
+    'Wales' => ['name' => 'País de Gales', 'slug' => 'pais-de-gales', 'short_name' => 'WAL', 'country_code' => 'WAL', 'flag' => '🏴󠁧󠁢󠁷󠁬󠁳󠁿'],
 ];
 
 $matches = [];

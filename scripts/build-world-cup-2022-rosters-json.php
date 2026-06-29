@@ -141,11 +141,13 @@ function nextElement(DOMNode $node, string $tagName): ?DOMElement
 
 function positionLabel(string $code): ?string
 {
-    return match (strtoupper($code)) {
-        'GK' => 'Goleiros',
-        'DF' => 'Defensores',
-        'MF' => 'Meias',
-        'FW' => 'Atacantes',
+    $normalized = preg_replace('/^\d+/u', '', strtoupper($code)) ?? strtoupper($code);
+
+    return match ($normalized) {
+        'GK' => 'Goleiro',
+        'DF' => 'Defensor',
+        'MF' => 'Meio-campista',
+        'FW' => 'Atacante',
         default => null,
     };
 }

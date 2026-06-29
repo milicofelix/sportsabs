@@ -144,7 +144,7 @@ function TeamCard({ team }: { team: ProfileTeam }) {
     return (
         <div className="bg-[#111a24] p-5">
             <div className="flex items-center justify-between gap-3">
-                <Link href={`/times/${team.slug}`} className="flex min-w-0 items-center gap-3 text-white transition hover:text-[#29c65f]">
+                <Link href={`/times/${team.slug}?competition=${team.competition.slug}`} className="flex min-w-0 items-center gap-3 text-white transition hover:text-[#29c65f]">
                     <TeamAvatar team={team} />
                     <span className="min-w-0">
                         <span className="block truncate font-black">{team.name}</span>
@@ -165,8 +165,8 @@ function EmptyFavorites({ teams }: { teams: ProfileTeam[] }) {
             </p>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
                 {teams.map((team) => (
-                    <div key={team.slug} className="flex items-center justify-between gap-3 rounded-md border border-white/10 bg-white/5 p-3">
-                        <Link href={`/times/${team.slug}`} className="flex min-w-0 items-center gap-3 text-white">
+                    <div key={`${team.competition.slug}-${team.slug}`} className="flex items-center justify-between gap-3 rounded-md border border-white/10 bg-white/5 p-3">
+                        <Link href={`/times/${team.slug}?competition=${team.competition.slug}`} className="flex min-w-0 items-center gap-3 text-white">
                             <TeamAvatar team={team} />
                             <span className="truncate text-sm font-black">{team.name}</span>
                         </Link>

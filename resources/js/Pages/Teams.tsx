@@ -98,10 +98,12 @@ export default function Teams({ filters, competitions, teams }: Props) {
 }
 
 function TeamCardItem({ team }: { team: TeamCard }) {
+    const teamHref = `/times/${team.slug}?competition=${team.competition.slug}`;
+
     return (
         <article className="rounded-lg border border-white/10 bg-[#111a24]/82 p-5 shadow-2xl shadow-black/10 transition hover:border-[#29c65f]/35">
             <div className="flex items-start justify-between gap-3">
-                <Link href={`/times/${team.slug}`} className="flex min-w-0 items-center gap-3 text-white hover:text-[#29c65f]">
+                <Link href={teamHref} className="flex min-w-0 items-center gap-3 text-white hover:text-[#29c65f]">
                     <TeamAvatar team={team} size="lg" />
                     <span className="min-w-0">
                         <span className="block truncate text-lg font-black">{team.name}</span>
@@ -124,7 +126,7 @@ function TeamCardItem({ team }: { team: TeamCard }) {
 
             <Link
                 className="mt-4 inline-flex h-10 items-center rounded-md bg-white/7 px-4 text-sm font-black text-white transition hover:bg-[#29c65f] hover:text-white"
-                href={`/times/${team.slug}`}
+                href={teamHref}
             >
                 Ver time
             </Link>

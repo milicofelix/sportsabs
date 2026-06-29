@@ -2,17 +2,31 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Competition;
 use App\Models\GameMatch;
 use App\Models\Team;
 use App\Support\DateTimePayload;
 use App\Support\StandingsCalculator;
+use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Inertia\Response;
 
 class TeamController extends Controller
 {
-    public function show(Team $team, StandingsCalculator $standingsCalculator): Response
+    public function show(Request $request, string $team, StandingsCalculator $standingsCalculator): Response
     {
+        $competitionSlug = $request->string('competition')->toString();
+        $competition = $competitionSlug !== ''
+            ? Competition::query()->where('slug', $competitionSlug)->firstOrFail()
+            : null;
+
+        $team = Team::query()
+            ->with(['competition', 'players'])
+            ->where('slug', $team)
+            ->when($competition, fn ($query) => $query->where('competition_id', $competition->id))
+            ->orderByDesc('id')
+            ->firstOrFail();
+
         $team->load(['competition', 'players']);
 
         $standing = $standingsCalculator->forCompetition($team->competition)

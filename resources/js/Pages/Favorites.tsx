@@ -63,9 +63,9 @@ export default function Favorites({ competitions, teams, upcomingMatches }: Prop
                     <Panel title="Meus times">
                         <div className="grid gap-px bg-white/8 sm:grid-cols-2">
                             {favoriteTeams.map((team) => (
-                                <div key={team.slug} className="bg-[#111a24] p-5">
+                                <div key={`${team.competition.slug}-${team.slug}`} className="bg-[#111a24] p-5">
                                     <div className="flex items-center justify-between gap-3">
-                                        <Link href={`/times/${team.slug}`} className="flex min-w-0 items-center gap-3 text-white hover:text-[#29c65f]">
+                                        <Link href={`/times/${team.slug}?competition=${team.competition.slug}`} className="flex min-w-0 items-center gap-3 text-white hover:text-[#29c65f]">
                                             <TeamAvatar team={team} />
                                             <span className="min-w-0">
                                                 <span className="block truncate font-black">{team.name}</span>
@@ -118,8 +118,8 @@ function EmptyState({ teams }: { teams: FavoriteTeam[] }) {
         <Panel title="Escolha seus primeiros favoritos">
             <div className="grid gap-px bg-white/8 sm:grid-cols-2 xl:grid-cols-3">
                 {teams.map((team) => (
-                    <div key={team.slug} className="flex items-center justify-between gap-3 bg-[#111a24] p-5">
-                        <Link href={`/times/${team.slug}`} className="flex min-w-0 items-center gap-3 text-white">
+                    <div key={`${team.competition.slug}-${team.slug}`} className="flex items-center justify-between gap-3 bg-[#111a24] p-5">
+                        <Link href={`/times/${team.slug}?competition=${team.competition.slug}`} className="flex min-w-0 items-center gap-3 text-white">
                             <TeamAvatar team={team} />
                             <span className="min-w-0">
                                 <span className="block truncate font-black">{team.name}</span>

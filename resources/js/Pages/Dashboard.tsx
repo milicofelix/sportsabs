@@ -244,7 +244,7 @@ function StandingsPanel({
                                 <td className="px-4 py-4">
                                     <div className="flex items-center gap-3">
                                         <FavoriteTeamButton teamSlug={row.team.slug} variant="icon" />
-                                        <Link href={`/times/${row.team.slug}`} className="flex items-center gap-3 font-semibold hover:text-[#29c65f]">
+                                        <Link href={`/times/${row.team.slug}?competition=${competitionSlug}`} className="flex items-center gap-3 font-semibold hover:text-[#29c65f]">
                                             <TeamAvatar team={row.team} />
                                             {row.team.name}
                                         </Link>

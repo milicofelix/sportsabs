@@ -110,7 +110,7 @@ export default function Search({ query, results }: Props) {
                                 <Link
                                     key={`${team.competition.slug}-${team.slug}`}
                                     className="flex items-center gap-3 rounded-lg border border-white/10 bg-[#111a24]/82 p-4 text-white transition hover:border-[#29c65f]/35"
-                                    href={`/times/${team.slug}`}
+                                    href={`/times/${team.slug}?competition=${team.competition.slug}`}
                                 >
                                     <TeamAvatar team={team} />
                                     <span className="min-w-0">
