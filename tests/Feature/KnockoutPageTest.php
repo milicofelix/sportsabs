@@ -44,6 +44,60 @@ class KnockoutPageTest extends TestCase
         $this->assertSame('coreia', $j90['home']['slug']);
     }
 
+    public function test_it_accepts_penalty_score_when_knockout_match_is_tied(): void
+    {
+        $competition = $this->createCompetition();
+
+        $this->post("/mata-mata/{$competition->slug}/placar", [
+            'code' => 'J73',
+            'home_score' => 1,
+            'away_score' => 1,
+            'home_penalty_score' => 4,
+            'away_penalty_score' => 3,
+        ])->assertRedirect();
+
+        $match = $competition->matches()->where('slug', 'knockout-j73')->firstOrFail();
+
+        $this->assertSame(1, $match->home_score);
+        $this->assertSame(1, $match->away_score);
+        $this->assertSame(['home' => 4, 'away' => 3], $match->metadata['penalty_score']);
+
+        $bracket = app(KnockoutBracket::class)->forCompetition($competition->refresh());
+        $j90 = collect($bracket['matches'])->firstWhere('code', 'J90');
+
+        $this->assertSame('coreia', $j90['home']['slug']);
+    }
+
+    public function test_it_allows_knockout_score_to_be_edited_after_first_save(): void
+    {
+        $competition = $this->createCompetition();
+
+        $this->post("/mata-mata/{$competition->slug}/placar", [
+            'code' => 'J73',
+            'home_score' => 1,
+            'away_score' => 0,
+        ])->assertRedirect();
+
+        $this->post("/mata-mata/{$competition->slug}/placar", [
+            'code' => 'J73',
+            'home_score' => 1,
+            'away_score' => 1,
+            'home_penalty_score' => 2,
+            'away_penalty_score' => 4,
+        ])->assertRedirect();
+
+        $match = $competition->matches()->where('slug', 'knockout-j73')->firstOrFail();
+
+        $this->assertSame(1, $match->home_score);
+        $this->assertSame(1, $match->away_score);
+        $this->assertSame(['home' => 2, 'away' => 4], $match->metadata['penalty_score']);
+
+        $bracket = app(KnockoutBracket::class)->forCompetition($competition->refresh());
+        $j90 = collect($bracket['matches'])->firstWhere('code', 'J90');
+
+        $this->assertSame('suica', $j90['home']['slug']);
+    }
+
     public function test_it_does_not_resolve_third_place_slots_before_candidate_groups_are_complete(): void
     {
         $competition = $this->createCompetition();

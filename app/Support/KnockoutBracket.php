@@ -44,6 +44,8 @@ class KnockoutBracket
                 'away' => $away,
                 'home_score' => $stored?->home_score,
                 'away_score' => $stored?->away_score,
+                'home_penalty_score' => $stored?->metadata['penalty_score']['home'] ?? null,
+                'away_penalty_score' => $stored?->metadata['penalty_score']['away'] ?? null,
                 'status' => $stored?->status ?? 'scheduled',
             ];
 
@@ -76,7 +78,7 @@ class KnockoutBracket
         ];
     }
 
-    public function updateResult(Competition $competition, string $code, int $homeScore, int $awayScore): void
+    public function updateResult(Competition $competition, string $code, int $homeScore, int $awayScore, ?int $homePenaltyScore = null, ?int $awayPenaltyScore = null): void
     {
         $payload = $this->forCompetition($competition);
         $match = collect($payload['matches'])->firstWhere('code', $code);
@@ -85,8 +87,12 @@ class KnockoutBracket
             throw new \InvalidArgumentException('Jogo ainda nao tem participantes definidos.');
         }
 
-        if ($homeScore === $awayScore) {
-            throw new \InvalidArgumentException('Mata-mata precisa de um vencedor. Informe placar ja considerando criterio de desempate.');
+        if ($homeScore === $awayScore && ($homePenaltyScore === null || $awayPenaltyScore === null)) {
+            throw new \InvalidArgumentException('Informe o placar dos penaltis para jogos empatados no mata-mata.');
+        }
+
+        if ($homeScore === $awayScore && $homePenaltyScore === $awayPenaltyScore) {
+            throw new \InvalidArgumentException('Mata-mata precisa de um vencedor nos penaltis.');
         }
 
         $home = Team::query()
@@ -97,6 +103,8 @@ class KnockoutBracket
             ->where('competition_id', $competition->id)
             ->where('slug', $match['away']['slug'])
             ->firstOrFail();
+
+        $this->deleteDependentMatches($competition, $code);
 
         GameMatch::query()->updateOrCreate(
             [
@@ -115,10 +123,35 @@ class KnockoutBracket
                 'away_score' => $awayScore,
                 'metadata' => [
                     'bracket_code' => $code,
+                    'penalty_score' => $homeScore === $awayScore ? [
+                        'home' => $homePenaltyScore,
+                        'away' => $awayPenaltyScore,
+                    ] : null,
                     'source' => 'manual knockout editor',
                 ],
             ],
         );
+    }
+
+    private function deleteDependentMatches(Competition $competition, string $code): void
+    {
+        $dependentCodes = collect($this->definitions())
+            ->filter(fn (array $definition) => in_array('W'.substr($code, 1), [$definition['home'], $definition['away']], true)
+                || in_array('L'.substr($code, 1), [$definition['home'], $definition['away']], true))
+            ->pluck('code')
+            ->all();
+
+        foreach ($dependentCodes as $dependentCode) {
+            $this->deleteDependentMatches($competition, $dependentCode);
+        }
+
+        if ($dependentCodes === []) {
+            return;
+        }
+
+        $competition->matches()
+            ->whereIn('slug', collect($dependentCodes)->map(fn (string $dependentCode) => Str::slug('knockout-'.$dependentCode))->all())
+            ->delete();
     }
 
     private function resolveSlot(string $slot, array $standings, array $winners, array $losers, array $definition, array $thirdPlaceAllocation): ?array
@@ -304,7 +337,11 @@ class KnockoutBracket
         }
 
         if ($match['home_score'] === $match['away_score']) {
-            return null;
+            if (($match['home_penalty_score'] ?? null) === null || ($match['away_penalty_score'] ?? null) === null) {
+                return null;
+            }
+
+            return $match['home_penalty_score'] > $match['away_penalty_score'] ? $match['home'] : $match['away'];
         }
 
         return $match['home_score'] > $match['away_score'] ? $match['home'] : $match['away'];
@@ -317,7 +354,11 @@ class KnockoutBracket
         }
 
         if ($match['home_score'] === $match['away_score']) {
-            return null;
+            if (($match['home_penalty_score'] ?? null) === null || ($match['away_penalty_score'] ?? null) === null) {
+                return null;
+            }
+
+            return $match['home_penalty_score'] > $match['away_penalty_score'] ? $match['away'] : $match['home'];
         }
 
         return $match['home_score'] > $match['away_score'] ? $match['away'] : $match['home'];

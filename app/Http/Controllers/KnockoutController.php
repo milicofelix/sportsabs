@@ -45,6 +45,8 @@ class KnockoutController extends Controller
             'code' => ['required', 'string'],
             'home_score' => ['required', 'integer', 'min:0', 'max:99'],
             'away_score' => ['required', 'integer', 'min:0', 'max:99'],
+            'home_penalty_score' => ['nullable', 'integer', 'min:0', 'max:99'],
+            'away_penalty_score' => ['nullable', 'integer', 'min:0', 'max:99'],
         ]);
 
         try {
@@ -53,6 +55,8 @@ class KnockoutController extends Controller
                 $validated['code'],
                 $validated['home_score'],
                 $validated['away_score'],
+                $validated['home_penalty_score'] ?? null,
+                $validated['away_penalty_score'] ?? null,
             );
         } catch (\InvalidArgumentException $exception) {
             return back()->withErrors([

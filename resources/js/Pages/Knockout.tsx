@@ -20,6 +20,8 @@ type BracketMatch = {
     away: TeamSummary | null;
     home_score: number | null;
     away_score: number | null;
+    home_penalty_score: number | null;
+    away_penalty_score: number | null;
     starts_at?: string | null;
     status: string;
 };
@@ -279,10 +281,22 @@ function CenterPodium({
 function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; match: BracketMatch }) {
     const [homeScore, setHomeScore] = useState(match.home_score ?? '');
     const [awayScore, setAwayScore] = useState(match.away_score ?? '');
+    const [homePenaltyScore, setHomePenaltyScore] = useState(match.home_penalty_score ?? '');
+    const [awayPenaltyScore, setAwayPenaltyScore] = useState(match.away_penalty_score ?? '');
     const locked = !match.home || !match.away;
+    const regularScoreIncomplete = homeScore === '' || awayScore === '';
+    const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
+    const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
+
+    useEffect(() => {
+        setHomeScore(match.home_score ?? '');
+        setAwayScore(match.away_score ?? '');
+        setHomePenaltyScore(match.home_penalty_score ?? '');
+        setAwayPenaltyScore(match.away_penalty_score ?? '');
+    }, [match.code, match.home_score, match.away_score, match.home_penalty_score, match.away_penalty_score]);
 
     const save = () => {
-        if (locked || !competitionSlug) {
+        if (locked || !competitionSlug || regularScoreIncomplete) {
             return;
         }
 
@@ -290,6 +304,8 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
             code: match.code,
             home_score: Number(homeScore),
             away_score: Number(awayScore),
+            home_penalty_score: showPenaltyFields ? Number(homePenaltyScore) : null,
+            away_penalty_score: showPenaltyFields ? Number(awayPenaltyScore) : null,
         }, {
             preserveScroll: true,
         });
@@ -309,11 +325,20 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
                 <span className="text-center text-xs font-black" style={{ color: '#64748b' }}>x</span>
                 <FinalTeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
             </div>
+            {showPenaltyFields && (
+                <PenaltyScoreFields
+                    awayPenaltyScore={awayPenaltyScore}
+                    homePenaltyScore={homePenaltyScore}
+                    locked={locked}
+                    setAwayPenaltyScore={setAwayPenaltyScore}
+                    setHomePenaltyScore={setHomePenaltyScore}
+                />
+            )}
             <button
                 className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
-                disabled={locked}
+                disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
                 onClick={save}
-                style={{ backgroundColor: locked ? '#cbd5e1' : '#22c55e', color: locked ? '#64748b' : '#ffffff' }}
+                style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
                 type="button"
             >
                 <Save className="h-4 w-4" />
@@ -392,10 +417,22 @@ function MatchCard({
 }) {
     const [homeScore, setHomeScore] = useState(match?.home_score ?? '');
     const [awayScore, setAwayScore] = useState(match?.away_score ?? '');
+    const [homePenaltyScore, setHomePenaltyScore] = useState(match?.home_penalty_score ?? '');
+    const [awayPenaltyScore, setAwayPenaltyScore] = useState(match?.away_penalty_score ?? '');
     const locked = !match?.home || !match?.away;
+    const regularScoreIncomplete = homeScore === '' || awayScore === '';
+    const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
+    const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
+
+    useEffect(() => {
+        setHomeScore(match?.home_score ?? '');
+        setAwayScore(match?.away_score ?? '');
+        setHomePenaltyScore(match?.home_penalty_score ?? '');
+        setAwayPenaltyScore(match?.away_penalty_score ?? '');
+    }, [match?.code, match?.home_score, match?.away_score, match?.home_penalty_score, match?.away_penalty_score]);
 
     const save = () => {
-        if (locked || !match || !competitionSlug) {
+        if (locked || !match || !competitionSlug || regularScoreIncomplete) {
             return;
         }
 
@@ -403,6 +440,8 @@ function MatchCard({
             code: match.code,
             home_score: Number(homeScore),
             away_score: Number(awayScore),
+            home_penalty_score: showPenaltyFields ? Number(homePenaltyScore) : null,
+            away_penalty_score: showPenaltyFields ? Number(awayPenaltyScore) : null,
         }, {
             preserveScroll: true,
         });
@@ -423,12 +462,22 @@ function MatchCard({
             </div>
             <TeamLine score={homeScore} setScore={setHomeScore} team={match.home} />
             <TeamLine score={awayScore} setScore={setAwayScore} team={match.away} />
+            {showPenaltyFields && (
+                <PenaltyScoreFields
+                    awayPenaltyScore={awayPenaltyScore}
+                    compact={compact}
+                    homePenaltyScore={homePenaltyScore}
+                    locked={locked}
+                    setAwayPenaltyScore={setAwayPenaltyScore}
+                    setHomePenaltyScore={setHomePenaltyScore}
+                />
+            )}
             {!compact && (
                 <button
                     className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
-                    disabled={locked}
+                    disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
                     onClick={save}
-                    style={{ backgroundColor: locked ? '#cbd5e1' : '#22c55e', color: locked ? '#64748b' : '#ffffff' }}
+                    style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
                     type="button"
                 >
                     <Save className="h-4 w-4" />
@@ -438,12 +487,12 @@ function MatchCard({
             {compact && (
                 <button
                     className="mt-2 h-7 w-full rounded-md border border-slate-300 text-[11px] font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
-                    disabled={locked || !competitionSlug}
+                    disabled={locked || !competitionSlug || regularScoreIncomplete || penaltyScoreIncomplete}
                     onClick={save}
                     style={{
-                        backgroundColor: locked ? '#f1f5f9' : '#ffffff',
-                        borderColor: locked ? '#e2e8f0' : '#cbd5e1',
-                        color: locked ? '#94a3b8' : '#475569',
+                        backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#f1f5f9' : '#ffffff',
+                        borderColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#e2e8f0' : '#cbd5e1',
+                        color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#94a3b8' : '#475569',
                     }}
                     type="button"
                 >
@@ -489,6 +538,62 @@ function TeamLine({
             />
         </div>
     );
+}
+
+function PenaltyScoreFields({
+    awayPenaltyScore,
+    compact = false,
+    homePenaltyScore,
+    locked,
+    setAwayPenaltyScore,
+    setHomePenaltyScore,
+}: {
+    awayPenaltyScore: number | string;
+    compact?: boolean;
+    homePenaltyScore: number | string;
+    locked: boolean;
+    setAwayPenaltyScore: (value: string) => void;
+    setHomePenaltyScore: (value: string) => void;
+}) {
+    const gridTemplateColumns = compact ? '54px 18px 54px' : '72px 22px 72px';
+
+    return (
+        <div className={`${compact ? 'mt-2' : 'mt-3'} rounded-md border bg-amber-50 p-2`} style={{ backgroundColor: '#fffbeb', borderColor: '#fcd34d' }}>
+            <div className="mb-2 text-center text-[10px] font-black uppercase" style={{ color: '#92400e' }}>Penaltis</div>
+            <div className="grid items-center justify-center gap-2" style={{ gridTemplateColumns }}>
+                <input
+                    className={`${compact ? 'h-8' : 'h-9'} min-w-0 w-full rounded-md border bg-white text-center text-xs font-black outline-none focus:border-amber-500 disabled:bg-slate-100 disabled:text-slate-400`}
+                    disabled={locked}
+                    min={0}
+                    onChange={(event) => setHomePenaltyScore(event.target.value)}
+                    style={{ borderColor: '#fbbf24', color: '#78350f' }}
+                    type="number"
+                    value={homePenaltyScore}
+                />
+                <span className="text-center text-[10px] font-black" style={{ color: '#92400e' }}>x</span>
+                <input
+                    className={`${compact ? 'h-8' : 'h-9'} min-w-0 w-full rounded-md border bg-white text-center text-xs font-black outline-none focus:border-amber-500 disabled:bg-slate-100 disabled:text-slate-400`}
+                    disabled={locked}
+                    min={0}
+                    onChange={(event) => setAwayPenaltyScore(event.target.value)}
+                    style={{ borderColor: '#fbbf24', color: '#78350f' }}
+                    type="number"
+                    value={awayPenaltyScore}
+                />
+            </div>
+        </div>
+    );
+}
+
+function shouldShowPenaltyFields(
+    homeScore: number | string,
+    awayScore: number | string,
+    homePenaltyScore: number | string,
+    awayPenaltyScore: number | string,
+) {
+    return homePenaltyScore !== ''
+        || awayPenaltyScore !== ''
+        || (homeScore !== '' && awayScore !== '' && Number(homeScore) === Number(awayScore));
 }
 
 function formatDate(value?: string | null) {

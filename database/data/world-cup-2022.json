@@ -1,0 +1,2566 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2022",
+        "slug": "copa-do-mundo-2022",
+        "sport": "football",
+        "season": "2022",
+        "country": "Catar",
+        "starts_on": "2022-11-20",
+        "ends_on": "2022-12-18",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Canadá",
+            "slug": "canada",
+            "short_name": "CAN",
+            "country_code": "CAN",
+            "flag": "🇨🇦",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Catar",
+            "slug": "catar",
+            "short_name": "QAT",
+            "country_code": "QAT",
+            "flag": "🇶🇦",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo D"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo E"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Marrocos",
+            "slug": "marrocos",
+            "short_name": "MAR",
+            "country_code": "MAR",
+            "flag": "🇲🇦",
+            "group": "Grupo F"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo C"
+        },
+        {
+            "name": "País de Gales",
+            "slug": "pais-de-gales",
+            "short_name": "WAL",
+            "country_code": "WAL",
+            "flag": "🏴",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo H"
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Senegal",
+            "slug": "senegal",
+            "short_name": "SEN",
+            "country_code": "SEN",
+            "flag": "🇸🇳",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Sérvia",
+            "slug": "servia",
+            "short_name": "SRB",
+            "country_code": "SRB",
+            "flag": "🇷🇸",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo H"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "catar",
+            "away_team": "equador",
+            "slug": "catar-equador-2022-11-20",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-20 13:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Enner Valencia",
+                    "penalty": true,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Enner Valencia",
+                    "penalty": true,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "senegal",
+            "away_team": "holanda",
+            "slug": "senegal-holanda-2022-11-21",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-21 13:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Cody Gakpo",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Davy Klaassen",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "catar",
+            "away_team": "senegal",
+            "slug": "catar-senegal-2022-11-25",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-25 10:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Mohammed Muntari",
+                    "penalty": false,
+                    "team": "catar"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Boulaye Dia",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Famara Diédhiou",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Bamba Dieng",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "equador",
+            "slug": "holanda-equador-2022-11-25",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-25 13:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Cody Gakpo",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Enner Valencia",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "equador",
+            "away_team": "senegal",
+            "slug": "equador-senegal-2022-11-29",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-29 12:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Moisés Caicedo",
+                    "penalty": false,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Ismaïla Sarr",
+                    "penalty": true,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Kalidou Koulibaly",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "catar",
+            "slug": "holanda-catar-2022-11-29",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2022-11-29 12:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Cody Gakpo",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Frenkie de Jong",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "ri-do-ira",
+            "slug": "inglaterra-ri-do-ira-2022-11-21",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-21 10:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Jude Bellingham",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Bukayo Saka",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Bukayo Saka",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Raheem Sterling",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Marcus Rashford",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Jack Grealish",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Mehdi Taremi",
+                    "penalty": true,
+                    "team": "ri-do-ira"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Mehdi Taremi",
+                    "penalty": true,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "pais-de-gales",
+            "slug": "eua-pais-de-gales-2022-11-21",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-21 16:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Timothy Weah",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Gareth Bale",
+                    "penalty": true,
+                    "team": "pais-de-gales"
+                }
+            ]
+        },
+        {
+            "home_team": "pais-de-gales",
+            "away_team": "ri-do-ira",
+            "slug": "pais-de-gales-ri-do-ira-2022-11-25",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-25 07:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Rouzbeh Cheshmi",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Ramin Rezaeian",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "eua",
+            "slug": "inglaterra-eua-2022-11-25",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-25 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "pais-de-gales",
+            "away_team": "inglaterra",
+            "slug": "pais-de-gales-inglaterra-2022-11-29",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-29 16:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Marcus Rashford",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Marcus Rashford",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Phil Foden",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "eua",
+            "slug": "ri-do-ira-eua-2022-11-29",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2022-11-29 16:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Christian Pulisic",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "arabia-saudita",
+            "slug": "argentina-arabia-saudita-2022-11-22",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-22 07:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Lionel Messi",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Saleh Al-Shehri",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Salem Al-Dawsari",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "polonia",
+            "slug": "mexico-polonia-2022-11-22",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-22 13:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "arabia-saudita",
+            "slug": "polonia-arabia-saudita-2022-11-26",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-26 10:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Piotr Zieliński",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Robert Lewandowski",
+                    "penalty": false,
+                    "team": "polonia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "mexico",
+            "slug": "argentina-mexico-2022-11-26",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-26 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Enzo Fernández",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "argentina",
+            "slug": "polonia-argentina-2022-11-30",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-30 16:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Alexis Mac Allister",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Julián Alvarez",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "mexico",
+            "slug": "arabia-saudita-mexico-2022-11-30",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2022-11-30 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Salem Al-Dawsari",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Henry Martín",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Luis Chávez (footballer)",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "tunisia",
+            "slug": "dinamarca-tunisia-2022-11-22",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-22 10:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "franca",
+            "away_team": "australia",
+            "slug": "franca-australia-2022-11-22",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-22 16:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Adrien Rabiot",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Olivier Giroud",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Olivier Giroud",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Craig Goodwin",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "australia",
+            "slug": "tunisia-australia-2022-11-26",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-26 07:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Mitch Duke",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "dinamarca",
+            "slug": "franca-dinamarca-2022-11-26",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-26 13:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Andreas Christensen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "australia",
+            "away_team": "dinamarca",
+            "slug": "australia-dinamarca-2022-11-30",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-30 12:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Mathew Leckie",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "franca",
+            "slug": "tunisia-franca-2022-11-30",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2022-11-30 12:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Wahbi Khazri",
+                    "penalty": false,
+                    "team": "tunisia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "japao",
+            "slug": "alemanha-japao-2022-11-23",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-11-23 10:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "İlkay Gündoğan",
+                    "penalty": true,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Ritsu Dōan",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Takuma Asano",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "costa-rica",
+            "slug": "espanha-costa-rica-2022-11-23",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-11-23 13:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 7,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Dani Olmo",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Marco Asensio",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Ferran Torres",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Ferran Torres",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Gavi (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Carlos Soler",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Álvaro Morata",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "costa-rica",
+            "slug": "japao-costa-rica-2022-11-27",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-11-27 07:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Keysher Fuller",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "alemanha",
+            "slug": "espanha-alemanha-2022-11-27",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-11-27 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Álvaro Morata",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Niclas Füllkrug",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "espanha",
+            "slug": "japao-espanha-2022-12-01",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-12-01 16:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Ritsu Dōan",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Ao Tanaka",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Álvaro Morata",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "alemanha",
+            "slug": "costa-rica-alemanha-2022-12-01",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2022-12-01 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 4
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Yeltsin Tejeda",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Juan Pablo Vargas",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Serge Gnabry",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Kai Havertz",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Kai Havertz",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Niclas Füllkrug",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "croacia",
+            "slug": "marrocos-croacia-2022-11-23",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-11-23 07:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "canada",
+            "slug": "belgica-canada-2022-11-23",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-11-23 16:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Michy Batshuayi",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "marrocos",
+            "slug": "belgica-marrocos-2022-11-27",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-11-27 10:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Romain Saïss",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Zakaria Aboukhlal",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "canada",
+            "slug": "croacia-canada-2022-11-27",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-11-27 13:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Andrej Kramarić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Andrej Kramarić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Marko Livaja",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Lovro Majer",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 2,
+                    "player": "Alphonso Davies",
+                    "penalty": false,
+                    "team": "canada"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "belgica",
+            "slug": "croacia-belgica-2022-12-01",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-12-01 12:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "canada",
+            "away_team": "marrocos",
+            "slug": "canada-marrocos-2022-12-01",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2022-12-01 12:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 40,
+                    "player": "Nayef Aguerd",
+                    "penalty": false,
+                    "team": "canada"
+                },
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Hakim Ziyech",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Youssef En-Nesyri",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "camaroes",
+            "slug": "suica-camaroes-2022-11-24",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-11-24 07:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Breel Embolo",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "servia",
+            "slug": "brasil-servia-2022-11-24",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-11-24 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Richarlison",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Richarlison",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "servia",
+            "slug": "camaroes-servia-2022-11-28",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-11-28 07:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Jean-Charles Castelletto",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Vincent Aboubakar",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Eric Maxim Choupo-Moting",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Strahinja Pavlović",
+                    "penalty": false,
+                    "team": "servia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Sergej Milinković-Savić",
+                    "penalty": false,
+                    "team": "servia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Aleksandar Mitrović",
+                    "penalty": false,
+                    "team": "servia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "suica",
+            "slug": "brasil-suica-2022-11-28",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-11-28 13:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Casemiro",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "servia",
+            "away_team": "suica",
+            "slug": "servia-suica-2022-12-02",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-12-02 16:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Aleksandar Mitrović",
+                    "penalty": false,
+                    "team": "servia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Dušan Vlahović",
+                    "penalty": false,
+                    "team": "servia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Xherdan Shaqiri",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Breel Embolo",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Remo Freuler",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "brasil",
+            "slug": "camaroes-brasil-2022-12-02",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2022-12-02 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Vincent Aboubakar",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "republica-da-coreia",
+            "slug": "uruguai-republica-da-coreia-2022-11-24",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-11-24 10:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "gana",
+            "slug": "portugal-gana-2022-11-24",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-11-24 13:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "João Félix",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Rafael Leão",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "André Ayew",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Osman Bukari",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "gana",
+            "slug": "republica-da-coreia-gana-2022-11-28",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-11-28 10:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Cho Gue-sung",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Cho Gue-sung",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Mohammed Salisu",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Mohammed Kudus",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Mohammed Kudus",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "uruguai",
+            "slug": "portugal-uruguai-2022-11-28",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-11-28 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Bruno Fernandes",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Bruno Fernandes",
+                    "penalty": true,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "gana",
+            "away_team": "uruguai",
+            "slug": "gana-uruguai-2022-12-02",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-12-02 12:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Giorgian de Arrascaeta",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Giorgian de Arrascaeta",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "portugal",
+            "slug": "republica-da-coreia-portugal-2022-12-02",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2022-12-02 12:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Kim Young-gwon",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Hwang Hee-chan",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Ricardo Horta",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "eua",
+            "slug": "holanda-eua-2022-12-03",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-03 12:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Memphis Depay",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Daley Blind",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Denzel Dumfries",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Haji Wright",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "australia",
+            "slug": "argentina-australia-2022-12-03",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-03 16:00:00",
+            "venue": "Ahmad bin Ali Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Julián Alvarez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 77,
+                    "player": "Enzo Fernández",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "polonia",
+            "slug": "franca-polonia-2022-12-04",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-04 12:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Olivier Giroud",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Robert Lewandowski",
+                    "penalty": true,
+                    "team": "polonia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "senegal",
+            "slug": "inglaterra-senegal-2022-12-04",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-04 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Jordan Henderson",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Harry Kane",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Bukayo Saka",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "croacia",
+            "slug": "japao-croacia-2022-12-05",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-05 12:00:00",
+            "venue": "Al Janoub Stadium, Al Wakrah",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Daizen Maeda",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "republica-da-coreia",
+            "slug": "brasil-republica-da-coreia-2022-12-05",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-05 16:00:00",
+            "venue": "Stadium 974, Doha",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Vinícius Júnior",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Neymar",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Richarlison",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Lucas Paquetá",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Paik Seung-ho",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "espanha",
+            "slug": "marrocos-espanha-2022-12-06",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-06 12:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "suica",
+            "slug": "portugal-suica-2022-12-06",
+            "stage": "round_of_16",
+            "starts_at": "2022-12-06 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Gonçalo Ramos",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Gonçalo Ramos",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Gonçalo Ramos",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Pepe (footballer, born 1983)",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Raphaël Guerreiro",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Rafael Leão",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Manuel Akanji",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "brasil",
+            "slug": "croacia-brasil-2022-12-09",
+            "stage": "quarter_final",
+            "starts_at": "2022-12-09 12:00:00",
+            "venue": "Education City Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 117,
+                    "player": "Bruno Petković",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 105,
+                    "player": "Neymar",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "argentina",
+            "slug": "holanda-argentina-2022-12-09",
+            "stage": "quarter_final",
+            "starts_at": "2022-12-09 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 4
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Wout Weghorst",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Wout Weghorst",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Nahuel Molina",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Lionel Messi",
+                    "penalty": true,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "portugal",
+            "slug": "marrocos-portugal-2022-12-10",
+            "stage": "quarter_final",
+            "starts_at": "2022-12-10 12:00:00",
+            "venue": "Al Thumama Stadium, Doha",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Youssef En-Nesyri",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "franca",
+            "slug": "inglaterra-franca-2022-12-10",
+            "stage": "quarter_final",
+            "starts_at": "2022-12-10 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Harry Kane",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Aurélien Tchouaméni",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Olivier Giroud",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "croacia",
+            "slug": "argentina-croacia-2022-12-13",
+            "stage": "semi_final",
+            "starts_at": "2022-12-13 16:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Lionel Messi",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Julián Alvarez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Julián Alvarez",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "marrocos",
+            "slug": "franca-marrocos-2022-12-14",
+            "stage": "semi_final",
+            "starts_at": "2022-12-14 16:00:00",
+            "venue": "Al Bayt Stadium, Al Khor",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Théo Hernandez",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Randal Kolo Muani",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "marrocos",
+            "slug": "croacia-marrocos-2022-12-17",
+            "stage": "third_place",
+            "starts_at": "2022-12-17 12:00:00",
+            "venue": "Khalifa International Stadium, Al Rayyan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Joško Gvardiol",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Mislav Oršić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Achraf Dari",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "franca",
+            "slug": "argentina-franca-2022-12-18",
+            "stage": "final",
+            "starts_at": "2022-12-18 12:00:00",
+            "venue": "Lusail Stadium, Lusail",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 3
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2022 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Lionel Messi",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 108,
+                    "player": "Lionel Messi",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Ángel Di María",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Kylian Mbappé",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Kylian Mbappé",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 118,
+                    "player": "Kylian Mbappé",
+                    "penalty": true,
+                    "team": "franca"
+                }
+            ]
+        }
+    ]
+}

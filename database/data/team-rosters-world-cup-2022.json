@@ -1,0 +1,5347 @@
+{
+    "competition_slug": "copa-do-mundo-2022",
+    "source": {
+        "name": "2022 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
+    },
+    "teams": [
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo A",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Hernán Galíndez",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Félix Torres",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Piero Hincapié",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Robert Arboleda",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Cifuentes",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Willian Pacho",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pervis Estupiñán",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Gruezo",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ayrton Preciado",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Romario Ibarra",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Michael Estrada",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Moisés Ramírez",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Enner Valencia (captain)",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Xavier Arreaga",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ángel Mena",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jeremy Sarmiento",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ángelo Preciado",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Diego Palacios",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gonzalo Plata",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sebas Méndez",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alan Franco",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alexander Domínguez",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Moisés Caicedo",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Djorkaeff Reasco",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jackson Porozo",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kevin Rodríguez",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo A",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Remko Pasveer",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jurriën Timber",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matthijs de Ligt",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Virgil van Dijk (captain)",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nathan Aké",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stefan de Vrij",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Bergwijn",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cody Gakpo",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luuk de Jong",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Memphis Depay",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Steven Berghuis",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Noa Lang",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Justin Bijlow",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Davy Klaassen",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marten de Roon",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tyrell Malacia",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daley Blind",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Vincent Janssen",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Wout Weghorst",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Teun Koopmeiners",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Frenkie de Jong",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Denzel Dumfries",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andries Noppert",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kenneth Taylor",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Xavi Simons",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jeremie Frimpong",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Catar",
+            "slug": "catar",
+            "short_name": "QAT",
+            "country_code": "QAT",
+            "flag": "🇶🇦",
+            "group": "Grupo A",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Saad Al-Sheeb",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Pedro Miguel",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdelkarim Hassan",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohammed Waad",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tarek Salman",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdulaziz Hatem",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ahmed Alaaeldin",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ali Assadalla",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohammed Muntari",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hassan Al-Haydos (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Akram Afif",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Karim Boudiaf",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Musab Kheder",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Homam Ahmed",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bassam Al-Rawi",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Boualem Khoukhi",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ismaeel Mohammad",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Khalid Muneer",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Almoez Ali",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Salem Al-Hajri",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yousef Hassan",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Meshaal Barsham",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Assim Madibo",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Naif Al-Hadhrami",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jassem Gaber",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mostafa Meshaal",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Senegal",
+            "slug": "senegal",
+            "short_name": "SEN",
+            "country_code": "SEN",
+            "flag": "🇸🇳",
+            "group": "Grupo A",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Seny Dieng",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Formose Mendy",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kalidou Koulibaly (captain)",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pape Abou Cissé",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Idrissa Gueye",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nampalys Mendy",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicolas Jackson",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cheikhou Kouyaté",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Boulaye Dia",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Moussa N'Diaye",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pathé Ciss",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fodé Ballo-Touré",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iliman Ndiaye",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ismail Jakobs",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Krépin Diatta",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Édouard Mendy",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Pape Matar Sarr",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ismaïla Sarr",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Famara Diédhiou",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bamba Dieng",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Youssouf Sabaly",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdou Diallo",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alfred Gomis",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Moustapha Name",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mamadou Loum",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pape Gueye",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴",
+            "group": "Grupo B",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jordan Pickford",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kyle Walker",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luke Shaw",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Declan Rice",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "John Stones",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Harry Maguire",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jack Grealish",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jordan Henderson",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Harry Kane (captain)",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Raheem Sterling",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marcus Rashford",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kieran Trippier",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nick Pope",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kalvin Phillips",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Eric Dier",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Conor Coady",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bukayo Saka",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Trent Alexander-Arnold",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mason Mount",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Phil Foden",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ben White",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jude Bellingham",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aaron Ramsdale",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Callum Wilson",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "James Maddison",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Conor Gallagher",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo B",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Alireza Beiranvand",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sadegh Moharrami",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ehsan Hajsafi (captain)",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Shojae Khalilzadeh",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Milad Mohammadi",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Saeid Ezatolahi",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alireza Jahanbakhsh",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Morteza Pouraliganji",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mehdi Taremi",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Karim Ansarifard",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vahid Amiri",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Payam Niazmand",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hossein Kanaanizadegan",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Saman Ghoddos",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rouzbeh Cheshmi",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mehdi Torabi",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ali Gholizadeh",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ali Karimi",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Majid Hosseini",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sardar Azmoun",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ahmad Nourollahi",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Amir Abedzadeh",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ramin Rezaeian",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hossein Hosseini",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Abolfazl Jalali",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo B",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Matt Turner",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sergiño Dest",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Walker Zimmerman",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tyler Adams (captain)",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Antonee Robinson",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yunus Musah",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Giovanni Reyna",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Weston McKennie",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jesús Ferreira",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Pulisic",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Brenden Aaronson",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ethan Horvath",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tim Ream",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luca de la Torre",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aaron Long",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jordan Morris",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cristian Roldan",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Shaq Moore",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Haji Wright",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cameron Carter-Vickers",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Timothy Weah",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "DeAndre Yedlin",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kellyn Acosta",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Josh Sargent",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sean Johnson",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Joe Scally",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "País de Gales",
+            "slug": "pais-de-gales",
+            "short_name": "WAL",
+            "country_code": "WAL",
+            "flag": "🏴",
+            "group": "Grupo B",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Wayne Hennessey",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chris Gunter",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Neco Williams",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ben Davies",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Chris Mepham",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joe Rodon",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joe Allen",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Harry Wilson",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Brennan Johnson",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aaron Ramsey",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gareth Bale (captain)",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Danny Ward",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kieffer Moore",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Connor Roberts",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ethan Ampadu",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joe Morrell",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tom Lockyer",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jonny Williams",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark Harris",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Daniel James",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Adam Davies",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sorba Thomas",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dylan Levitt",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ben Cabango",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rubin Colwill",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Matthew Smith",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo C",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Franco Armani",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Juan Foyth",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nicolás Tagliafico",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gonzalo Montiel",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Leandro Paredes",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Germán Pezzella",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rodrigo De Paul",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcos Acuña",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julián Alvarez",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lionel Messi (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ángel Di María",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gerónimo Rulli",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cristian Romero",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Exequiel Palacios",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ángel Correa",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thiago Almada",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Papu Gómez",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Guido Rodríguez",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicolás Otamendi",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alexis Mac Allister",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paulo Dybala",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lautaro Martínez",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Emiliano Martínez",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Enzo Fernández",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lisandro Martínez",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nahuel Molina",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo C",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Alfredo Talavera",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Néstor Araujo",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "César Montes",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Edson Álvarez",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Johan Vásquez",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gerardo Arteaga",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Romo",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carlos Rodríguez",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Raúl Jiménez",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alexis Vega",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rogelio Funes Mori",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rodolfo Cota",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Guillermo Ochoa",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Érick Gutiérrez",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Héctor Moreno",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Héctor Herrera",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Orbelín Pineda",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrés Guardado (captain)",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jorge Sánchez",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Henry Martín",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Uriel Antuna",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hirving Lozano",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jesús Gallardo",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Chávez",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roberto Alvarado",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kevin Álvarez",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo C",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Wojciech Szczęsny",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Matty Cash",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Artur Jędrzejczyk",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mateusz Wieteska",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jan Bednarek",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Krystian Bielik",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Arkadiusz Milik",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Damian Szymański",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Lewandowski (captain)",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Grzegorz Krychowiak",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kamil Grosicki",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Łukasz Skorupski",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jakub Kamiński",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jakub Kiwior",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kamil Glik",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Karol Świderski",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Szymon Żurkowski",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bartosz Bereszyński",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sebastian Szymański",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Piotr Zieliński",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicola Zalewski",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kamil Grabara",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Krzysztof Piątek",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Przemysław Frankowski",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Gumny",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michał Skóraś",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo C",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mohammed Al-Rubaie",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sultan Al-Ghannam",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdullah Madu",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdulelah Al-Amri",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ali Al-Bulaihi",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohammed Al-Breik",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Salman Al-Faraj (captain)",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdulellah Al-Malki",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Firas Al-Buraikan",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Salem Al-Dawsari",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Saleh Al-Shehri",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Saud Abdulhamid",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yasser Al-Shahrani",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdullah Otayf",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ali Al-Hassan",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sami Al-Najei",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hassan Al-Tambakti",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nawaf Al-Abed",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hattan Bahebri",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Abdulrahman Al-Aboud",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mohammed Al-Owais",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nawaf Al-Aqidi",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mohamed Kanno",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nasser Al-Dawsari",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Haitham Asiri",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Riyadh Sharahili",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo D",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mathew Ryan (captain)",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Miloš Degenek",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nathaniel Atkinson",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kye Rowles",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fran Karačić",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Tilio",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mathew Leckie",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bailey Wright",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jamie Maclaren",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ajdin Hrustic",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Awer Mabil",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrew Redmayne",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Aaron Mooy",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Riley McGree",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mitchell Duke",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aziz Behich",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cameron Devlin",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Danny Vukovic",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Harry Souttar",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thomas Deng",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Garang Kuol",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jackson Irvine",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Craig Goodwin",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Joel King",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jason Cummings",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Keanu Baccus",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo D",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Kasper Schmeichel",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Joachim Andersen",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Victor Nelsson",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Simon Kjær (captain)",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joakim Mæhle",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andreas Christensen",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mathias Jensen",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thomas Delaney",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Martin Braithwaite",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Eriksen",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andreas Skov Olsen",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kasper Dolberg",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rasmus Kristensen",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mikkel Damsgaard",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Nørgaard",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oliver Christensen",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jens Stryger Larsen",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniel Wass",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jonas Wind",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yussuf Poulsen",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andreas Cornelius",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Frederik Rønnow",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Pierre-Emile Højbjerg",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Skov",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jesper Lindstrøm",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alexander Bah",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo D",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Hugo Lloris (captain)",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Benjamin Pavard",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Axel Disasi",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Raphaël Varane",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jules Koundé",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mattéo Guendouzi",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Antoine Griezmann",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aurélien Tchouaméni",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Olivier Giroud",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kylian Mbappé",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ousmane Dembélé",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Randal Kolo Muani",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Youssouf Fofana",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Adrien Rabiot",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jordan Veretout",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Steve Mandanda",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "William Saliba",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dayot Upamecano",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Karim Benzema",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kingsley Coman",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lucas Hernandez",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Théo Hernandez",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alphonse Areola",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ibrahima Konaté",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eduardo Camavinga",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcus Thuram",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo D",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Aymen Mathlouthi",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Bilel Ifa",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Montassar Talbi",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yassine Meriah",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nader Ghandri",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dylan Bronn",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Youssef Msakni (captain)",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hannibal Mejbri",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Issam Jebali",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Wahbi Khazri",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Taha Yassine Khenissi",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ali Maâloul",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ferjani Sassi",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aïssa Laïdouni",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohamed Ali Ben Romdhane",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aymen Dahmen",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ellyes Skhiri",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ghailene Chaalali",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Seifeddine Jaziri",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mohamed Dräger",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wajdi Kechrida",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bechir Ben Saïd",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Naïm Sliti",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ali Abdi",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anis Ben Slimane",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mouez Hassen",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo E",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Keylor Navas",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daniel Chacón",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juan Pablo Vargas",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Keysher Fuller",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Celso Borges",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Óscar Duarte",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anthony Contreras",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bryan Oviedo",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jewison Bennette",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bryan Ruiz (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Johan Venegas",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Joel Campbell",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gerson Torres",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Youstin Salas",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Francisco Calvo",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Martínez",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yeltsin Tejeda",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Esteban Alvarado",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kendall Waston",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Brandon Aguilera",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Douglas López",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rónald Matarrita",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Patrick Sequeira",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Roan Wilson",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Anthony Hernández",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Álvaro Zamora",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo E",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Manuel Neuer (captain)",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Antonio Rüdiger",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Raum",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matthias Ginter",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thilo Kehrer",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joshua Kimmich",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kai Havertz",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Leon Goretzka",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Niclas Füllkrug",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Serge Gnabry",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mario Götze",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kevin Trapp",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Thomas Müller",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jamal Musiala",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Niklas Süle",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lukas Klostermann",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julian Brandt",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jonas Hofmann",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Leroy Sané",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Günter",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "İlkay Gündoğan",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marc-André ter Stegen",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nico Schlotterbeck",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Karim Adeyemi",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Armel Bella-Kotchap",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Youssoufa Moukoko",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo E",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Eiji Kawashima",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Miki Yamane",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Shōgo Taniguchi",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kō Itakura",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yūto Nagatomo",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wataru Endō",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gaku Shibasaki",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ritsu Dōan",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kaoru Mitoma",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Takumi Minamino",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Takefusa Kubo",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Shūichi Gonda",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hidemasa Morita",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Junya Itō",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daichi Kamada",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Takehiro Tomiyasu",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ao Tanaka",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Takuma Asano",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hiroki Sakai",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Shūto Machino",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ayase Ueda",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Maya Yoshida (captain)",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniel Schmidt",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Yūki Sōma",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daizen Maeda",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hiroki Itō",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo E",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Robert Sánchez",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "César Azpilicueta",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eric García",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pau Torres",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sergio Busquets (captain)",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcos Llorente",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Álvaro Morata",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Koke",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gavi",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marco Asensio",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ferran Torres",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Nico Williams",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "David Raya",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alejandro Balde",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hugo Guillamón",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rodri",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yéremy Pino",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jordi Alba",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Soler",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dani Carvajal",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dani Olmo",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pablo Sarabia",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Unai Simón",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Aymeric Laporte",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ansu Fati",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pedri",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo F",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Thibaut Courtois",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Toby Alderweireld",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Arthur Theate",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wout Faes",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jan Vertonghen",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Axel Witsel",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kevin De Bruyne",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Youri Tielemans",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Romelu Lukaku",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eden Hazard (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yannick Carrasco",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Simon Mignolet",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Koen Casteels",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Dries Mertens",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thomas Meunier",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thorgan Hazard",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Leandro Trossard",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Amadou Onana",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Leander Dendoncker",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hans Vanaken",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Timothy Castagne",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Charles De Ketelaere",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michy Batshuayi",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Loïs Openda",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jérémy Doku",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zeno Debast",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Canadá",
+            "slug": "canada",
+            "short_name": "CAN",
+            "country_code": "CAN",
+            "flag": "🇨🇦",
+            "group": "Grupo F",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Dayne St. Clair",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alistair Johnston",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sam Adekugbe",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kamal Miller",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Vitória",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Samuel Piette",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stephen Eustáquio",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Liam Fraser",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lucas Cavallini",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Junior Hoilett",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tajon Buchanan",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Iké Ugbo",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Atiba Hutchinson (captain)",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark-Anthony Kaye",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ismaël Koné",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "James Pantemis",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cyle Larin",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Milan Borjan",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alphonso Davies",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jonathan David",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jonathan Osorio",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Richie Laryea",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Liam Millar",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Wotherspoon",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Derek Cornelius",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joel Waterman",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo F",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Dominik Livaković",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Josip Stanišić",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Borna Barišić",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ivan Perišić",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Martin Erlić",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dejan Lovren",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lovro Majer",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mateo Kovačić",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andrej Kramarić",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luka Modrić (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcelo Brozović",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ivo Grbić",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nikola Vlašić",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marko Livaja",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mario Pašalić",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bruno Petković",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ante Budimir",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mislav Oršić",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Borna Sosa",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joško Gvardiol",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Domagoj Vida",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Josip Juranović",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ivica Ivušić",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Josip Šutalo",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luka Sučić",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kristijan Jakić",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Marrocos",
+            "slug": "marrocos",
+            "short_name": "MAR",
+            "country_code": "MAR",
+            "flag": "🇲🇦",
+            "group": "Grupo F",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Yassine Bounou",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Achraf Hakimi",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Noussair Mazraoui",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sofyan Amrabat",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nayef Aguerd",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Romain Saïss (captain)",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hakim Ziyech",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Azzedine Ounahi",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abderrazak Hamdallah",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Anass Zaroury",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdelhamid Sabiri",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Munir Mohamedi",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ilias Chair",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zakaria Aboukhlal",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Selim Amallah",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abde Ezzalzouli",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sofiane Boufal",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jawad El Yamiq",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Youssef En-Nesyri",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Achraf Dari",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Walid Cheddira",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ahmed Reda Tagnaouti",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Bilal El Khannous",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Badr Benoun",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yahia Attiyat Allah",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yahya Jabrane",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo G",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Alisson",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Danilo",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thiago Silva (captain)",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marquinhos",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Casemiro",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alex Sandro",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lucas Paquetá",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fred",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Richarlison",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Neymar",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Raphinha",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Weverton",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Dani Alves",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Éder Militão",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabinho",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alex Telles",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bruno Guimarães",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gabriel Jesus",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Antony",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vinícius Júnior",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rodrygo",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Éverton Ribeiro",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ederson",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Bremer",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pedro",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gabriel Martinelli",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo G",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Simon Ngapandouetnbu",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jerome Ngom Mbekeli",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nicolas Nkoulou",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Christopher Wooh",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gaël Ondoua",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Moumi Ngamaleu",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Georges-Kévin Nkoudou",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "André-Frank Zambo Anguissa",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jean-Pierre Nsame",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vincent Aboubakar (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Bassogog",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Karl Toko Ekambi",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eric Maxim Choupo-Moting",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Samuel Gouet",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pierre Kunde",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Devis Epassy",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Olivier Mbaizo",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Martin Hongla",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Collins Fai",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bryan Mbeumo",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jean-Charles Castelletto",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Olivier Ntcham",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "André Onana",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Enzo Ebosse",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nouhou Tolo",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Souaibou Marou",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Sérvia",
+            "slug": "servia",
+            "short_name": "SRB",
+            "country_code": "SRB",
+            "flag": "🇷🇸",
+            "group": "Grupo G",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Marko Dmitrović",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Strahinja Pavlović",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Strahinja Eraković",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nikola Milenković",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Miloš Veljković",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nemanja Maksimović",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nemanja Radonjić",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Nemanja Gudelj",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aleksandar Mitrović",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dušan Tadić (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luka Jović",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Predrag Rajković",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Stefan Mitrović",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andrija Živković",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Srđan Babić",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Saša Lukić",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Filip Kostić",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dušan Vlahović",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Uroš Račić",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergej Milinković-Savić",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Filip Đuričić",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Darko Lazović",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vanja Milinković-Savić",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ivan Ilić",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Filip Mladenović",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marko Grujić",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo G",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Yann Sommer",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Edimilson Fernandes",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Silvan Widmer",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nico Elvedi",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Manuel Akanji",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Denis Zakaria",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Breel Embolo",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Remo Freuler",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Haris Seferovic",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Granit Xhaka (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Renato Steffen",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jonas Omlin",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ricardo Rodriguez",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michel Aebischer",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Djibril Sow",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Fassnacht",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ruben Vargas",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eray Cömert",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Noah Okafor",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Fabian Frei",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gregor Kobel",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Fabian Schär",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Xherdan Shaqiri",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Philipp Köhn",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Fabian Rieder",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ardon Jashari",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo H",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Lawrence Ati-Zigi",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tariq Lamptey",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Denis Odoi",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohammed Salisu",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thomas Partey",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Elisha Owusu",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdul Fatawu Issahaku",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel-Kofi Kyereh",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jordan Ayew",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "André Ayew (captain)",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Osman Bukari",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ibrahim Danlad",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daniel Afriyie",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gideon Mensah",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joseph Aidoo",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdul Manaf Nurudeen",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Baba Rahman",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniel Amartey",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iñaki Williams",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mohammed Kudus",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Salis Abdul Samed",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kamaldeen Sulemana",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alexander Djiku",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kamal Sowah",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Antoine Semenyo",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alidu Seidu",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo H",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Rui Patrício",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Diogo Dalot",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pepe",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rúben Dias",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Raphaël Guerreiro",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "João Palhinha",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cristiano Ronaldo (captain)",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bruno Fernandes",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "André Silva",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bernardo Silva",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "João Félix",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "José Sá",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Danilo Pereira",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "William Carvalho",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rafael Leão",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vitinha",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "João Mário",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rúben Neves",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nuno Mendes",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "João Cancelo",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Horta",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Diogo Costa",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Matheus Nunes",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "António Silva",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Otávio",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gonçalo Ramos",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo H",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Kim Seung-gyu",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Yoon Jong-gyu",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Jin-su",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Min-jae",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jung Woo-young",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hwang In-beom",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Son Heung-min (captain)",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Paik Seung-ho",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cho Gue-sung",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Jae-sung",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hwang Hee-chan",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Song Bum-keun",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Son Jun-ho",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hong Chul",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Moon-hwan",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hwang Ui-jo",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Na Sang-ho",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lee Kang-in",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Young-gwon",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kwon Kyung-won",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jo Hyeon-woo",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kwon Chang-hoon",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Tae-hwan",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cho Yu-min",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jeong Woo-yeong",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Song Min-kyu",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo H",
+            "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Fernando Muslera",
+                    "position": null,
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "José Giménez",
+                    "position": null,
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Diego Godín (captain)",
+                    "position": null,
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ronald Araújo",
+                    "position": null,
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matías Vecino",
+                    "position": null,
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rodrigo Bentancur",
+                    "position": null,
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicolás de la Cruz",
+                    "position": null,
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Facundo Pellistri",
+                    "position": null,
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luis Suárez",
+                    "position": null,
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Giorgian de Arrascaeta",
+                    "position": null,
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Darwin Núñez",
+                    "position": null,
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sebastián Sosa",
+                    "position": null,
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Guillermo Varela",
+                    "position": null,
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lucas Torreira",
+                    "position": null,
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Federico Valverde",
+                    "position": null,
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mathías Olivera",
+                    "position": null,
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matías Viña",
+                    "position": null,
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Maxi Gómez",
+                    "position": null,
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sebastián Coates",
+                    "position": null,
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Facundo Torres",
+                    "position": null,
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Edinson Cavani",
+                    "position": null,
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Martín Cáceres",
+                    "position": null,
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sergio Rochet",
+                    "position": null,
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Agustín Canobbio",
+                    "position": null,
+                    "shirt_number": 24,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Manuel Ugarte",
+                    "position": null,
+                    "shirt_number": 25,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José Luis Rodríguez",
+                    "position": null,
+                    "shirt_number": 26,
+                    "source_position": "2DF"
+                }
+            ]
+        }
+    ]
+}

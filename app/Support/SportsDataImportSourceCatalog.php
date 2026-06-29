@@ -20,6 +20,13 @@ class SportsDataImportSourceCatalog
                 'status' => 'Snapshot FIFA',
             ],
             [
+                'key' => 'world-cup-2022',
+                'label' => 'Copa do Mundo 2022',
+                'path' => 'database/data/world-cup-2022.json',
+                'description' => 'Base historica do Catar 2022 com 32 selecoes, grupos, 64 jogos, placares, estadios, fases e decisoes por penaltis em metadata.',
+                'status' => 'Historico',
+            ],
+            [
                 'key' => 'world-cup-2026-demo',
                 'label' => 'Copa do Mundo 2026',
                 'path' => 'database/data/world-cup-2026-demo.json',
