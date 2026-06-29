@@ -64,6 +64,7 @@ export default function Statistics({ filters, competitions, topScorers, topAssis
 
             <section className="grid gap-6 xl:grid-cols-3">
                 <RankingTable
+                    id="artilharia"
                     title="Artilharia"
                     icon={Trophy}
                     rows={topScorers.map((row) => ({
@@ -76,6 +77,7 @@ export default function Statistics({ filters, competitions, topScorers, topAssis
                     }))}
                 />
                 <RankingTable
+                    id="assistencias"
                     title="Assistencias"
                     icon={Sparkles}
                     rows={topAssists.map((row) => ({
@@ -88,6 +90,7 @@ export default function Statistics({ filters, competitions, topScorers, topAssis
                     }))}
                 />
                 <RankingTable
+                    id="disciplina"
                     title="Disciplina"
                     icon={ShieldAlert}
                     rows={cards.map((row) => ({
@@ -105,10 +108,12 @@ export default function Statistics({ filters, competitions, topScorers, topAssis
 }
 
 function RankingTable({
+    id,
     title,
     icon: Icon,
     rows,
 }: {
+    id: string;
     title: string;
     icon: typeof Trophy;
     rows: Array<{
@@ -121,7 +126,7 @@ function RankingTable({
     }>;
 }) {
     return (
-        <section className="overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10">
+        <section id={id} className="scroll-mt-28 overflow-hidden rounded-lg border border-white/10 bg-[#111a24]/82 shadow-2xl shadow-black/10">
             <header className="flex min-h-[58px] items-center gap-3 border-b border-white/9 px-5">
                 <Icon className="h-5 w-5 text-[#29c65f]" />
                 <h2 className="text-base font-black text-white">{title}</h2>

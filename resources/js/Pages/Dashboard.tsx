@@ -56,6 +56,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
     const [selectedGroup, setSelectedGroup] = useState(groupNames[0] ?? 'Grupo A');
     const activeGroup = standings[selectedGroup] ? selectedGroup : (groupNames[0] ?? 'Grupo A');
     const rows = standings[activeGroup] ?? [];
+    const competitionQuery = `competition=${encodeURIComponent(competition.slug)}`;
 
     return (
         <AppShell competitionName={competition.name}>
@@ -66,8 +67,8 @@ export default function Dashboard({ competition, competitions, standings, upcomi
             <div className="grid gap-6 xl:grid-cols-[minmax(0,1.35fr)_minmax(380px,0.75fr)]">
                 <div className="grid gap-6">
                     <section className="grid gap-6 xl:grid-cols-[minmax(0,0.95fr)_minmax(380px,1fr)]">
-                        <HeroCard competitionName={competition.name} />
-                        <Panel title="Proximos jogos" action="Ver todos" actionHref="/jogos?status=scheduled">
+                        <HeroCard competitionName={competition.name} competitionSlug={competition.slug} />
+                        <Panel title="Proximos jogos" action="Ver todos" actionHref={`/jogos?${competitionQuery}&status=scheduled`}>
                             <div className="divide-y divide-white/9">
                                 {upcomingMatches.slice(0, 3).map((match) => (
                                     <UpcomingMatch key={match.slug} match={match} />
@@ -76,9 +77,9 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                         </Panel>
                     </section>
 
-                    <StandingsPanel groupName={activeGroup} groupNames={groupNames} onGroupChange={setSelectedGroup} rows={rows.slice(0, 4)} />
+                    <StandingsPanel competitionSlug={competition.slug} groupName={activeGroup} groupNames={groupNames} onGroupChange={setSelectedGroup} rows={rows.slice(0, 4)} />
 
-                    <Panel title="Ultimos resultados" action="Ver todos" actionHref="/jogos?status=finished">
+                    <Panel title="Ultimos resultados" action="Ver todos" actionHref={`/jogos?${competitionQuery}&status=finished`}>
                         <div className="divide-y divide-white/8">
                             {recentMatches.map((match) => (
                                 <ResultRow key={match.slug} match={match} />
@@ -90,7 +91,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                 <aside className="grid content-start gap-6">
                     <RankingPanel
                         title="Artilharia"
-                        actionHref="/estatisticas"
+                        actionHref={`/estatisticas?${competitionQuery}`}
                         rows={topScorers.map((scorer) => ({
                             key: `${scorer.player_name}-${scorer.team?.slug}`,
                             name: scorer.player_name,
@@ -100,7 +101,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                     />
                     <RankingPanel
                         title="Assistencias"
-                        actionHref="/estatisticas"
+                        actionHref={`/estatisticas?${competitionQuery}`}
                         rows={topAssists.map((assistant) => ({
                             key: `${assistant.player_name}-${assistant.team?.slug}`,
                             name: assistant.player_name,
@@ -110,7 +111,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
                     />
                     <RankingPanel
                         title="Cartoes"
-                        actionHref="/estatisticas"
+                        actionHref={`/estatisticas?${competitionQuery}`}
                         rows={cards.map((card) => ({
                             key: `${card.player_name}-${card.team?.slug}`,
                             name: card.player_name,
@@ -159,7 +160,7 @@ function CompetitionSwitcher({
     );
 }
 
-function HeroCard({ competitionName }: { competitionName: string }) {
+function HeroCard({ competitionName, competitionSlug }: { competitionName: string; competitionSlug: string }) {
     return (
         <motion.div
             animate={{ opacity: 1, y: 0 }}
@@ -177,7 +178,7 @@ function HeroCard({ competitionName }: { competitionName: string }) {
                 <p className="mt-5 text-sm font-medium leading-6 text-white/72">
                     Acompanhe todas as emocoes da Copa do Mundo 2026 em tempo real.
                 </p>
-                <Link className="mt-7 inline-flex h-11 items-center rounded-md border border-white/14 bg-white/8 px-5 text-sm font-black text-white transition hover:bg-white/14" href="/jogos">
+                <Link className="mt-7 inline-flex h-11 items-center rounded-md border border-white/14 bg-white/8 px-5 text-sm font-black text-white transition hover:bg-white/14" href={`/jogos?competition=${competitionSlug}`}>
                     Ver jogos
                 </Link>
             </div>
@@ -188,9 +189,11 @@ function HeroCard({ competitionName }: { competitionName: string }) {
 function StandingsPanel({
     groupName,
     groupNames,
+    competitionSlug,
     onGroupChange,
     rows,
 }: {
+    competitionSlug: string;
     groupName: string;
     groupNames: string[];
     onGroupChange: (groupName: string) => void;
@@ -262,7 +265,7 @@ function StandingsPanel({
                 </table>
             </div>
             <div className="flex justify-center border-t border-white/8 px-5 py-4">
-                <Link className="flex items-center gap-2 text-sm font-medium text-white hover:text-[#29c65f]" href="/classificacao">
+                <Link className="flex items-center gap-2 text-sm font-medium text-white hover:text-[#29c65f]" href={`/classificacao?competition=${competitionSlug}`}>
                     Ver classificacao completa
                     <ChevronRight className="h-4 w-4" />
                 </Link>

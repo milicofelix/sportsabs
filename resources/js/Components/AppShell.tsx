@@ -41,7 +41,7 @@ const sidebarItems = [
     { label: 'Mata-mata', icon: Network, href: '/mata-mata' },
     { label: 'Times', icon: Trophy, href: '/times' },
     { label: 'Estatisticas', icon: BarChart3, href: '/estatisticas' },
-    { label: 'Artilharia', icon: Shield, href: '/estatisticas' },
+    { label: 'Artilharia', icon: Shield, href: '/estatisticas#artilharia' },
     { label: 'Noticias', icon: Newspaper, href: '/noticias' },
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
     { label: 'Importacoes', icon: Database, href: '/importacoes' },
@@ -54,15 +54,20 @@ const mobileItems = [
     { label: 'Favoritos', icon: Star, href: '/favoritos' },
     { label: 'Ajustes', icon: Settings, href: '/configuracoes' },
 ];
+const competitionAwarePaths = new Set(['/jogos', '/classificacao', '/analises', '/mata-mata', '/times', '/estatisticas', '/noticias']);
 
 export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
     const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+    const currentHash = typeof window !== 'undefined' ? window.location.hash : '';
+    const currentCompetitionSlug = currentCompetitionFromLocation();
+    const hrefFor = (href: string) => competitionAwareHref(href, currentCompetitionSlug);
+    const homeHref = currentCompetitionSlug ? `/competicoes/${currentCompetitionSlug}` : '/';
 
     return (
         <div className="min-h-screen pb-24 lg:grid lg:grid-cols-[290px_1fr] lg:pb-0">
             <aside className="hidden border-r border-white/10 bg-[#050b11]/92 lg:flex lg:min-h-screen lg:flex-col">
                 <div className="border-b border-white/10 px-5 py-7">
-                    <Link href="/" className="flex items-center gap-3 text-white">
+                    <Link href={homeHref} className="flex items-center gap-3 text-white">
                         <span className="grid h-12 w-12 place-items-center rounded-full bg-[#29c65f]/16 ring-1 ring-[#29c65f]/35">
                             <Shield className="h-7 w-7 fill-[#29c65f]/25 text-[#29c65f]" aria-hidden="true" />
                         </span>
@@ -74,9 +79,12 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
 
                 <nav className="flex-1 space-y-2 px-4 py-6">
                     {sidebarItems.map(({ label, icon: Icon, href }) => {
+                        const baseHref = href.split('#')[0];
+                        const targetHash = href.includes('#') ? `#${href.split('#')[1]}` : '';
                         const active = href === '/'
-                            ? label === 'Inicio' && currentPath === '/'
-                            : currentPath.startsWith(href);
+                            ? label === 'Inicio' && (currentPath === '/' || currentPath.startsWith('/competicoes/'))
+                            : currentPath.startsWith(baseHref) && (targetHash === '' ? currentHash !== '#artilharia' : currentHash === targetHash);
+                        const itemHref = hrefFor(href);
 
                         return (
                             <Link
@@ -84,7 +92,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                                 className={`flex h-12 w-full items-center gap-4 rounded-md px-4 text-sm font-bold transition ${
                                     active ? 'bg-[#29c65f] text-white shadow-lg shadow-[#29c65f]/18' : 'text-white/82 hover:bg-white/7 hover:text-white'
                                 }`}
-                                href={href}
+                                href={itemHref}
                             >
                                 <Icon className="h-5 w-5" aria-hidden="true" />
                                 {label}
@@ -138,7 +146,8 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
 
                         <nav className="hidden items-center gap-7 xl:flex">
                             {tabs.map((tab) => {
-                                const active = tab.href === '/' ? currentPath === '/' : currentPath.startsWith(tab.href);
+                                const active = tab.href === '/' ? currentPath === '/' || currentPath.startsWith('/competicoes/') : currentPath.startsWith(tab.href);
+                                const tabHref = hrefFor(tab.href);
 
                                 return (
                                 <Link
@@ -146,7 +155,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                                     className={`relative h-10 text-sm font-bold transition ${
                                         active ? 'text-[#29c65f]' : 'text-white/82 hover:text-white'
                                     }`}
-                                    href={tab.href}
+                                    href={tabHref}
                                 >
                                     {tab.label}
                                     {active && <span className="absolute inset-x-0 -bottom-2 h-1 rounded-full bg-[#29c65f]" />}
@@ -175,7 +184,8 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
             <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-[#071018] md:hidden">
                 <div className="grid grid-cols-5">
                     {mobileItems.map(({ label, icon: Icon, href }, index) => {
-                        const active = href === '/' ? index === 0 && currentPath === '/' : currentPath.startsWith(href);
+                        const active = href === '/' ? index === 0 && (currentPath === '/' || currentPath.startsWith('/competicoes/')) : currentPath.startsWith(href);
+                        const itemHref = hrefFor(href);
 
                         return (
                         <Link
@@ -183,7 +193,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                             className={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-semibold ${
                                 active ? 'text-[#29c65f]' : 'text-white/58'
                             }`}
-                            href={href}
+                            href={itemHref}
                         >
                             <Icon className="h-5 w-5" aria-hidden="true" />
                             <span>{label}</span>
@@ -193,4 +203,38 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
             </nav>
         </div>
     );
+}
+
+function currentCompetitionFromLocation(): string | null {
+    if (typeof window === 'undefined') {
+        return null;
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const queryCompetition = params.get('competition');
+
+    if (queryCompetition) {
+        return queryCompetition;
+    }
+
+    const competitionMatch = window.location.pathname.match(/^\/competicoes\/([^/]+)/);
+
+    return competitionMatch ? decodeURIComponent(competitionMatch[1]) : null;
+}
+
+function competitionAwareHref(href: string, competitionSlug: string | null): string {
+    if (href === '/') {
+        return competitionSlug ? `/competicoes/${competitionSlug}` : '/';
+    }
+
+    const [path, hash] = href.split('#');
+
+    if (!competitionSlug || !competitionAwarePaths.has(path)) {
+        return href;
+    }
+
+    const separator = path.includes('?') ? '&' : '?';
+    const suffix = hash ? `#${hash}` : '';
+
+    return `${path}${separator}competition=${encodeURIComponent(competitionSlug)}${suffix}`;
 }
