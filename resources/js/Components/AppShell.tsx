@@ -1,7 +1,6 @@
 import { Link } from '@inertiajs/react';
 import {
     BarChart3,
-    Bell,
     Brain,
     CalendarDays,
     Database,
@@ -21,6 +20,8 @@ import {
     Volleyball,
 } from 'lucide-react';
 import { useEffect, useState, type PropsWithChildren } from 'react';
+import { useUserPreferences } from '../Hooks/useUserPreferences';
+import { NotificationBell } from './NotificationBell';
 
 type Props = PropsWithChildren<{
     competitionName?: string;
@@ -64,6 +65,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026', com
     const currentHash = typeof window !== 'undefined' ? window.location.hash : '';
     const currentCompetitionSlug = currentCompetitionFromLocation();
     const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+    const { preferences, updatePreference } = useUserPreferences();
     const hrefFor = (href: string) => competitionAwareHref(href, currentCompetitionSlug);
     const homeHref = currentCompetitionSlug ? `/competicoes/${currentCompetitionSlug}` : '/';
 
@@ -145,8 +147,12 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026', com
                                 ⚽
                             </div>
                         </div>
-                        <button className="h-11 rounded-md bg-[#29c65f] px-4 text-sm font-black text-white" type="button">
-                            Ativar notificacoes
+                        <button
+                            className="h-11 rounded-md bg-[#29c65f] px-4 text-sm font-black text-white transition hover:bg-[#24b756]"
+                            onClick={() => updatePreference('matchNotifications', !preferences.matchNotifications)}
+                            type="button"
+                        >
+                            {preferences.matchNotifications ? 'Notificacoes ativas' : 'Ativar notificacoes'}
                         </button>
                     </div>
 
@@ -207,10 +213,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026', com
                             <Link className="grid h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5" href="/buscar" aria-label="Pesquisar">
                                 <Search className="h-5 w-5" />
                             </Link>
-                            <button className="relative hidden h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5 sm:grid" type="button" aria-label="Notificacoes">
-                                <Bell className="h-5 w-5" />
-                                <span className="absolute right-1 top-1 grid h-5 w-5 place-items-center rounded-full bg-[#29c65f] text-[10px] font-black">3</span>
-                            </button>
+                            <NotificationBell />
                             <Link className="grid h-12 w-12 place-items-center rounded-full bg-[#b76440] text-white transition hover:ring-2 hover:ring-[#29c65f]/60" href="/perfil" aria-label="Perfil">
                                 <UserRound className="h-6 w-6" />
                             </Link>
