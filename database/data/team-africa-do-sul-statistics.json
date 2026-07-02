@@ -1,6 +1,9 @@
 {
   "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
   "team_slug": "africa-do-sul",
+  "coach": {
+    "name": "Hugo Broos"
+  },
   "statistics": [
     {
       "rank": 85,

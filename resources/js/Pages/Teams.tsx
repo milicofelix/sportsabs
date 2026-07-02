@@ -9,6 +9,7 @@ import type { TeamSummary } from '../types';
 type CompetitionFilter = {
     name: string;
     slug: string;
+    country?: string | null;
     teams_count: number;
 };
 
@@ -22,11 +23,12 @@ type Props = {
         competition?: string;
         search?: string;
     };
+    competition?: CompetitionFilter | null;
     competitions: CompetitionFilter[];
     teams: TeamCard[];
 };
 
-export default function Teams({ filters, competitions, teams }: Props) {
+export default function Teams({ competition, filters, competitions, teams }: Props) {
     const [search, setSearch] = useState(filters.search ?? '');
 
     function submitSearch(event: React.FormEvent<HTMLFormElement>) {
@@ -35,7 +37,7 @@ export default function Teams({ filters, competitions, teams }: Props) {
     }
 
     return (
-        <AppShell competitionName="Times">
+        <AppShell competitionCountry={competition?.country} competitionName="Times">
             <Head title="Times" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">

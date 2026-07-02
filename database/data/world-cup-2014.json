@@ -1,0 +1,2558 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2014",
+        "slug": "copa-do-mundo-2014",
+        "sport": "football",
+        "season": "2014",
+        "country": "Brasil",
+        "starts_on": "2014-06-12",
+        "ends_on": "2014-07-13",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Argélia",
+            "slug": "argelia",
+            "short_name": "ALG",
+            "country_code": "ALG",
+            "flag": "🇩🇿",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Bósnia e Herzegovina",
+            "slug": "bosnia-e-herzegovina",
+            "short_name": "BIH",
+            "country_code": "BIH",
+            "flag": "🇧🇦",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Chile",
+            "slug": "chile",
+            "short_name": "CHI",
+            "country_code": "CHI",
+            "flag": "🇨🇱",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Costa do Marfim",
+            "slug": "costa-do-marfim",
+            "short_name": "CIV",
+            "country_code": "CIV",
+            "flag": "🇨🇮",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo B"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Grécia",
+            "slug": "grecia",
+            "short_name": "GRE",
+            "country_code": "GRE",
+            "flag": "🇬🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Honduras",
+            "slug": "honduras",
+            "short_name": "HON",
+            "country_code": "HON",
+            "flag": "🇭🇳",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo C"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo G"
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Rússia",
+            "slug": "russia",
+            "short_name": "RUS",
+            "country_code": "RUS",
+            "flag": "🇷🇺",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo D"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "brasil",
+            "away_team": "croacia",
+            "slug": "brasil-croacia-2014-06-12",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-12 17:00:00",
+            "venue": "Arena de São Paulo, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Neymar",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Neymar",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Oscar (footballer, born 1991)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 12,
+                    "player": "Marcelo (footballer, born 1988)",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "camaroes",
+            "slug": "mexico-camaroes-2014-06-13",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-13 13:00:00",
+            "venue": "Arena das Dunas, Natal",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Oribe Peralta",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "mexico",
+            "slug": "brasil-mexico-2014-06-17",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-17 16:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "croacia",
+            "slug": "camaroes-croacia-2014-06-18",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-18 18:00:00",
+            "venue": "Arena da Amazônia, Manaus",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 4
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Ivica Olić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "brasil",
+            "slug": "camaroes-brasil-2014-06-23",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-23 17:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 4
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Joël Matip",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Neymar",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Neymar",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Fred (footballer, born 1983)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Fernandinho (footballer, born May 1985)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "mexico",
+            "slug": "croacia-mexico-2014-06-23",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2014-06-23 17:00:00",
+            "venue": "Itaipava Arena Pernambuco, Recife",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Rafael Márquez",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Andrés Guardado",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Javier Hernández",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "holanda",
+            "slug": "espanha-holanda-2014-06-13",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-13 16:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 5
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Xabi Alonso",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Robin van Persie",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Robin van Persie",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Stefan de Vrij",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "chile",
+            "away_team": "australia",
+            "slug": "chile-australia-2014-06-13",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-13 18:00:00",
+            "venue": "Arena Pantanal, Cuiabá",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Alexis Sánchez",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Jorge Valdivia",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Jean Beausejour",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Tim Cahill",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "australia",
+            "away_team": "holanda",
+            "slug": "australia-holanda-2014-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-18 13:00:00",
+            "venue": "Estádio Beira-Rio, Porto Alegre",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Tim Cahill",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Mile Jedinak",
+                    "penalty": true,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Robin van Persie",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Memphis Depay",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "chile",
+            "slug": "espanha-chile-2014-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-18 16:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Eduardo Vargas",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Charles Aránguiz",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "australia",
+            "away_team": "espanha",
+            "slug": "australia-espanha-2014-06-23",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-23 13:00:00",
+            "venue": "Arena da Baixada, Curitiba",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Fernando Torres",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Juan Mata",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "chile",
+            "slug": "holanda-chile-2014-06-23",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2014-06-23 13:00:00",
+            "venue": "Arena de São Paulo, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Leroy Fer",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Memphis Depay",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "grecia",
+            "slug": "colombia-grecia-2014-06-14",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-14 13:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Pablo Armero",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Teófilo Gutiérrez",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "James Rodríguez",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-do-marfim",
+            "away_team": "japao",
+            "slug": "costa-do-marfim-japao-2014-06-14",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-14 22:00:00",
+            "venue": "Itaipava Arena Pernambuco, Recife",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Wilfried Bony",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Gervinho",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Keisuke Honda",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "costa-do-marfim",
+            "slug": "colombia-costa-do-marfim-2014-06-19",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-19 13:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "James Rodríguez",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Juan Fernando Quintero",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Gervinho",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "grecia",
+            "slug": "japao-grecia-2014-06-19",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-19 19:00:00",
+            "venue": "Arena das Dunas, Natal",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "japao",
+            "away_team": "colombia",
+            "slug": "japao-colombia-2014-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-24 16:00:00",
+            "venue": "Arena Pantanal, Cuiabá",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 4
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Shinji Okazaki",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Juan Cuadrado",
+                    "penalty": true,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Jackson Martínez",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Jackson Martínez",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "James Rodríguez",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "grecia",
+            "away_team": "costa-do-marfim",
+            "slug": "grecia-costa-do-marfim-2014-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2014-06-24 17:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Andreas Samaris",
+                    "penalty": false,
+                    "team": "grecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Georgios Samaras",
+                    "penalty": true,
+                    "team": "grecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Wilfried Bony",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "costa-rica",
+            "slug": "uruguai-costa-rica-2014-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-14 16:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Edinson Cavani",
+                    "penalty": true,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Joel Campbell",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Óscar Duarte (footballer, born 1989)",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Marco Ureña",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "italia",
+            "slug": "inglaterra-italia-2014-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-14 18:00:00",
+            "venue": "Arena da Amazônia, Manaus",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Daniel Sturridge",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Claudio Marchisio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Mario Balotelli",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "inglaterra",
+            "slug": "uruguai-inglaterra-2014-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-19 16:00:00",
+            "venue": "Arena de São Paulo, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Wayne Rooney",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "costa-rica",
+            "slug": "italia-costa-rica-2014-06-20",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-20 13:00:00",
+            "venue": "Itaipava Arena Pernambuco, Recife",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Bryan Ruiz",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "uruguai",
+            "slug": "italia-uruguai-2014-06-24",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-24 13:00:00",
+            "venue": "Arena das Dunas, Natal",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Diego Godín",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "inglaterra",
+            "slug": "costa-rica-inglaterra-2014-06-24",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2014-06-24 13:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "suica",
+            "away_team": "equador",
+            "slug": "suica-equador-2014-06-15",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-15 13:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Admir Mehmedi",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Haris Seferovic",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Enner Valencia",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "honduras",
+            "slug": "franca-honduras-2014-06-15",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-15 16:00:00",
+            "venue": "Estádio Beira-Rio, Porto Alegre",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Karim Benzema",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Karim Benzema",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 48,
+                    "player": "Noel Valladares",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "franca",
+            "slug": "suica-franca-2014-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-20 16:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 5
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Blerim Džemaili",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Granit Xhaka",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Olivier Giroud",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Blaise Matuidi",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Mathieu Valbuena",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Karim Benzema",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Moussa Sissoko",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "honduras",
+            "away_team": "equador",
+            "slug": "honduras-equador-2014-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-20 19:00:00",
+            "venue": "Arena da Baixada, Curitiba",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Carlo Costly",
+                    "penalty": false,
+                    "team": "honduras"
+                },
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Enner Valencia",
+                    "penalty": false,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Enner Valencia",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "honduras",
+            "away_team": "suica",
+            "slug": "honduras-suica-2014-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-25 16:00:00",
+            "venue": "Arena da Amazônia, Manaus",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Xherdan Shaqiri",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Xherdan Shaqiri",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Xherdan Shaqiri",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "equador",
+            "away_team": "franca",
+            "slug": "equador-franca-2014-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2014-06-25 17:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "bosnia-e-herzegovina",
+            "slug": "argentina-bosnia-e-herzegovina-2014-06-15",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-15 19:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 3,
+                    "player": "Sead Kolašinac",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Vedad Ibišević",
+                    "penalty": false,
+                    "team": "bosnia-e-herzegovina"
+                }
+            ]
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "nigeria",
+            "slug": "ri-do-ira-nigeria-2014-06-16",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-16 16:00:00",
+            "venue": "Arena da Baixada, Curitiba",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "ri-do-ira",
+            "slug": "argentina-ri-do-ira-2014-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-21 13:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "bosnia-e-herzegovina",
+            "slug": "nigeria-bosnia-e-herzegovina-2014-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-21 18:00:00",
+            "venue": "Arena Pantanal, Cuiabá",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Peter Odemwingie",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "argentina",
+            "slug": "nigeria-argentina-2014-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-25 13:00:00",
+            "venue": "Estádio Beira-Rio, Porto Alegre",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Ahmed Musa",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Ahmed Musa",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 3,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Marcos Rojo",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "bosnia-e-herzegovina",
+            "away_team": "ri-do-ira",
+            "slug": "bosnia-e-herzegovina-ri-do-ira-2014-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2014-06-25 13:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Edin Džeko",
+                    "penalty": false,
+                    "team": "bosnia-e-herzegovina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Miralem Pjanić",
+                    "penalty": false,
+                    "team": "bosnia-e-herzegovina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Avdija Vršajević",
+                    "penalty": false,
+                    "team": "bosnia-e-herzegovina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Reza Ghoochannejhad",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "portugal",
+            "slug": "alemanha-portugal-2014-06-16",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-16 13:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Thomas Müller",
+                    "penalty": true,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Thomas Müller",
+                    "penalty": true,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Thomas Müller",
+                    "penalty": true,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Mats Hummels",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "gana",
+            "away_team": "eua",
+            "slug": "gana-eua-2014-06-16",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-16 19:00:00",
+            "venue": "Arena das Dunas, Natal",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "André Ayew",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 1,
+                    "player": "Clint Dempsey",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "John Brooks (soccer, born 1993)",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "gana",
+            "slug": "alemanha-gana-2014-06-21",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-21 16:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Mario Götze",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "André Ayew",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Asamoah Gyan",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "portugal",
+            "slug": "eua-portugal-2014-06-22",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-22 18:00:00",
+            "venue": "Arena da Amazônia, Manaus",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Jermaine Jones",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Clint Dempsey",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Nani (footballer)",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Silvestre Varela",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "alemanha",
+            "slug": "eua-alemanha-2014-06-26",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-26 13:00:00",
+            "venue": "Itaipava Arena Pernambuco, Recife",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "gana",
+            "slug": "portugal-gana-2014-06-26",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2014-06-26 13:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 31,
+                    "player": "John Boye",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Asamoah Gyan",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "argelia",
+            "slug": "belgica-argelia-2014-06-17",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-17 13:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Marouane Fellaini",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Dries Mertens",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Sofiane Feghouli",
+                    "penalty": true,
+                    "team": "argelia"
+                }
+            ]
+        },
+        {
+            "home_team": "russia",
+            "away_team": "republica-da-coreia",
+            "slug": "russia-republica-da-coreia-2014-06-17",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-17 18:00:00",
+            "venue": "Arena Pantanal, Cuiabá",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Aleksandr Kerzhakov",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Lee Keun-ho (footballer, born 1985)",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "russia",
+            "slug": "belgica-russia-2014-06-22",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-22 13:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Divock Origi",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "argelia",
+            "slug": "republica-da-coreia-argelia-2014-06-22",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-22 16:00:00",
+            "venue": "Estádio Beira-Rio, Porto Alegre",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 4
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Son Heung-min",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Koo Ja-cheol",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Islam Slimani",
+                    "penalty": false,
+                    "team": "argelia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Rafik Halliche",
+                    "penalty": false,
+                    "team": "argelia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Abdelmoumene Djabou",
+                    "penalty": false,
+                    "team": "argelia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Yacine Brahimi",
+                    "penalty": false,
+                    "team": "argelia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "belgica",
+            "slug": "republica-da-coreia-belgica-2014-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-26 17:00:00",
+            "venue": "Arena de São Paulo, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Jan Vertonghen",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "argelia",
+            "away_team": "russia",
+            "slug": "argelia-russia-2014-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2014-06-26 17:00:00",
+            "venue": "Arena da Baixada, Curitiba",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Islam Slimani",
+                    "penalty": false,
+                    "team": "argelia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Aleksandr Kokorin",
+                    "penalty": false,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "chile",
+            "slug": "brasil-chile-2014-06-28",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-28 13:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "David Luiz",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Alexis Sánchez",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "uruguai",
+            "slug": "colombia-uruguai-2014-06-28",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-28 17:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "James Rodríguez",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "James Rodríguez",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "mexico",
+            "slug": "holanda-mexico-2014-06-29",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-29 13:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Klaas-Jan Huntelaar",
+                    "penalty": true,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Giovani dos Santos",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "grecia",
+            "slug": "costa-rica-grecia-2014-06-29",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-29 17:00:00",
+            "venue": "Itaipava Arena Pernambuco, Recife",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 5,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Bryan Ruiz",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Sokratis Papastathopoulos",
+                    "penalty": false,
+                    "team": "grecia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "nigeria",
+            "slug": "franca-nigeria-2014-06-30",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-30 13:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Paul Pogba",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 90,
+                    "player": "Joseph Yobo",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "argelia",
+            "slug": "alemanha-argelia-2014-06-30",
+            "stage": "round_of_16",
+            "starts_at": "2014-06-30 17:00:00",
+            "venue": "Estádio Beira-Rio, Porto Alegre",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 92,
+                    "player": "André Schürrle",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 120,
+                    "player": "Mesut Özil",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 120,
+                    "player": "Abdelmoumene Djabou",
+                    "penalty": false,
+                    "team": "argelia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "suica",
+            "slug": "argentina-suica-2014-07-01",
+            "stage": "round_of_16",
+            "starts_at": "2014-07-01 13:00:00",
+            "venue": "Arena Corinthians, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 118,
+                    "player": "Ángel Di María",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "eua",
+            "slug": "belgica-eua-2014-07-01",
+            "stage": "round_of_16",
+            "starts_at": "2014-07-01 17:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 93,
+                    "player": "Kevin De Bruyne",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 105,
+                    "player": "Romelu Lukaku",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 107,
+                    "player": "Julian Green",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "alemanha",
+            "slug": "franca-alemanha-2014-07-04",
+            "stage": "quarter_final",
+            "starts_at": "2014-07-04 13:00:00",
+            "venue": "Estádio do Maracanã, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Mats Hummels",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "colombia",
+            "slug": "brasil-colombia-2014-07-04",
+            "stage": "quarter_final",
+            "starts_at": "2014-07-04 17:00:00",
+            "venue": "Estádio Castelão, Fortaleza",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Thiago Silva",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "David Luiz",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "James Rodríguez",
+                    "penalty": true,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "belgica",
+            "slug": "argentina-belgica-2014-07-05",
+            "stage": "quarter_final",
+            "starts_at": "2014-07-05 13:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Gonzalo Higuaín",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "costa-rica",
+            "slug": "holanda-costa-rica-2014-07-05",
+            "stage": "quarter_final",
+            "starts_at": "2014-07-05 17:00:00",
+            "venue": "Itaipava Arena Fonte Nova, Salvador",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "alemanha",
+            "slug": "brasil-alemanha-2014-07-08",
+            "stage": "semi_final",
+            "starts_at": "2014-07-08 17:00:00",
+            "venue": "Estádio Mineirão, Belo Horizonte",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 7
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Oscar (footballer, born 1991)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Toni Kroos",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Toni Kroos",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Sami Khedira",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "André Schürrle",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "André Schürrle",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "argentina",
+            "slug": "holanda-argentina-2014-07-09",
+            "stage": "semi_final",
+            "starts_at": "2014-07-09 17:00:00",
+            "venue": "Arena Corinthians, São Paulo",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 2,
+                "away": 4
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "holanda",
+            "slug": "brasil-holanda-2014-07-12",
+            "stage": "third_place",
+            "starts_at": "2014-07-12 17:00:00",
+            "venue": "Estádio Nacional Mané Garrincha, Brasília",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 3,
+                    "player": "Robin van Persie",
+                    "penalty": true,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Daley Blind",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Georginio Wijnaldum",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "argentina",
+            "slug": "alemanha-argentina-2014-07-13",
+            "stage": "final",
+            "starts_at": "2014-07-13 16:00:00",
+            "venue": "Maracanã Stadium, Rio de Janeiro",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2014 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 113,
+                    "player": "Mario Götze",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        }
+    ]
+}

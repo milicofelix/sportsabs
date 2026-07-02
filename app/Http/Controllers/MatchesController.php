@@ -17,6 +17,9 @@ class MatchesController extends Controller
     {
         $competitionSlug = $request->string('competition')->toString();
         $status = $request->string('status')->toString();
+        $competition = $competitionSlug !== ''
+            ? Competition::query()->where('slug', $competitionSlug)->firstOrFail()
+            : null;
 
         $matches = GameMatch::query()
             ->with(['competition', 'homeTeam', 'awayTeam'])
@@ -34,6 +37,11 @@ class MatchesController extends Controller
                 'competition' => $competitionSlug,
                 'status' => $status,
             ],
+            'competition' => $competition ? [
+                'name' => $competition->name,
+                'slug' => $competition->slug,
+                'country' => $competition->country,
+            ] : null,
             'competitions' => Competition::query()
                 ->withCount('matches')
                 ->orderBy('name')
@@ -41,6 +49,7 @@ class MatchesController extends Controller
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
+                    'country' => $competition->country,
                     'matches_count' => $competition->matches_count,
                 ])
                 ->all(),
@@ -50,6 +59,14 @@ class MatchesController extends Controller
 
     public function update(Request $request, GameMatch $match, MatchResultUpdater $matchResultUpdater): RedirectResponse
     {
+        $match->loadMissing('competition');
+
+        if (! $match->competition->allowsScoreEditing()) {
+            return back()->withErrors([
+                'score' => 'Placares de copas historicas ficam bloqueados para edicao.',
+            ]);
+        }
+
         $validated = $request->validate([
             'home_score' => ['nullable', 'integer', 'min:0', 'max:99', 'required_with:away_score'],
             'away_score' => ['nullable', 'integer', 'min:0', 'max:99', 'required_with:home_score'],

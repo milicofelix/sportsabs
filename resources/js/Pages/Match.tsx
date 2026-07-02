@@ -5,7 +5,7 @@ import { TeamAvatar } from '../Components/TeamAvatar';
 import type { TeamSummary } from '../types';
 
 type Props = {
-    competition: { name: string; slug: string };
+    competition: { name: string; slug: string; country?: string | null };
     match: {
         slug: string;
         status: string;
@@ -34,7 +34,7 @@ export default function Match({ competition, match }: Props) {
     const title = `${match.home_team.name} x ${match.away_team.name}`;
 
     return (
-        <AppShell competitionName={competition.name}>
+        <AppShell competitionCountry={competition.country} competitionName={competition.name}>
             <Head title={title} />
 
             <section className="mb-5 rounded-lg bg-white p-5 text-[#101820] shadow-sm ring-1 ring-black/8">

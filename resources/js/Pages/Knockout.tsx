@@ -1,7 +1,7 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
 import { Maximize2, Minimize2, Save, Trophy } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Children, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AppShell } from '../Components/AppShell';
 import { TeamAvatar } from '../Components/TeamAvatar';
 import type { TeamSummary } from '../types';
@@ -9,6 +9,8 @@ import type { TeamSummary } from '../types';
 type CompetitionSummary = {
     name: string;
     slug: string;
+    country?: string | null;
+    can_edit_scores?: boolean;
     teams_count?: number;
     matches_count?: number;
 };
@@ -78,6 +80,97 @@ const worldCup2022Layout = {
     ],
 };
 
+const worldCup2014Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J53', 'J54', 'J49', 'J50'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J55', 'J56', 'J51', 'J52'], level: 'round16Base' },
+    ],
+};
+
+const worldCup2010Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J53', 'J54', 'J49', 'J50'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J51', 'J52', 'J55', 'J56'], level: 'round16Base' },
+    ],
+};
+
+const worldCup2006Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J49', 'J50', 'J53', 'J54'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J51', 'J52', 'J55', 'J56'], level: 'round16Base' },
+    ],
+};
+
+const worldCup2002Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J50', 'J54', 'J49', 'J53'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J52', 'J56', 'J51', 'J55'], level: 'round16Base' },
+    ],
+};
+
+const worldCup1998Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J50', 'J52', 'J54', 'J56'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J58', 'J59'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J57', 'J60'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J49', 'J51', 'J53', 'J55'], level: 'round16Base' },
+    ],
+};
+
+const worldCup1994Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J53', 'J54', 'J52', 'J51'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J58', 'J60'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J59', 'J57'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J56', 'J49', 'J55', 'J50'], level: 'round16Base' },
+    ],
+};
+
+const worldCup1990Layout = {
+    left: [
+        { title: 'Oitavas de final', codes: ['J50', 'J52', 'J49', 'J56'], level: 'round16Base' },
+        { title: 'Quartas de final', codes: ['J59', 'J60'], level: 'quarterBase' },
+        { title: 'Semifinal', codes: ['J62'], level: 'semiBase' },
+    ],
+    right: [
+        { title: 'Semifinal', codes: ['J61'], level: 'semiBase' },
+        { title: 'Quartas de final', codes: ['J57', 'J58'], level: 'quarterBase' },
+        { title: 'Oitavas de final', codes: ['J51', 'J55', 'J53', 'J54'], level: 'round16Base' },
+    ],
+};
+
 const levelSpacing: Record<string, { gap: number; paddingTop: number }> = {
     round32: { gap: 20, paddingTop: 0 },
     round16: { gap: 94, paddingTop: 77 },
@@ -93,9 +186,10 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     const bracketScrollerRef = useRef<HTMLElement | null>(null);
     const [isFocusMode, setIsFocusMode] = useState(false);
     const matches = Object.fromEntries(bracket.rounds.flatMap((round) => round.matches).map((match) => [match.code, match]));
-    const visualLayout = matches.J49 ? worldCup2022Layout : worldCup2026Layout;
+    const visualLayout = visualLayoutFor(competition.slug, matches);
     const finalMatch = matches.J104 ?? matches.J64;
     const thirdPlaceMatch = matches.J103 ?? matches.J63;
+    const canEditScores = competition.can_edit_scores ?? true;
     const sideColumnCount = visualLayout.left.length;
     const champion = winnerTeam(finalMatch);
     const championSignature = champion && finalMatch
@@ -150,7 +244,7 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     }, [champion, championSignature]);
 
     return (
-        <AppShell competitionName="Mata-mata">
+        <AppShell competitionCountry={competition.country} competitionName="Mata-mata">
             <Head title="Mata-mata" />
             <ChampionCelebration celebration={celebration} />
 
@@ -160,7 +254,9 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                         <p className="text-sm font-black uppercase text-emerald-400">{competition.name}</p>
                         <h1 className="mt-2 text-3xl font-black text-white">Chave do mata-mata</h1>
                         <p className="mt-3 max-w-2xl text-sm font-medium leading-6 text-white/62">
-                            Edite o placar, salve o resultado e o vencedor avanca automaticamente na chave.
+                            {canEditScores
+                                ? 'Edite o placar, salve o resultado e o vencedor avanca automaticamente na chave.'
+                                : 'Copas historicas ficam em modo consulta para preservar os placares oficiais.'}
                         </p>
                     </div>
                     <div className="rounded-lg border border-white/10 bg-white/5 p-4 text-white">
@@ -232,13 +328,13 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                         }}
                     >
                         {visualLayout.left.map((column) => (
-                            <BracketColumn key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="left" />
+                            <BracketColumn canEditScores={canEditScores} key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="left" />
                         ))}
 
-                        <CenterPodium competition={competition} finalMatch={finalMatch} thirdPlaceMatch={thirdPlaceMatch} />
+                        <CenterPodium canEditScores={canEditScores} competition={competition} finalMatch={finalMatch} thirdPlaceMatch={thirdPlaceMatch} />
 
                         {visualLayout.right.map((column) => (
-                            <BracketColumn key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="right" />
+                            <BracketColumn canEditScores={canEditScores} key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="right" />
                         ))}
                     </div>
                 </div>
@@ -247,18 +343,67 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     );
 }
 
+function visualLayoutFor(competitionSlug: string, matches: Record<string, BracketMatch>) {
+    if (!matches.J49) {
+        return worldCup2026Layout;
+    }
+
+    if (competitionSlug.includes('1994')) {
+        return worldCup1994Layout;
+    }
+
+    if (competitionSlug.includes('1990')) {
+        return worldCup1990Layout;
+    }
+
+    if (competitionSlug.includes('1998')) {
+        return worldCup1998Layout;
+    }
+
+    if (competitionSlug.includes('2002')) {
+        return worldCup2002Layout;
+    }
+
+    if (competitionSlug.includes('2006')) {
+        return worldCup2006Layout;
+    }
+
+    if (competitionSlug.includes('2010')) {
+        return worldCup2010Layout;
+    }
+
+    if (competitionSlug.includes('2014')) {
+        return worldCup2014Layout;
+    }
+
+    return worldCup2022Layout;
+}
+
+function chunk<T>(items: T[], size: number): T[][] {
+    const groups: T[][] = [];
+
+    for (let index = 0; index < items.length; index += size) {
+        groups.push(items.slice(index, index + size));
+    }
+
+    return groups;
+}
+
 function BracketColumn({
+    canEditScores,
     column,
     competitionSlug,
     matches,
     side,
 }: {
+    canEditScores: boolean;
     column: { title: string; codes: string[]; level: string };
     competitionSlug: string;
     matches: Record<string, BracketMatch>;
     side: 'left' | 'right';
 }) {
     const spacing = levelSpacing[column.level];
+    const codeGroups = chunk(column.codes, 2);
 
     return (
         <div className="relative">
@@ -271,10 +416,12 @@ function BracketColumn({
                 </h3>
             )}
             <div className="flex flex-col" style={{ gap: spacing.gap, paddingTop: spacing.paddingTop + 40 }}>
-                {column.codes.map((code) => (
-                    <Connector key={code} side={side}>
-                        <MatchCard compact competitionSlug={competitionSlug} match={matches[code]} side={side} />
-                    </Connector>
+                {codeGroups.map((codes) => (
+                    <ConnectorGroup itemGap={spacing.gap} key={codes.join('-')} side={side}>
+                        {codes.map((code) => (
+                            <MatchCard canEditScores={canEditScores} compact competitionSlug={competitionSlug} key={code} match={matches[code]} side={side} />
+                        ))}
+                    </ConnectorGroup>
                 ))}
             </div>
         </div>
@@ -282,10 +429,12 @@ function BracketColumn({
 }
 
 function CenterPodium({
+    canEditScores,
     competition,
     finalMatch,
     thirdPlaceMatch,
 }: {
+    canEditScores: boolean;
     competition: CompetitionSummary;
     finalMatch?: BracketMatch;
     thirdPlaceMatch?: BracketMatch;
@@ -309,14 +458,14 @@ function CenterPodium({
                 {finalMatch && (
                     <div>
                         <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Final</h3>
-                        <FinalMatchCard competitionSlug={competition.slug} match={finalMatch} />
+                        <FinalMatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={finalMatch} />
                     </div>
                 )}
 
                 {thirdPlaceMatch && (
                     <div>
                         <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Decisao do 3º lugar</h3>
-                        <MatchCard competitionSlug={competition.slug} match={thirdPlaceMatch} side="center" />
+                        <MatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={thirdPlaceMatch} side="center" />
                     </div>
                 )}
             </div>
@@ -324,12 +473,12 @@ function CenterPodium({
     );
 }
 
-function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; match: BracketMatch }) {
+function FinalMatchCard({ canEditScores, competitionSlug, match }: { canEditScores: boolean; competitionSlug: string; match: BracketMatch }) {
     const [homeScore, setHomeScore] = useState(match.home_score ?? '');
     const [awayScore, setAwayScore] = useState(match.away_score ?? '');
     const [homePenaltyScore, setHomePenaltyScore] = useState(match.home_penalty_score ?? '');
     const [awayPenaltyScore, setAwayPenaltyScore] = useState(match.away_penalty_score ?? '');
-    const locked = !match.home || !match.away;
+    const locked = !canEditScores || !match.home || !match.away;
     const regularScoreIncomplete = homeScore === '' || awayScore === '';
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
@@ -370,9 +519,9 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
                 <span>{formatDate(match.starts_at)}</span>
             </div>
             <div className="grid items-center gap-2" style={{ gridTemplateColumns: '1fr 40px 1fr' }}>
-                <FinalTeamLine align="right" isWinner={winner === 'home'} score={homeScore} setScore={setHomeScore} team={match.home} />
+                <FinalTeamLine align="right" isWinner={winner === 'home'} readOnly={!canEditScores} score={homeScore} setScore={setHomeScore} team={match.home} />
                 <span className="text-center text-xs font-black" style={{ color: '#64748b' }}>x</span>
-                <FinalTeamLine isWinner={winner === 'away'} score={awayScore} setScore={setAwayScore} team={match.away} />
+                <FinalTeamLine isWinner={winner === 'away'} readOnly={!canEditScores} score={awayScore} setScore={setAwayScore} team={match.away} />
             </div>
             {showPenaltyFields && (
                 <PenaltyScoreFields
@@ -383,16 +532,20 @@ function FinalMatchCard({ competitionSlug, match }: { competitionSlug: string; m
                     setHomePenaltyScore={setHomePenaltyScore}
                 />
             )}
-            <button
-                className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
-                disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
-                onClick={save}
-                style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
-                type="button"
-            >
-                <Save className="h-4 w-4" />
-                Salvar placar
-            </button>
+            {canEditScores ? (
+                <button
+                    className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
+                    disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
+                    onClick={save}
+                    style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
+                    type="button"
+                >
+                    <Save className="h-4 w-4" />
+                    Salvar placar
+                </button>
+            ) : (
+                <p className="mt-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2 text-center text-[11px] font-black uppercase text-slate-500">Somente leitura</p>
+            )}
         </motion.article>
     );
 }
@@ -403,9 +556,11 @@ function FinalTeamLine({
     setScore,
     team,
     isWinner = false,
+    readOnly,
 }: {
     align?: 'left' | 'right';
     isWinner?: boolean;
+    readOnly: boolean;
     score: number | string;
     setScore: (value: string) => void;
     team: TeamSummary | null;
@@ -433,7 +588,7 @@ function FinalTeamLine({
             )}
             <input
                 className="h-10 rounded-md border bg-white text-center text-sm font-black outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
-                disabled={!team}
+                disabled={!team || readOnly}
                 min={0}
                 onChange={(event) => setScore(event.target.value)}
                 style={{
@@ -467,22 +622,114 @@ function FinalTeamLine({
     );
 }
 
-function Connector({ children, side }: { children: ReactNode; side: 'left' | 'right' }) {
-    const sideClass = side === 'left' ? 'after:right-[-28px]' : 'after:left-[-28px]';
+function ConnectorGroup({ children, itemGap, side }: { children: ReactNode; itemGap: number; side: 'left' | 'right' }) {
+    const items = Children.toArray(children);
+    const groupRef = useRef<HTMLDivElement | null>(null);
+    const itemRefs = useRef<(HTMLDivElement | null)[]>([]);
+    const [centers, setCenters] = useState<number[]>([]);
+
+    useEffect(() => {
+        const group = groupRef.current;
+
+        if (!group) {
+            return;
+        }
+
+        const measure = () => {
+            const groupRect = group.getBoundingClientRect();
+            const nextCenters = itemRefs.current
+                .slice(0, items.length)
+                .map((item) => {
+                    if (!item) {
+                        return null;
+                    }
+
+                    const rect = item.getBoundingClientRect();
+
+                    return rect.top + rect.height / 2 - groupRect.top;
+                })
+                .filter((center): center is number => center !== null);
+
+            setCenters((current) => {
+                if (current.length === nextCenters.length && current.every((center, index) => Math.abs(center - nextCenters[index]) < 0.5)) {
+                    return current;
+                }
+
+                return nextCenters;
+            });
+        };
+
+        measure();
+
+        const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+        observer?.observe(group);
+        itemRefs.current.slice(0, items.length).forEach((item) => {
+            if (item) {
+                observer?.observe(item);
+            }
+        });
+        window.addEventListener('resize', measure);
+
+        return () => {
+            observer?.disconnect();
+            window.removeEventListener('resize', measure);
+        };
+    }, [items.length]);
+
+    const connectorSide = side === 'left' ? 'right' : 'left';
+    const inputSideOffset = -18;
+    const outputSideOffset = -46;
+    const firstCenter = centers[0] ?? 0;
+    const lastCenter = centers[centers.length - 1] ?? firstCenter;
+    const midpoint = centers.length > 1 ? firstCenter + (lastCenter - firstCenter) / 2 : firstCenter;
 
     return (
-        <div className={`relative after:absolute after:top-1/2 after:h-px after:w-7 after:bg-slate-400 ${sideClass}`}>
-            {children}
+        <div className="relative" ref={groupRef}>
+            {centers.length > 1 && (
+                <>
+                    <span
+                        aria-hidden="true"
+                        className="absolute z-0 w-px bg-slate-400"
+                        style={{
+                            [connectorSide]: inputSideOffset,
+                            height: Math.max(lastCenter - firstCenter, 0),
+                            top: firstCenter,
+                        }}
+                    />
+                    <span
+                        aria-hidden="true"
+                        className="absolute z-0 h-px w-7 bg-slate-400"
+                        style={{
+                            [connectorSide]: outputSideOffset,
+                            top: midpoint,
+                        }}
+                    />
+                </>
+            )}
+            <div className="relative z-10 flex flex-col" style={{ gap: itemGap }}>
+                {items.map((child, index) => (
+                    <div className="relative" key={index} ref={(node) => { itemRefs.current[index] = node; }}>
+                        <span
+                            aria-hidden="true"
+                            className="absolute top-1/2 z-0 h-px w-[18px] -translate-y-1/2 bg-slate-400"
+                            style={{ [connectorSide]: inputSideOffset }}
+                        />
+                        {child}
+                    </div>
+                ))}
+            </div>
         </div>
     );
 }
 
 function MatchCard({
+    canEditScores,
     compact = false,
     competitionSlug,
     match,
     side,
 }: {
+    canEditScores: boolean;
     compact?: boolean;
     competitionSlug: string;
     match?: BracketMatch;
@@ -492,7 +739,7 @@ function MatchCard({
     const [awayScore, setAwayScore] = useState(match?.away_score ?? '');
     const [homePenaltyScore, setHomePenaltyScore] = useState(match?.home_penalty_score ?? '');
     const [awayPenaltyScore, setAwayPenaltyScore] = useState(match?.away_penalty_score ?? '');
-    const locked = !match?.home || !match?.away;
+    const locked = !canEditScores || !match?.home || !match?.away;
     const regularScoreIncomplete = homeScore === '' || awayScore === '';
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
@@ -536,8 +783,8 @@ function MatchCard({
                 <span className={`${side === 'right' ? 'order-2' : ''}`}>{match.code}</span>
                 <span>{formatDate(match.starts_at)}</span>
             </div>
-            <TeamLine isWinner={winner === 'home'} score={homeScore} setScore={setHomeScore} team={match.home} />
-            <TeamLine isWinner={winner === 'away'} score={awayScore} setScore={setAwayScore} team={match.away} />
+            <TeamLine isWinner={winner === 'home'} readOnly={!canEditScores} score={homeScore} setScore={setHomeScore} team={match.home} />
+            <TeamLine isWinner={winner === 'away'} readOnly={!canEditScores} score={awayScore} setScore={setAwayScore} team={match.away} />
             {showPenaltyFields && (
                 <PenaltyScoreFields
                     awayPenaltyScore={awayPenaltyScore}
@@ -548,7 +795,7 @@ function MatchCard({
                     setHomePenaltyScore={setHomePenaltyScore}
                 />
             )}
-            {!compact && (
+            {!compact && canEditScores && (
                 <button
                     className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
                     disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
@@ -560,7 +807,10 @@ function MatchCard({
                     Salvar placar
                 </button>
             )}
-            {compact && (
+            {!compact && !canEditScores && (
+                <p className="mt-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2 text-center text-[11px] font-black uppercase text-slate-500">Somente leitura</p>
+            )}
+            {compact && canEditScores && (
                 <button
                     className="mt-2 h-7 w-full rounded-md border border-slate-300 text-[11px] font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
                     disabled={locked || !competitionSlug || regularScoreIncomplete || penaltyScoreIncomplete}
@@ -575,6 +825,9 @@ function MatchCard({
                     Salvar
                 </button>
             )}
+            {compact && !canEditScores && (
+                <p className="mt-2 h-7 rounded-md border border-slate-200 bg-slate-50 text-center text-[10px] font-black uppercase leading-7 text-slate-500">Leitura</p>
+            )}
         </motion.article>
     );
 }
@@ -584,8 +837,10 @@ function TeamLine({
     setScore,
     team,
     isWinner = false,
+    readOnly,
 }: {
     isWinner?: boolean;
+    readOnly: boolean;
     score: number | string;
     setScore: (value: string) => void;
     team: TeamSummary | null;
@@ -611,7 +866,7 @@ function TeamLine({
             </motion.div>
             <input
                 className="h-9 rounded-md border border-slate-300 bg-white text-center text-sm font-black text-slate-950 outline-none focus:border-emerald-500 disabled:bg-slate-100 disabled:text-slate-400"
-                disabled={!team}
+                disabled={!team || readOnly}
                 min={0}
                 onChange={(event) => setScore(event.target.value)}
                 style={{

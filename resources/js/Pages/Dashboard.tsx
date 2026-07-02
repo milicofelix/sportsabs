@@ -12,6 +12,7 @@ type Props = {
         name: string;
         slug: string;
         season?: string | null;
+        country?: string | null;
         teams_count: number;
         matches_count: number;
     };
@@ -19,6 +20,7 @@ type Props = {
         name: string;
         slug: string;
         season?: string | null;
+        country?: string | null;
         teams_count: number;
         matches_count: number;
     }>;
@@ -59,7 +61,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
     const competitionQuery = `competition=${encodeURIComponent(competition.slug)}`;
 
     return (
-        <AppShell competitionName={competition.name}>
+        <AppShell competitionCountry={competition.country} competitionName={competition.name}>
             <Head title={competition.name} />
 
             <CompetitionSwitcher activeSlug={competition.slug} competitions={competitions} />
@@ -67,7 +69,7 @@ export default function Dashboard({ competition, competitions, standings, upcomi
             <div className="grid gap-6 xl:grid-cols-[minmax(0,1.35fr)_minmax(380px,0.75fr)]">
                 <div className="grid gap-6">
                     <section className="grid gap-6 xl:grid-cols-[minmax(0,0.95fr)_minmax(380px,1fr)]">
-                        <HeroCard competitionName={competition.name} competitionSlug={competition.slug} />
+                        <HeroCard competitionCountry={competition.country} competitionName={competition.name} competitionSlug={competition.slug} />
                         <Panel title="Proximos jogos" action="Ver todos" actionHref={`/jogos?${competitionQuery}&status=scheduled`}>
                             <div className="divide-y divide-white/9">
                                 {upcomingMatches.slice(0, 3).map((match) => (
@@ -160,7 +162,7 @@ function CompetitionSwitcher({
     );
 }
 
-function HeroCard({ competitionName, competitionSlug }: { competitionName: string; competitionSlug: string }) {
+function HeroCard({ competitionCountry, competitionName, competitionSlug }: { competitionCountry?: string | null; competitionName: string; competitionSlug: string }) {
     return (
         <motion.div
             animate={{ opacity: 1, y: 0 }}
@@ -175,6 +177,7 @@ function HeroCard({ competitionName, competitionSlug }: { competitionName: strin
             <div className="relative max-w-md">
                 <p className="text-xs font-black uppercase text-white">{competitionName}</p>
                 <h2 className="mt-6 text-4xl font-black leading-tight text-white">O maior espetaculo do futebol</h2>
+                {competitionCountry && <p className="mt-3 text-sm font-black text-[#29c65f]">Sede: {competitionCountry}</p>}
                 <p className="mt-5 text-sm font-medium leading-6 text-white/72">
                     Acompanhe todas as emocoes da Copa do Mundo 2026 em tempo real.
                 </p>

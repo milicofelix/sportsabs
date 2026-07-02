@@ -23,7 +23,7 @@ class ImportTeamRostersDataCommandTest extends TestCase
         ])
             ->expectsOutput('JSON de elencos valido para importacao.')
             ->expectsOutput('Times: 43')
-            ->expectsOutput('Jogadores: 1118')
+            ->expectsOutput('Jogadores: 1161')
             ->assertExitCode(Command::SUCCESS);
 
         $this->assertDatabaseHas('sports_data_imports', [
@@ -43,9 +43,9 @@ class ImportTeamRostersDataCommandTest extends TestCase
         $this->artisan('sports:import-team-rosters-json', [
             'path' => database_path('data/team-rosters-world-cup-2026-remaining.json'),
         ])
-            ->expectsOutput('Elencos importados: Copa do Mundo 2026 - Snapshot FIFA')
+            ->expectsOutput('Elencos importados: Copa do Mundo 2026')
             ->expectsOutput('Times: 43')
-            ->expectsOutput('Jogadores: 1118')
+            ->expectsOutput('Jogadores: 1161')
             ->assertExitCode(Command::SUCCESS);
 
         $this->assertDatabaseHas('players', [
@@ -58,8 +58,13 @@ class ImportTeamRostersDataCommandTest extends TestCase
             'position' => 'Goleiros',
             'shirt_number' => 1,
         ]);
-        $this->assertSame(26, Team::query()->where('slug', 'mexico')->firstOrFail()->players()->count());
-        $this->assertSame(26, Team::query()->where('slug', 'eua')->firstOrFail()->players()->count());
+        $this->assertDatabaseHas('players', [
+            'name' => 'Javier Aguirre',
+            'position' => 'Treinador',
+            'shirt_number' => null,
+        ]);
+        $this->assertSame(27, Team::query()->where('slug', 'mexico')->firstOrFail()->players()->count());
+        $this->assertSame(27, Team::query()->where('slug', 'eua')->firstOrFail()->players()->count());
     }
 
     private function createCompetitionFromSnapshot(): Competition

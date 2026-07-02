@@ -39,4 +39,13 @@ class Competition extends Model
     {
         return $this->hasMany(GameMatch::class);
     }
+
+    public function allowsScoreEditing(): bool
+    {
+        if (! is_numeric($this->season)) {
+            return true;
+        }
+
+        return (int) $this->season >= now(config('app.timezone'))->year;
+    }
 }

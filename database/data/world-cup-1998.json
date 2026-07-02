@@ -1,0 +1,2553 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 1998",
+        "slug": "copa-do-mundo-1998",
+        "sport": "football",
+        "season": "1998",
+        "country": "França",
+        "starts_on": "1998-06-10",
+        "ends_on": "1998-07-12",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Bulgária",
+            "slug": "bulgaria",
+            "short_name": "BUL",
+            "country_code": "BUL",
+            "flag": "🇧🇬",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Chile",
+            "slug": "chile",
+            "short_name": "CHI",
+            "country_code": "CHI",
+            "flag": "🇨🇱",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo C"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Escócia",
+            "slug": "escocia",
+            "short_name": "SCO",
+            "country_code": "SCO",
+            "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo D"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Iugoslávia",
+            "slug": "iugoslavia",
+            "short_name": "YUG",
+            "country_code": "YUG",
+            "flag": "🇷🇸",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Jamaica",
+            "slug": "jamaica",
+            "short_name": "JAM",
+            "country_code": "JAM",
+            "flag": "🇯🇲",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Marrocos",
+            "slug": "marrocos",
+            "short_name": "MAR",
+            "country_code": "MAR",
+            "flag": "🇲🇦",
+            "group": "Grupo A"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Noruega",
+            "slug": "noruega",
+            "short_name": "NOR",
+            "country_code": "NOR",
+            "flag": "🇳🇴",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo D"
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Romênia",
+            "slug": "romenia",
+            "short_name": "ROU",
+            "country_code": "ROU",
+            "flag": "🇷🇴",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo G"
+        },
+        {
+            "name": "África do Sul",
+            "slug": "africa-do-sul",
+            "short_name": "RSA",
+            "country_code": "RSA",
+            "flag": "🇿🇦",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Áustria",
+            "slug": "austria",
+            "short_name": "AUT",
+            "country_code": "AUT",
+            "flag": "🇦🇹",
+            "group": "Grupo B"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "brasil",
+            "away_team": "escocia",
+            "slug": "brasil-escocia-1998-06-10",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-10 12:30:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "César Sampaio",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 74,
+                    "player": "Tom Boyd (Scottish footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "John Collins (footballer, born 1968)",
+                    "penalty": true,
+                    "team": "escocia"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "noruega",
+            "slug": "marrocos-noruega-1998-06-10",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-10 16:00:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Mustapha Hadji",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Abdeljalil Hadda",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 45,
+                    "player": "Youssef Chippo",
+                    "penalty": false,
+                    "team": "noruega"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Dan Eggen",
+                    "penalty": false,
+                    "team": "noruega"
+                }
+            ]
+        },
+        {
+            "home_team": "escocia",
+            "away_team": "noruega",
+            "slug": "escocia-noruega-1998-06-16",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-16 12:30:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Craig Burley",
+                    "penalty": false,
+                    "team": "escocia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Håvard Flo",
+                    "penalty": false,
+                    "team": "noruega"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "marrocos",
+            "slug": "brasil-marrocos-1998-06-16",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-16 16:00:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "escocia",
+            "away_team": "marrocos",
+            "slug": "escocia-marrocos-1998-06-23",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-23 16:00:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Salaheddine Bassir",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Salaheddine Bassir",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Abdeljalil Hadda",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "noruega",
+            "slug": "brasil-noruega-1998-06-23",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1998-06-23 16:00:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Tore André Flo",
+                    "penalty": false,
+                    "team": "noruega"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Kjetil Rekdal",
+                    "penalty": true,
+                    "team": "noruega"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "chile",
+            "slug": "italia-chile-1998-06-11",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-11 12:30:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Roberto Baggio",
+                    "penalty": true,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Marcelo Salas",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Marcelo Salas",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "austria",
+            "slug": "camaroes-austria-1998-06-11",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-11 16:00:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Pierre Njanka",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Toni Polster",
+                    "penalty": false,
+                    "team": "austria"
+                }
+            ]
+        },
+        {
+            "home_team": "chile",
+            "away_team": "austria",
+            "slug": "chile-austria-1998-06-17",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-17 12:30:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Marcelo Salas",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Ivica Vastić",
+                    "penalty": false,
+                    "team": "austria"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "camaroes",
+            "slug": "italia-camaroes-1998-06-17",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-17 16:00:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Luigi Di Biagio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "austria",
+            "slug": "italia-austria-1998-06-23",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-23 11:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Andreas Herzog",
+                    "penalty": true,
+                    "team": "austria"
+                }
+            ]
+        },
+        {
+            "home_team": "chile",
+            "away_team": "camaroes",
+            "slug": "chile-camaroes-1998-06-23",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1998-06-23 11:00:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "José Luis Sierra (footballer, born 1968)",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Patrick Mboma",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "dinamarca",
+            "slug": "arabia-saudita-dinamarca-1998-06-12",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-12 12:30:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Marc Rieper",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "africa-do-sul",
+            "slug": "franca-africa-do-sul-1998-06-12",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-12 16:00:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Christophe Dugarry",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 77,
+                    "player": "Pierre Issa",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "dinamarca",
+            "slug": "africa-do-sul-dinamarca-1998-06-18",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-18 12:30:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Benni McCarthy",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Allan Nielsen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "arabia-saudita",
+            "slug": "franca-arabia-saudita-1998-06-18",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-18 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "David Trezeguet",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Bixente Lizarazu",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "dinamarca",
+            "slug": "franca-dinamarca-1998-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-24 11:00:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Youri Djorkaeff",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Emmanuel Petit",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Michael Laudrup",
+                    "penalty": true,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "arabia-saudita",
+            "slug": "africa-do-sul-arabia-saudita-1998-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1998-06-24 11:00:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Shaun Bartlett",
+                    "penalty": true,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Shaun Bartlett",
+                    "penalty": true,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Sami Al-Jaber",
+                    "penalty": true,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Yousuf Al-Thunayan",
+                    "penalty": true,
+                    "team": "arabia-saudita"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "bulgaria",
+            "slug": "paraguai-bulgaria-1998-06-12",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-12 09:30:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "nigeria",
+            "slug": "espanha-nigeria-1998-06-13",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-13 09:30:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Fernando Hierro",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Raúl (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Mutiu Adepoju",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 73,
+                    "player": "Andoni Zubizarreta",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Sunday Oliseh",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "bulgaria",
+            "slug": "nigeria-bulgaria-1998-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-19 12:30:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Victor Ikpeba",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "paraguai",
+            "slug": "espanha-paraguai-1998-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-19 16:00:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "paraguai",
+            "slug": "nigeria-paraguai-1998-06-24",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-24 16:00:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Wilson Oruma",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 1,
+                    "player": "Celso Ayala",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Miguel Ángel Benítez Pavón",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "José Cardozo",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "bulgaria",
+            "slug": "espanha-bulgaria-1998-06-24",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1998-06-24 16:00:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Fernando Hierro",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Luis Enrique",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Fernando Morientes",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Fernando Morientes",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 88,
+                    "player": "Georgi Bachev",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Kiko (footballer, born 1972)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Emil Kostadinov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "mexico",
+            "slug": "republica-da-coreia-mexico-1998-06-13",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-13 12:30:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Ha Seok-ju",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Ricardo Peláez",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Luis Hernández (footballer, born 1968)",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Luis Hernández (footballer, born 1968)",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "belgica",
+            "slug": "holanda-belgica-1998-06-13",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-13 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "mexico",
+            "slug": "belgica-mexico-1998-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-20 12:30:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Marc Wilmots",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Marc Wilmots",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Alberto García Aspe",
+                    "penalty": true,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Cuauhtémoc Blanco",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "republica-da-coreia",
+            "slug": "holanda-republica-da-coreia-1998-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-20 16:00:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 5,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Phillip Cocu",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Marc Overmars",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Pierre van Hooijdonk",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Ronald de Boer",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "mexico",
+            "slug": "holanda-mexico-1998-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-25 11:00:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Phillip Cocu",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Ronald de Boer",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Ricardo Peláez",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Luis Hernández (footballer, born 1968)",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "republica-da-coreia",
+            "slug": "belgica-republica-da-coreia-1998-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1998-06-25 11:00:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Luc Nilis",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Yoo Sang-chul",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "iugoslavia",
+            "away_team": "ri-do-ira",
+            "slug": "iugoslavia-ri-do-ira-1998-06-14",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-14 12:30:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Siniša Mihajlović",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "eua",
+            "slug": "alemanha-eua-1998-06-15",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-15 16:00:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Andreas Möller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "iugoslavia",
+            "slug": "alemanha-iugoslavia-1998-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-21 09:30:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 72,
+                    "player": "Siniša Mihajlović",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Oliver Bierhoff",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Predrag Mijatović",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Dragan Stojković",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "ri-do-ira",
+            "slug": "eua-ri-do-ira-1998-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-21 16:00:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Brian McBride",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Hamid Estili",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Mehdi Mahdavikia",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "ri-do-ira",
+            "slug": "alemanha-ri-do-ira-1998-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-25 16:00:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Oliver Bierhoff",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "iugoslavia",
+            "slug": "eua-iugoslavia-1998-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1998-06-25 16:00:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Slobodan Komljenović",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "tunisia",
+            "slug": "inglaterra-tunisia-1998-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-15 09:30:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Alan Shearer",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Paul Scholes",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "colombia",
+            "slug": "romenia-colombia-1998-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-15 12:30:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Adrian Ilie",
+                    "penalty": false,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "tunisia",
+            "slug": "colombia-tunisia-1998-06-22",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-22 12:30:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Léider Preciado",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "inglaterra",
+            "slug": "romenia-inglaterra-1998-06-22",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-22 16:00:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Viorel Moldovan",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Dan Petrescu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Michael Owen",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "inglaterra",
+            "slug": "colombia-inglaterra-1998-06-26",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-26 16:00:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Darren Anderton",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "David Beckham",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "tunisia",
+            "slug": "romenia-tunisia-1998-06-26",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "1998-06-26 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Viorel Moldovan",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Skander Souayah",
+                    "penalty": true,
+                    "team": "tunisia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "japao",
+            "slug": "argentina-japao-1998-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-14 09:30:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Gabriel Batistuta",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "jamaica",
+            "away_team": "croacia",
+            "slug": "jamaica-croacia-1998-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-14 16:00:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Robbie Earle",
+                    "penalty": false,
+                    "team": "jamaica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Mario Stanić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Robert Prosinečki",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Davor Šuker",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "croacia",
+            "slug": "japao-croacia-1998-06-20",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-20 09:30:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Davor Šuker",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "jamaica",
+            "slug": "argentina-jamaica-1998-06-21",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-21 12:30:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 5,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Ariel Ortega",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Ariel Ortega",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "croacia",
+            "slug": "argentina-croacia-1998-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-26 11:00:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Mauricio Pineda (footballer, born 1975)",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "jamaica",
+            "slug": "japao-jamaica-1998-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "1998-06-26 11:00:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Masashi Nakayama",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Theodore Whitmore",
+                    "penalty": false,
+                    "team": "jamaica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Theodore Whitmore",
+                    "penalty": false,
+                    "team": "jamaica"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "noruega",
+            "slug": "italia-noruega-1998-06-27",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-27 11:30:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "chile",
+            "slug": "brasil-chile-1998-06-27",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-27 16:00:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "César Sampaio",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "César Sampaio",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Marcelo Salas",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "paraguai",
+            "slug": "franca-paraguai-1998-06-28",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-28 11:30:00",
+            "venue": "Stade Félix-Bollaert, Lens",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 114,
+                    "player": "Laurent Blanc",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "dinamarca",
+            "slug": "nigeria-dinamarca-1998-06-28",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-28 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 4
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Tijani Babangida",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 3,
+                    "player": "Peter Møller",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Brian Laudrup",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Ebbe Sand",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Thomas Helveg",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "mexico",
+            "slug": "alemanha-mexico-1998-06-29",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-29 11:30:00",
+            "venue": "Stade de la Mosson, Montpellier",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Oliver Bierhoff",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Luis Hernández (footballer, born 1968)",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "iugoslavia",
+            "slug": "holanda-iugoslavia-1998-06-29",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-29 16:00:00",
+            "venue": "Stade de Toulouse, Toulouse",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Edgar Davids",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Slobodan Komljenović",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "croacia",
+            "slug": "romenia-croacia-1998-06-30",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-30 11:30:00",
+            "venue": "Parc Lescure, Bordeaux",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Davor Šuker",
+                    "penalty": true,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "inglaterra",
+            "slug": "argentina-inglaterra-1998-06-30",
+            "stage": "round_of_16",
+            "starts_at": "1998-06-30 16:00:00",
+            "venue": "Stade Geoffroy-Guichard, Saint-Étienne",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Javier Zanetti",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Alan Shearer",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Michael Owen",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "franca",
+            "slug": "italia-franca-1998-07-03",
+            "stage": "quarter_final",
+            "starts_at": "1998-07-03 11:30:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 4
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "dinamarca",
+            "slug": "brasil-dinamarca-1998-07-03",
+            "stage": "quarter_final",
+            "starts_at": "1998-07-03 16:00:00",
+            "venue": "Stade de la Beaujoire, Nantes",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 2,
+                    "player": "Martin Jørgensen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Brian Laudrup",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "argentina",
+            "slug": "holanda-argentina-1998-07-04",
+            "stage": "quarter_final",
+            "starts_at": "1998-07-04 11:30:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Patrick Kluivert",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Claudio López (footballer)",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "croacia",
+            "slug": "alemanha-croacia-1998-07-04",
+            "stage": "quarter_final",
+            "starts_at": "1998-07-04 16:00:00",
+            "venue": "Stade de Gerland, Lyon",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Robert Jarni",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Goran Vlaović",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Davor Šuker",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "holanda",
+            "slug": "brasil-holanda-1998-07-07",
+            "stage": "semi_final",
+            "starts_at": "1998-07-07 16:00:00",
+            "venue": "Stade Vélodrome, Marseille",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Patrick Kluivert",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "croacia",
+            "slug": "franca-croacia-1998-07-08",
+            "stage": "semi_final",
+            "starts_at": "1998-07-08 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Lilian Thuram",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Lilian Thuram",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Davor Šuker",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "croacia",
+            "slug": "holanda-croacia-1998-07-11",
+            "stage": "third_place",
+            "starts_at": "1998-07-11 16:00:00",
+            "venue": "Parc des Princes, Paris",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Boudewijn Zenden",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Robert Prosinečki",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Davor Šuker",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "franca",
+            "slug": "brasil-franca-1998-07-12",
+            "stage": "final",
+            "starts_at": "1998-07-12 16:00:00",
+            "venue": "Stade de France, Saint-Denis",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Zinedine Zidane",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Zinedine Zidane",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Emmanuel Petit",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        }
+    ]
+}

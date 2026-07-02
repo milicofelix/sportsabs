@@ -32,6 +32,7 @@ class GroupAnalysesController extends Controller
                 'name' => $competition->name,
                 'slug' => $competition->slug,
                 'season' => $competition->season,
+                'country' => $competition->country,
             ],
             'competitions' => Competition::query()
                 ->withCount(['teams', 'matches'])
@@ -40,6 +41,7 @@ class GroupAnalysesController extends Controller
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
+                    'country' => $competition->country,
                     'teams_count' => $competition->teams_count,
                     'matches_count' => $competition->matches_count,
                 ])

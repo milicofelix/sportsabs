@@ -1,0 +1,2547 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2018",
+        "slug": "copa-do-mundo-2018",
+        "sport": "football",
+        "season": "2018",
+        "country": "Rússia",
+        "starts_on": "2018-06-14",
+        "ends_on": "2018-07-15",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Egito",
+            "slug": "egito",
+            "short_name": "EGY",
+            "country_code": "EGY",
+            "flag": "🇪🇬",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo B"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Islândia",
+            "slug": "islandia",
+            "short_name": "ISL",
+            "country_code": "ISL",
+            "flag": "🇮🇸",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Marrocos",
+            "slug": "marrocos",
+            "short_name": "MAR",
+            "country_code": "MAR",
+            "flag": "🇲🇦",
+            "group": "Grupo B"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Panamá",
+            "slug": "panama",
+            "short_name": "PAN",
+            "country_code": "PAN",
+            "flag": "🇵🇦",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Peru",
+            "slug": "peru",
+            "short_name": "PER",
+            "country_code": "PER",
+            "flag": "🇵🇪",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo B"
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Rússia",
+            "slug": "russia",
+            "short_name": "RUS",
+            "country_code": "RUS",
+            "flag": "🇷🇺",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Senegal",
+            "slug": "senegal",
+            "short_name": "SEN",
+            "country_code": "SEN",
+            "flag": "🇸🇳",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Sérvia",
+            "slug": "servia",
+            "short_name": "SRB",
+            "country_code": "SRB",
+            "flag": "🇷🇸",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo A"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "russia",
+            "away_team": "arabia-saudita",
+            "slug": "russia-arabia-saudita-2018-06-14",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-14 12:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 5,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Yury Gazinsky",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Denis Cheryshev",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Denis Cheryshev",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Artem Dzyuba",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Aleksandr Golovin (footballer)",
+                    "penalty": false,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "egito",
+            "away_team": "uruguai",
+            "slug": "egito-uruguai-2018-06-15",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-15 11:00:00",
+            "venue": "Central Stadium, Yekaterinburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "José María Giménez",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "russia",
+            "away_team": "egito",
+            "slug": "russia-egito-2018-06-19",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-19 15:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 47,
+                    "player": "Ahmed Fathy",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Denis Cheryshev",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Artem Dzyuba",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Mohamed Salah",
+                    "penalty": true,
+                    "team": "egito"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "arabia-saudita",
+            "slug": "uruguai-arabia-saudita-2018-06-20",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-20 12:00:00",
+            "venue": "Rostov Arena, Rostov-on-Don",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "russia",
+            "slug": "uruguai-russia-2018-06-25",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-25 12:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 23,
+                    "player": "Denis Cheryshev",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Edinson Cavani",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "egito",
+            "slug": "arabia-saudita-egito-2018-06-25",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2018-06-25 11:00:00",
+            "venue": "Volgograd Arena, Volgograd",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Salman Al-Faraj",
+                    "penalty": true,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Salem Al-Dawsari",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Mohamed Salah",
+                    "penalty": false,
+                    "team": "egito"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "ri-do-ira",
+            "slug": "marrocos-ri-do-ira-2018-06-15",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-15 12:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 90,
+                    "player": "Aziz Bouhaddouz",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "espanha",
+            "slug": "portugal-espanha-2018-06-15",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-15 15:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 3
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Diego Costa",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Diego Costa",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Nacho (footballer, born 1990)",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "marrocos",
+            "slug": "portugal-marrocos-2018-06-20",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-20 09:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "espanha",
+            "slug": "ri-do-ira-espanha-2018-06-20",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-20 15:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Diego Costa",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "portugal",
+            "slug": "ri-do-ira-portugal-2018-06-25",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-25 15:00:00",
+            "venue": "Mordovia Arena, Saransk",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Karim Ansarifard",
+                    "penalty": true,
+                    "team": "ri-do-ira"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Ricardo Quaresma",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "marrocos",
+            "slug": "espanha-marrocos-2018-06-25",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2018-06-25 14:00:00",
+            "venue": "Kaliningrad Stadium, Kaliningrad",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Isco",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Iago Aspas",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Khalid Boutaïb",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Youssef En-Nesyri",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "australia",
+            "slug": "franca-australia-2018-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-16 07:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Antoine Griezmann",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 81,
+                    "player": "Aziz Behich",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Mile Jedinak",
+                    "penalty": true,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "peru",
+            "away_team": "dinamarca",
+            "slug": "peru-dinamarca-2018-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-16 13:00:00",
+            "venue": "Mordovia Arena, Saransk",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Yussuf Poulsen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "australia",
+            "slug": "dinamarca-australia-2018-06-21",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-21 10:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Christian Eriksen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Mile Jedinak",
+                    "penalty": true,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "peru",
+            "slug": "franca-peru-2018-06-21",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-21 14:00:00",
+            "venue": "Central Stadium, Yekaterinburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "franca",
+            "slug": "dinamarca-franca-2018-06-26",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-26 11:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "australia",
+            "away_team": "peru",
+            "slug": "australia-peru-2018-06-26",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2018-06-26 11:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "André Carrillo",
+                    "penalty": false,
+                    "team": "peru"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Paolo Guerrero",
+                    "penalty": false,
+                    "team": "peru"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "islandia",
+            "slug": "argentina-islandia-2018-06-16",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-16 10:00:00",
+            "venue": "Otkritie Arena, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Sergio Agüero",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Alfreð Finnbogason",
+                    "penalty": false,
+                    "team": "islandia"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "nigeria",
+            "slug": "croacia-nigeria-2018-06-16",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-16 15:00:00",
+            "venue": "Kaliningrad Stadium, Kaliningrad",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 32,
+                    "player": "Oghenekaro Etebo",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Luka Modrić",
+                    "penalty": true,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "croacia",
+            "slug": "argentina-croacia-2018-06-21",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-21 15:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Ante Rebić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Luka Modrić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Ivan Rakitić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "islandia",
+            "slug": "nigeria-islandia-2018-06-22",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-22 12:00:00",
+            "venue": "Volgograd Arena, Volgograd",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Ahmed Musa",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Ahmed Musa",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "argentina",
+            "slug": "nigeria-argentina-2018-06-26",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-26 15:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Victor Moses",
+                    "penalty": true,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Marcos Rojo",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "islandia",
+            "away_team": "croacia",
+            "slug": "islandia-croacia-2018-06-26",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2018-06-26 15:00:00",
+            "venue": "Rostov Arena, Rostov-on-Don",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Gylfi Sigurðsson",
+                    "penalty": true,
+                    "team": "islandia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Milan Badelj",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "servia",
+            "slug": "costa-rica-servia-2018-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-17 10:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Aleksandar Kolarov",
+                    "penalty": false,
+                    "team": "servia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "suica",
+            "slug": "brasil-suica-2018-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-17 15:00:00",
+            "venue": "Rostov Arena, Rostov-on-Don",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Philippe Coutinho",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Steven Zuber",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "costa-rica",
+            "slug": "brasil-costa-rica-2018-06-22",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-22 09:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Philippe Coutinho",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Neymar",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "servia",
+            "away_team": "suica",
+            "slug": "servia-suica-2018-06-22",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-22 14:00:00",
+            "venue": "Kaliningrad Stadium, Kaliningrad",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Aleksandar Mitrović (footballer)",
+                    "penalty": false,
+                    "team": "servia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Granit Xhaka",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Xherdan Shaqiri",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "servia",
+            "away_team": "brasil",
+            "slug": "servia-brasil-2018-06-27",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-27 15:00:00",
+            "venue": "Otkritie Arena, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Paulinho (footballer, born July 1988)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Thiago Silva",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "costa-rica",
+            "slug": "suica-costa-rica-2018-06-27",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2018-06-27 15:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Blerim Džemaili",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Josip Drmić",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Kendall Waston",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 90,
+                    "player": "Yann Sommer",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "mexico",
+            "slug": "alemanha-mexico-2018-06-17",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-17 12:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Hirving Lozano",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "republica-da-coreia",
+            "slug": "suecia-republica-da-coreia-2018-06-18",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-18 09:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Andreas Granqvist",
+                    "penalty": true,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "mexico",
+            "slug": "republica-da-coreia-mexico-2018-06-23",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-23 12:00:00",
+            "venue": "Rostov Arena, Rostov-on-Don",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Son Heung-min",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Carlos Vela",
+                    "penalty": true,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Javier Hernández",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "suecia",
+            "slug": "alemanha-suecia-2018-06-23",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-23 15:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Marco Reus",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Toni Kroos",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Ola Toivonen",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "alemanha",
+            "slug": "republica-da-coreia-alemanha-2018-06-27",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-27 11:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Kim Young-gwon",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Son Heung-min",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "suecia",
+            "slug": "mexico-suecia-2018-06-27",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2018-06-27 13:00:00",
+            "venue": "Central Stadium, Yekaterinburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Ludwig Augustinsson",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Andreas Granqvist",
+                    "penalty": true,
+                    "team": "suecia"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 74,
+                    "player": "Edson Álvarez",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "panama",
+            "slug": "belgica-panama-2018-06-18",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-18 12:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Dries Mertens",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Romelu Lukaku",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Romelu Lukaku",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "inglaterra",
+            "slug": "tunisia-inglaterra-2018-06-18",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-18 15:00:00",
+            "venue": "Volgograd Arena, Volgograd",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Ferjani Sassi",
+                    "penalty": true,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Harry Kane",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Harry Kane",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "tunisia",
+            "slug": "belgica-tunisia-2018-06-23",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-23 09:00:00",
+            "venue": "Otkritie Arena, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 5,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Eden Hazard",
+                    "penalty": true,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Eden Hazard",
+                    "penalty": true,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Romelu Lukaku",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Romelu Lukaku",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Michy Batshuayi",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Dylan Bronn",
+                    "penalty": false,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Wahbi Khazri",
+                    "penalty": false,
+                    "team": "tunisia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "panama",
+            "slug": "inglaterra-panama-2018-06-24",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-24 09:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "John Stones",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "John Stones",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Harry Kane",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Harry Kane",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Harry Kane",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Jesse Lingard",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Felipe Baloy",
+                    "penalty": false,
+                    "team": "panama"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "belgica",
+            "slug": "inglaterra-belgica-2018-06-28",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-28 14:00:00",
+            "venue": "Kaliningrad Stadium, Kaliningrad",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Adnan Januzaj",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "panama",
+            "away_team": "tunisia",
+            "slug": "panama-tunisia-2018-06-28",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2018-06-28 15:00:00",
+            "venue": "Mordovia Arena, Saransk",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 33,
+                    "player": "Yassine Meriah",
+                    "penalty": false,
+                    "team": "panama"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Fakhreddine Ben Youssef",
+                    "penalty": false,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Wahbi Khazri",
+                    "penalty": false,
+                    "team": "tunisia"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "japao",
+            "slug": "colombia-japao-2018-06-19",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-19 09:00:00",
+            "venue": "Mordovia Arena, Saransk",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Juan Fernando Quintero",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Shinji Kagawa",
+                    "penalty": true,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Yuya Osako",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "senegal",
+            "slug": "polonia-senegal-2018-06-19",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-19 12:00:00",
+            "venue": "Otkritie Arena, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Grzegorz Krychowiak",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 37,
+                    "player": "Thiago Cionek",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "M'Baye Niang",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "senegal",
+            "slug": "japao-senegal-2018-06-24",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-24 14:00:00",
+            "venue": "Central Stadium, Yekaterinburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Takashi Inui",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Keisuke Honda",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Sadio Mané",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Moussa Wagué",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "colombia",
+            "slug": "polonia-colombia-2018-06-24",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-24 15:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Yerry Mina",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Radamel Falcao",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Juan Cuadrado",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "polonia",
+            "slug": "japao-polonia-2018-06-28",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-28 11:00:00",
+            "venue": "Volgograd Arena, Volgograd",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Jan Bednarek",
+                    "penalty": false,
+                    "team": "polonia"
+                }
+            ]
+        },
+        {
+            "home_team": "senegal",
+            "away_team": "colombia",
+            "slug": "senegal-colombia-2018-06-28",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2018-06-28 12:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Yerry Mina",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "argentina",
+            "slug": "franca-argentina-2018-06-30",
+            "stage": "round_of_16",
+            "starts_at": "2018-06-30 11:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 3
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Antoine Griezmann",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Benjamin Pavard",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Ángel Di María",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Gabriel Mercado",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Sergio Agüero",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "portugal",
+            "slug": "uruguai-portugal-2018-06-30",
+            "stage": "round_of_16",
+            "starts_at": "2018-06-30 15:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Edinson Cavani",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Edinson Cavani",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Pepe (footballer, born 1983)",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "russia",
+            "slug": "espanha-russia-2018-07-01",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-01 11:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 4
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 12,
+                    "player": "Sergei Ignashevich",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Artem Dzyuba",
+                    "penalty": true,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "dinamarca",
+            "slug": "croacia-dinamarca-2018-07-01",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-01 15:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 1,
+                    "player": "Mathias Jørgensen",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "mexico",
+            "slug": "brasil-mexico-2018-07-02",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-02 12:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Neymar",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Roberto Firmino",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "japao",
+            "slug": "belgica-japao-2018-07-02",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-02 15:00:00",
+            "venue": "Rostov Arena, Rostov-on-Don",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Jan Vertonghen",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Marouane Fellaini",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Nacer Chadli",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Genki Haraguchi",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Takashi Inui",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "suica",
+            "slug": "suecia-suica-2018-07-03",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-03 11:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Emil Forsberg",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "inglaterra",
+            "slug": "colombia-inglaterra-2018-07-03",
+            "stage": "round_of_16",
+            "starts_at": "2018-07-03 15:00:00",
+            "venue": "Otkritie Arena, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 4
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Yerry Mina",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Harry Kane",
+                    "penalty": true,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "franca",
+            "slug": "uruguai-franca-2018-07-06",
+            "stage": "quarter_final",
+            "starts_at": "2018-07-06 11:00:00",
+            "venue": "Nizhny Novgorod Stadium, Nizhny Novgorod",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Raphaël Varane",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Antoine Griezmann",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "belgica",
+            "slug": "brasil-belgica-2018-07-06",
+            "stage": "quarter_final",
+            "starts_at": "2018-07-06 15:00:00",
+            "venue": "Kazan Arena, Kazan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Renato Augusto",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 13,
+                    "player": "Fernandinho (footballer, born May 1985)",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Kevin De Bruyne",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "inglaterra",
+            "slug": "suecia-inglaterra-2018-07-07",
+            "stage": "quarter_final",
+            "starts_at": "2018-07-07 12:00:00",
+            "venue": "Cosmos Arena, Samara",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 30,
+                    "player": "Harry Maguire",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Dele Alli",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "russia",
+            "away_team": "croacia",
+            "slug": "russia-croacia-2018-07-07",
+            "stage": "quarter_final",
+            "starts_at": "2018-07-07 15:00:00",
+            "venue": "Fisht Olympic Stadium, Sochi",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 4
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Denis Cheryshev",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 115,
+                    "player": "Mário Fernandes (footballer)",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Andrej Kramarić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 101,
+                    "player": "Domagoj Vida",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "belgica",
+            "slug": "franca-belgica-2018-07-10",
+            "stage": "semi_final",
+            "starts_at": "2018-07-10 15:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Samuel Umtiti",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "inglaterra",
+            "slug": "croacia-inglaterra-2018-07-11",
+            "stage": "semi_final",
+            "starts_at": "2018-07-11 15:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 109,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Kieran Trippier",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "inglaterra",
+            "slug": "belgica-inglaterra-2018-07-14",
+            "stage": "third_place",
+            "starts_at": "2018-07-14 11:00:00",
+            "venue": "Krestovsky Stadium, Saint Petersburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Thomas Meunier",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Eden Hazard",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "croacia",
+            "slug": "franca-croacia-2018-07-15",
+            "stage": "final",
+            "starts_at": "2018-07-15 12:00:00",
+            "venue": "Luzhniki Stadium, Moscow",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2018 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 18,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Antoine Griezmann",
+                    "penalty": true,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Paul Pogba",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Kylian Mbappé",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Ivan Perišić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Mario Mandžukić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        }
+    ]
+}

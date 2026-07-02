@@ -1,0 +1,2481 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2002",
+        "slug": "copa-do-mundo-2002",
+        "sport": "football",
+        "season": "2002",
+        "country": "Coreia do Sul e Japão",
+        "starts_on": "2002-05-31",
+        "ends_on": "2002-06-30",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo E"
+        },
+        {
+            "name": "China",
+            "slug": "china",
+            "short_name": "CHN",
+            "country_code": "CHN",
+            "flag": "🇨🇳",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo A"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Eslovênia",
+            "slug": "eslovenia",
+            "short_name": "SLO",
+            "country_code": "SLO",
+            "flag": "🇸🇮",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo B"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Irlanda",
+            "slug": "irlanda",
+            "short_name": "IRL",
+            "country_code": "IRL",
+            "flag": "🇮🇪",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo H"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo D"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Rússia",
+            "slug": "russia",
+            "short_name": "RUS",
+            "country_code": "RUS",
+            "flag": "🇷🇺",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Senegal",
+            "slug": "senegal",
+            "short_name": "SEN",
+            "country_code": "SEN",
+            "flag": "🇸🇳",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Turquia",
+            "slug": "turquia",
+            "short_name": "TUR",
+            "country_code": "TUR",
+            "flag": "🇹🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo A"
+        },
+        {
+            "name": "África do Sul",
+            "slug": "africa-do-sul",
+            "short_name": "RSA",
+            "country_code": "RSA",
+            "flag": "🇿🇦",
+            "group": "Grupo B"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "franca",
+            "away_team": "senegal",
+            "slug": "franca-senegal-2002-05-31",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-05-31 08:30:00",
+            "venue": "Seoul World Cup Stadium, Seoul",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 30,
+                    "player": "Papa Bouba Diop",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "dinamarca",
+            "slug": "uruguai-dinamarca-2002-06-01",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-06-01 06:00:00",
+            "venue": "Munsu Cup Stadium, Ulsan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Darío Rodríguez (Uruguayan footballer)",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Jon Dahl Tomasson",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Jon Dahl Tomasson",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "senegal",
+            "slug": "dinamarca-senegal-2002-06-06",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-06-06 03:30:00",
+            "venue": "Daegu World Cup Stadium, Daegu",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Jon Dahl Tomasson",
+                    "penalty": true,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Salif Diao",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "uruguai",
+            "slug": "franca-uruguai-2002-06-06",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-06-06 08:30:00",
+            "venue": "Busan Asiad Main Stadium, Busan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "franca",
+            "slug": "dinamarca-franca-2002-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-06-11 03:30:00",
+            "venue": "Incheon World Cup Stadium, Incheon",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Dennis Rommedahl",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Jon Dahl Tomasson",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "senegal",
+            "away_team": "uruguai",
+            "slug": "senegal-uruguai-2002-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2002-06-11 03:30:00",
+            "venue": "Suwon World Cup Stadium, Suwon",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Khalilou Fadiga",
+                    "penalty": true,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Papa Bouba Diop",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Papa Bouba Diop",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Richard Morales",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Diego Forlán",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Álvaro Recoba",
+                    "penalty": true,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "africa-do-sul",
+            "slug": "paraguai-africa-do-sul-2002-06-02",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-02 04:30:00",
+            "venue": "Busan Asiad Main Stadium, Busan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Roque Santa Cruz",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Francisco Arce",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Teboho Mokoena (footballer, born 1974)",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Quinton Fortune",
+                    "penalty": true,
+                    "team": "africa-do-sul"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "eslovenia",
+            "slug": "espanha-eslovenia-2002-06-02",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-02 08:30:00",
+            "venue": "Gwangju World Cup Stadium, Gwangju",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Raúl (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Juan Carlos Valerón",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Fernando Hierro",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Sebastjan Cimirotič",
+                    "penalty": false,
+                    "team": "eslovenia"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "paraguai",
+            "slug": "espanha-paraguai-2002-06-07",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-07 06:00:00",
+            "venue": "Jeonju World Cup Stadium, Jeonju",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Fernando Morientes",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Fernando Morientes",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Fernando Hierro",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 10,
+                    "player": "Carles Puyol",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "eslovenia",
+            "slug": "africa-do-sul-eslovenia-2002-06-08",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-08 03:30:00",
+            "venue": "Daegu World Cup Stadium, Daegu",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Siyabonga Nomvethe",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                }
+            ]
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "espanha",
+            "slug": "africa-do-sul-espanha-2002-06-12",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-12 08:30:00",
+            "venue": "Daejeon World Cup Stadium, Daejeon",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Benni McCarthy",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Lucas Radebe",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Raúl (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Raúl (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Gaizka Mendieta",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "eslovenia",
+            "away_team": "paraguai",
+            "slug": "eslovenia-paraguai-2002-06-12",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2002-06-12 08:30:00",
+            "venue": "Jeju World Cup Stadium, Seogwipo",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Milenko Ačimovič",
+                    "penalty": false,
+                    "team": "eslovenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Nelson Cuevas",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Nelson Cuevas",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Jorge Luis Campos",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "turquia",
+            "slug": "brasil-turquia-2002-06-03",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-03 06:00:00",
+            "venue": "Munsu Football Stadium, Ulsan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Rivaldo",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Hasan Şaş",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "china",
+            "away_team": "costa-rica",
+            "slug": "china-costa-rica-2002-06-04",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-04 03:30:00",
+            "venue": "Gwangju World Cup Stadium, Gwangju",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Rónald Gómez",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Mauricio Wright",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "china",
+            "slug": "brasil-china-2002-06-08",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-08 08:30:00",
+            "venue": "Jeju World Cup Stadium, Seogwipo",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 15,
+                    "player": "Roberto Carlos",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Ronaldinho",
+                    "penalty": true,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "turquia",
+            "slug": "costa-rica-turquia-2002-06-09",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-09 06:00:00",
+            "venue": "Incheon World Cup Stadium, Incheon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Winston Parks",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Emre Belözoğlu",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "brasil",
+            "slug": "costa-rica-brasil-2002-06-13",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-13 03:30:00",
+            "venue": "Suwon World Cup Stadium, Suwon",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 5
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Paulo Wanchope",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Rónald Gómez",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Edmílson (footballer, born 1976)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Jenílson Ângelo de Souza",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "turquia",
+            "away_team": "china",
+            "slug": "turquia-china-2002-06-13",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2002-06-13 03:30:00",
+            "venue": "Seoul World Cup Stadium, Seoul",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Hasan Şaş",
+                    "penalty": false,
+                    "team": "turquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Bülent Korkmaz",
+                    "penalty": false,
+                    "team": "turquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Ümit Davala",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "polonia",
+            "slug": "republica-da-coreia-polonia-2002-06-04",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-04 08:30:00",
+            "venue": "Busan Asiad Main Stadium, Busan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Hwang Sun-hong",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Yoo Sang-chul",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "portugal",
+            "slug": "eua-portugal-2002-06-05",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-05 06:00:00",
+            "venue": "Suwon World Cup Stadium, Suwon",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "John O'Brien (soccer)",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 29,
+                    "player": "Jorge Costa (footballer)",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Brian McBride",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Beto (footballer, born May 1976)",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 71,
+                    "player": "Jeff Agoos",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "eua",
+            "slug": "republica-da-coreia-eua-2002-06-10",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-10 03:30:00",
+            "venue": "Daegu World Cup Stadium, Daegu",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Ahn Jung-hwan",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Clint Mathis",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "polonia",
+            "slug": "portugal-polonia-2002-06-10",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-10 08:30:00",
+            "venue": "Jeonju World Cup Stadium, Jeonju",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Pauleta",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Pauleta",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Pauleta",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Rui Costa",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "republica-da-coreia",
+            "slug": "portugal-republica-da-coreia-2002-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-14 08:30:00",
+            "venue": "Incheon World Cup Stadium, Incheon",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Park Ji-sung",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "eua",
+            "slug": "polonia-eua-2002-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2002-06-14 08:30:00",
+            "venue": "Daejeon World Cup Stadium, Daejeon",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 3,
+                    "player": "Emmanuel Olisadebe",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Paweł Kryszałowicz",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Marcin Żewłakow",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Landon Donovan",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "camaroes",
+            "slug": "irlanda-camaroes-2002-06-01",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-01 03:30:00",
+            "venue": "Niigata Stadium, Niigata",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Matt Holland",
+                    "penalty": false,
+                    "team": "irlanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Patrick M'Boma",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "arabia-saudita",
+            "slug": "alemanha-arabia-saudita-2002-06-01",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-01 08:30:00",
+            "venue": "Sapporo Dome, Sapporo",
+            "status": "finished",
+            "score": {
+                "home": 8,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Michael Ballack",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Carsten Jancker",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Thomas Linke",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Oliver Bierhoff",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Bernd Schneider (footballer)",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "irlanda",
+            "slug": "alemanha-irlanda-2002-06-05",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-05 08:30:00",
+            "venue": "Kashima Soccer Stadium, Ibaraki",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Robbie Keane",
+                    "penalty": false,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "arabia-saudita",
+            "slug": "camaroes-arabia-saudita-2002-06-06",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-06 06:00:00",
+            "venue": "Saitama Stadium, Saitama",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Samuel Eto'o",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "alemanha",
+            "slug": "camaroes-alemanha-2002-06-11",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-11 08:30:00",
+            "venue": "Ecopa Stadium, Shizuoka",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Marco Bode",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "irlanda",
+            "slug": "arabia-saudita-irlanda-2002-06-11",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2002-06-11 08:30:00",
+            "venue": "International Stadium Yokohama, Yokohama",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Robbie Keane",
+                    "penalty": false,
+                    "team": "irlanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Gary Breen",
+                    "penalty": false,
+                    "team": "irlanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Damien Duff",
+                    "penalty": false,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "nigeria",
+            "slug": "argentina-nigeria-2002-06-02",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-02 02:30:00",
+            "venue": "Kashima Soccer Stadium, Ibaraki",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Gabriel Batistuta",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "suecia",
+            "slug": "inglaterra-suecia-2002-06-02",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-02 06:30:00",
+            "venue": "Saitama Stadium, Saitama",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Sol Campbell",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Niclas Alexandersson",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "nigeria",
+            "slug": "suecia-nigeria-2002-06-07",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-07 03:30:00",
+            "venue": "Wing Stadium, Kobe",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Henrik Larsson",
+                    "penalty": true,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Henrik Larsson",
+                    "penalty": true,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Julius Aghahowa",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "inglaterra",
+            "slug": "argentina-inglaterra-2002-06-07",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-07 08:30:00",
+            "venue": "Sapporo Dome, Sapporo",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "David Beckham",
+                    "penalty": true,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "argentina",
+            "slug": "suecia-argentina-2002-06-12",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-12 03:30:00",
+            "venue": "Miyagi Stadium, Miyagi",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Anders Svensson (footballer, born 1976)",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Hernán Crespo",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "inglaterra",
+            "slug": "nigeria-inglaterra-2002-06-12",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2002-06-12 03:30:00",
+            "venue": "Nagai Stadium, Osaka",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "mexico",
+            "slug": "croacia-mexico-2002-06-03",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-03 03:30:00",
+            "venue": "Niigata Big Swan Stadium, Niigata",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Cuauhtémoc Blanco",
+                    "penalty": true,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "equador",
+            "slug": "italia-equador-2002-06-03",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-03 08:30:00",
+            "venue": "Sapporo Dome, Sapporo",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "croacia",
+            "slug": "italia-croacia-2002-06-08",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-08 06:00:00",
+            "venue": "Kashima Soccer Stadium, Ibaraki",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Ivica Olić",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Milan Rapaić",
+                    "penalty": false,
+                    "team": "croacia"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "equador",
+            "slug": "mexico-equador-2002-06-09",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-09 03:30:00",
+            "venue": "Miyagi Stadium, Miyagi",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Jared Borgetti",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Gerardo Torrado",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Agustín Delgado",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "italia",
+            "slug": "mexico-italia-2002-06-13",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-13 08:30:00",
+            "venue": "Ōita Big Eye Stadium, Ōita",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Jared Borgetti",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Alessandro Del Piero",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "equador",
+            "away_team": "croacia",
+            "slug": "equador-croacia-2002-06-13",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2002-06-13 08:30:00",
+            "venue": "International Stadium Yokohama, Yokohama",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Édison Méndez",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "belgica",
+            "slug": "japao-belgica-2002-06-04",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-04 06:00:00",
+            "venue": "Saitama Stadium, Saitama",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Takayuki Suzuki",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Junichi Inamoto",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Marc Wilmots",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Peter Van der Heyden",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "russia",
+            "away_team": "tunisia",
+            "slug": "russia-tunisia-2002-06-05",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-05 03:30:00",
+            "venue": "Kobe Wing Stadium, Kobe",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Yegor Titov",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Valery Karpin",
+                    "penalty": true,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "russia",
+            "slug": "japao-russia-2002-06-09",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-09 08:30:00",
+            "venue": "International Stadium Yokohama, Yokohama",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Junichi Inamoto",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "belgica",
+            "slug": "tunisia-belgica-2002-06-10",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-10 06:00:00",
+            "venue": "Ōita Big Eye Stadium, Ōita",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Raouf Bouzaiene",
+                    "penalty": false,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Marc Wilmots",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "japao",
+            "slug": "tunisia-japao-2002-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-14 03:30:00",
+            "venue": "Nagai Stadium, Osaka",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Hiroaki Morishima",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Hidetoshi Nakata",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "russia",
+            "slug": "belgica-russia-2002-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2002-06-14 03:30:00",
+            "venue": "Shizuoka Ecopa Stadium, Fukuroi, Shizuoka",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Johan Walem",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Wesley Sonck",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Marc Wilmots",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Vladimir Beschastnykh",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Dmitri Sychev",
+                    "penalty": false,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "paraguai",
+            "slug": "alemanha-paraguai-2002-06-15",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-15 03:30:00",
+            "venue": "Jeju World Cup Stadium, Seogwipo",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Oliver Neuville",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "inglaterra",
+            "slug": "dinamarca-inglaterra-2002-06-15",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-15 08:30:00",
+            "venue": "Big Swan Stadium, Niigata",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Rio Ferdinand",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Michael Owen",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Emile Heskey",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "senegal",
+            "slug": "suecia-senegal-2002-06-16",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-16 03:30:00",
+            "venue": "Big Eye Stadium, Ōita",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Henrik Larsson",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Henri Camara",
+                    "penalty": false,
+                    "team": "senegal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 104,
+                    "player": "Henri Camara",
+                    "penalty": false,
+                    "team": "senegal"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "irlanda",
+            "slug": "espanha-irlanda-2002-06-16",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-16 08:30:00",
+            "venue": "Suwon World Cup Stadium, Suwon",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Fernando Morientes",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Robbie Keane",
+                    "penalty": true,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "eua",
+            "slug": "mexico-eua-2002-06-17",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-17 03:30:00",
+            "venue": "Jeonju World Cup Stadium, Jeonju",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Brian McBride",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Landon Donovan",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "belgica",
+            "slug": "brasil-belgica-2002-06-17",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-17 08:30:00",
+            "venue": "Kobe Wing Stadium, Kobe",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "turquia",
+            "slug": "japao-turquia-2002-06-18",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-18 03:30:00",
+            "venue": "Miyagi Stadium, Rifu",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Ümit Davala",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "italia",
+            "slug": "republica-da-coreia-italia-2002-06-18",
+            "stage": "round_of_16",
+            "starts_at": "2002-06-18 08:30:00",
+            "venue": "Daejeon World Cup Stadium, Daejeon",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Seol Ki-hyeon",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 117,
+                    "player": "Ahn Jung-hwan",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Christian Vieri",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "brasil",
+            "slug": "inglaterra-brasil-2002-06-21",
+            "stage": "quarter_final",
+            "starts_at": "2002-06-21 03:30:00",
+            "venue": "Stadium Ecopa, Fukuroi",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Michael Owen",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Rivaldo",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Ronaldinho",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "eua",
+            "slug": "alemanha-eua-2002-06-21",
+            "stage": "quarter_final",
+            "starts_at": "2002-06-21 08:30:00",
+            "venue": "Munsu Cup Stadium, Ulsan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Michael Ballack",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "republica-da-coreia",
+            "slug": "espanha-republica-da-coreia-2002-06-22",
+            "stage": "quarter_final",
+            "starts_at": "2002-06-22 03:30:00",
+            "venue": "Gwangju World Cup Stadium, Gwangju",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 5
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "senegal",
+            "away_team": "turquia",
+            "slug": "senegal-turquia-2002-06-22",
+            "stage": "quarter_final",
+            "starts_at": "2002-06-22 08:30:00",
+            "venue": "Nagai Stadium, Osaka",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 94,
+                    "player": "İlhan Mansız",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "republica-da-coreia",
+            "slug": "alemanha-republica-da-coreia-2002-06-25",
+            "stage": "semi_final",
+            "starts_at": "2002-06-25 08:30:00",
+            "venue": "Seoul World Cup Stadium, Seoul",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Michael Ballack",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "turquia",
+            "slug": "brasil-turquia-2002-06-26",
+            "stage": "semi_final",
+            "starts_at": "2002-06-26 08:30:00",
+            "venue": "Saitama Stadium, Saitama",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "turquia",
+            "slug": "republica-da-coreia-turquia-2002-06-29",
+            "stage": "third_place",
+            "starts_at": "2002-06-29 08:00:00",
+            "venue": "Daegu World Cup Stadium, Daegu",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Lee Eul-yong",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Song Chong-gug",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 1,
+                    "player": "Hakan Şükür",
+                    "penalty": false,
+                    "team": "turquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "İlhan Mansız",
+                    "penalty": false,
+                    "team": "turquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "İlhan Mansız",
+                    "penalty": false,
+                    "team": "turquia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "brasil",
+            "slug": "alemanha-brasil-2002-06-30",
+            "stage": "final",
+            "starts_at": "2002-06-30 08:00:00",
+            "venue": "International Stadium, Yokohama",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        }
+    ]
+}

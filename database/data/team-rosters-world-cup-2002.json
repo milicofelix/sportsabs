@@ -1,0 +1,4873 @@
+{
+    "competition_slug": "copa-do-mundo-2002",
+    "source": {
+        "name": "2002 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_squads"
+    },
+    "teams": [
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Morten Olsen"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Thomas Sørensen",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Stig Tøfting",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "René Henriksen",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Martin Laursen",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jan Heintze",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thomas Helveg",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thomas Gravesen",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jesper Grønkjær",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jon Dahl Tomasson",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Martin Jørgensen",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ebbe Sand",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Niclas Jensen",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Lustü",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Claus Jensen",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jan Michaelsen",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Peter Kjær",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Christian Poulsen",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Peter Løvenkrands",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dennis Rommedahl",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kasper Bøgelund",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Peter Madsen",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jesper Christiansen",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Brian Steen Nielsen",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Roger Lemerre"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ulrich Ramé",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vincent Candela",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bixente Lizarazu",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Patrick Vieira",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Philippe Christanval",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Youri Djorkaeff",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Claude Makélélé",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcel Desailly",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Djibril Cissé",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zinedine Zidane",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sylvain Wiltord",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thierry Henry",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mikaël Silvestre",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alain Boghossian",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lilian Thuram",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabien Barthez",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Emmanuel Petit",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Frank Leboeuf",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Willy Sagnol",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Trezeguet",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christophe Dugarry",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Johan Micoud",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Grégory Coupet",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Senegal",
+            "slug": "senegal",
+            "short_name": "SEN",
+            "country_code": "SEN",
+            "flag": "🇸🇳",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Bruno Metsu"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Tony Sylva",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Omar Daf",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pape Sarr",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pape Malick Diop",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alassane N'Dour",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aliou Cissé",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Henri Camara",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Amara Traoré",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Souleymane Camara",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Khalilou Fadiga",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "El Hadji Diouf",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Amdy Faye",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lamine Diatta",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Moussa N'Diaye",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Salif Diao",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Omar Diallo",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ferdinand Coly",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pape Thiaw",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Papa Bouba Diop",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sylvain N'Diaye",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Habib Beye",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kalidou Cissokho",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Makhtar N'Diaye",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Víctor Púa"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Fabián Carini",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gustavo Méndez",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alejandro Lembo",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paolo Montero",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pablo García",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Darío Rodríguez",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gianni Guigou",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gustavo Varela",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Darío Silva",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Fabián O'Neill",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Federico Magallanes",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gustavo Munúa",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sebastián Abreu",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gonzalo Sorondo",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nicolás Olivera",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marcelo Romero",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mario Regueiro",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Richard Morales",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Joe Bizera",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Álvaro Recoba",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Diego Forlán",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gonzalo de los Santos",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Federico Elduayen",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Cesare Maldini"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "José Luis Chilavert",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Francisco Arce",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pedro Sarabia",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Gamarra",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Celso Ayala",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Estanislao Struway",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Richart Báez",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Guido Alvarenga",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roque Santa Cruz",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Roberto Acuña",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jorge Luis Campos",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Justo Villar",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Carlos Paredes",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Diego Gavilán",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carlos Bonet",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gustavo Morínigo",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juan Carlos Franco",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julio César Cáceres",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniel Sanabria",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Cardozo",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Denis Caniza",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Tavarelli",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nelson Cuevas",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Eslovênia",
+            "slug": "eslovenia",
+            "short_name": "SLO",
+            "country_code": "SLO",
+            "flag": "🇸🇮",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Srečko Katanec"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Marko Simeunovič",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Goran Sankovič",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Željko Milinovič",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Muamer Vugdalić",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marinko Galič",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aleksander Knavs",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Džoni Novak",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aleš Čeh",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Milan Osterc",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zlatko Zahovič*",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miran Pavlin",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mladen Dabanovič",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mladen Rudonja",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Saša Gajser",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rajko Tavčar",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Senad Tiganj",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zoran Pavlović",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Milenko Ačimovič",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Amir Karić",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nastja Čeh",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sebastjan Cimirotič",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dejan Nemec",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Spasoje Bulajič",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "África do Sul",
+            "slug": "africa-do-sul",
+            "short_name": "RSA",
+            "country_code": "RSA",
+            "flag": "🇿🇦",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Jomo Sono"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Hans Vonk",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cyril Nzama",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bradley Carnell",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aaron Mokoena",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jacob Lekgetho",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "MacBeth Sibaya",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Quinton Fortune",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thabo Mngomeni",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "MacDonald Mukansi",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bennett Mnguni",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jabu Pule",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Teboho Mokoena",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pierre Issa",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Siyabonga Nomvethe",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sibusiso Zuma",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andre Arendse",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Benni McCarthy",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Delron Buckley",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lucas Radebe",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Calvin Marlin",
+                    "position": "Goleiro",
+                    "shirt_number": 20,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Steven Pienaar",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thabang Molefe",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "George Koumantarakis",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo B",
+            "coach": {
+                "name": "José Antonio Camacho"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Iker Casillas",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Curro Torres",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juanfran",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iván Helguera",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carles Puyol",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fernando Hierro",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Raúl",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rubén Baraja",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fernando Morientes",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Diego Tristán",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Javier de Pedro",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Albert Luque",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ricardo",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "David Albelda",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Enrique Romero",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gaizka Mendieta",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juan Carlos Valerón",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergio",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Xavi",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miguel Ángel Nadal",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Enrique",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joaquín",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pedro Contreras",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Luiz Felipe Scolari"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Marcos",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cafu",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lúcio",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roque Júnior",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Edmílson",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roberto Carlos",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardinho",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gilberto Silva",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ronaldo",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rivaldo",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ronaldinho",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dida",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Juliano Belletti",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ânderson Polga",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kléberson",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Júnior",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Denílson",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vampeta",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juninho Paulista",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Edílson",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luizão",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rogério Ceni",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kaká",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "China",
+            "slug": "china",
+            "short_name": "CHN",
+            "country_code": "CHN",
+            "flag": "🇨🇳",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Bora Milutinović"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "An Qi",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Zhang Enhua",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yang Pu",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wu Chengying",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fan Zhiyi",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Shao Jiayi",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sun Jihai",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Li Tie",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ma Mingyu",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hao Haidong",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yu Genwei",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Su Maozhen",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gao Yao",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Li Weifeng",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Zhao Junzhe",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Qu Bo",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Du Wei",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Li Xiaopeng",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Qi Hong",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yang Chen",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Xu Yunlong",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jiang Jin",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ou Chuliang",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Alexandre Guimarães"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Erick Lonnis",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jervis Drummond",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Marín",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mauricio Wright",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gilberto Martínez",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wílmer López",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rolando Fonseca",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mauricio Solís",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paulo Wanchope",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Walter Centeno",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rónald Gómez",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Winston Parks",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Daniel Vallejos",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan José Rodríguez",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Harold Wallace",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Bryce",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hernán Medford",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Álvaro Mesén",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Rodrigo Cordero",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "William Sunsing",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pablo Chinchilla",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Castro",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lester Morgan",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Turquia",
+            "slug": "turquia",
+            "short_name": "TUR",
+            "country_code": "TUR",
+            "flag": "🇹🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Şenol Güneş"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Rüştü Reçber",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Emre Aşık",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bülent Korkmaz",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fatih Akyel",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alpay Özalan",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Arif Erdem",
+                    "position": "Atacante",
+                    "shirt_number": 6,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Okan Buruk",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tugay Kerimoğlu",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hakan Şükür",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yıldıray Baştürk",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hasan Şaş",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ömer Çatkıç",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Muzzy Izzet",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tayfur Havutçu",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nihat Kahveci",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ümit Özat",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "İlhan Mansız",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ergün Penbe",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdullah Ercan",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hakan Ünsal",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emre Belözoğlu",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ümit Davala",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zafer Özgültekin",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Jerzy Engel"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jerzy Dudek",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tomasz Kłos",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jacek Zieliński",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michał Żewłakow",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tomasz Rząsa",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tomasz Hajto",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Piotr Świerczewski",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cezary Kucharski",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Paweł Kryszałowicz",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Radosław Kałużny",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Emmanuel Olisadebe",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Radosław Majdan",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Arkadiusz Głowacki",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marcin Żewłakow",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tomasz Wałdoch",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Maciej Murawski",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Arkadiusz Bąk",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacek Krzynówek",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Maciej Żurawski",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jacek Bąk",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marek Koźmiński",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Adam Matysek",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Paweł Sibik",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo D",
+            "coach": {
+                "name": "António Oliveira"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Vítor Baía",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jorge Costa",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abel Xavier",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Caneira",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fernando Couto",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paulo Sousa",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luís Figo",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "João Pinto",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pauleta",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rui Costa",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sérgio Conceição",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hugo Viana",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jorge Andrade",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pedro Barbosa",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nélson Pereira",
+                    "position": "Goleiro",
+                    "shirt_number": 15,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ricardo",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Paulo Bento",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nuno Frechaut",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Capucho",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Petit",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nuno Gomes",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Beto",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rui Jorge",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Guus Hiddink"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Lee Woon-jae",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hyun Young-min",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Sung-yong",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Choi Jin-cheul",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Nam-il",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yoo Sang-chul",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Tae-young",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Tae-uk",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Seol Ki-hyeon",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Young-pyo",
+                    "position": "Defensor",
+                    "shirt_number": 10,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Yong-soo",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kim Byung-ji",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Lee Eul-yong",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lee Chun-soo",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Min-sung",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cha Du-ri",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yoon Jong-hwan",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hwang Sun-hong",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ahn Jung-hwan",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hong Myung-bo",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Park Ji-sung",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Song Chong-gug",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Choi Eun-sung",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Bruce Arena"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Brad Friedel",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Frankie Hejduk",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gregg Berhalter",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pablo Mastroeni",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John O'Brien",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Regis",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eddie Lewis",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Earnie Stewart",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joe-Max Moore",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Claudio Reyna",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Clint Mathis",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jeff Agoos",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cobi Jones",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Steve Cherundolo",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Josh Wolff",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Carlos Llamosa",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "DaMarcus Beasley",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kasey Keller",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tony Meola",
+                    "position": "Goleiro",
+                    "shirt_number": 19,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Brian McBride",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Landon Donovan",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tony Sanneh",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eddie Pope",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Winfried Schäfer"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Alioum Boukar",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Bill Tchato",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pierre Womé",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rigobert Song",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Raymond Kalla",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pierre Njanka",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joseph N'Do",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Geremi",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Samuel Eto'o",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Patrick M'Boma",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pius N'Diefi",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lauren",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lucien Mettomo",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joël Epalle",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicolas Alnoudji",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacques Songo'o",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marc-Vivien Foé",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Patrick Suffo",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eric Djemba-Djemba",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Salomon Olembé",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joseph-Désiré Job",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Carlos Kameni",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daniel N'Gom Kome",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Rudi Völler"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Oliver Kahn",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Thomas Linke",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marko Rehmer",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Frank Baumann",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carsten Ramelow",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Ziege",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Oliver Neuville",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dietmar Hamann",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carsten Jancker",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lars Ricken",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miroslav Klose",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jens Lehmann",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Michael Ballack",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gerald Asamoah",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sebastian Kehl",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jens Jeremies",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marco Bode",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jörg Böhme",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bernd Schneider",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oliver Bierhoff",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christoph Metzelder",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Torsten Frings",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hans-Jörg Butt",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Irlanda",
+            "slug": "irlanda",
+            "short_name": "IRL",
+            "country_code": "IRL",
+            "flag": "🇮🇪",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Mick McCarthy"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Shay Given",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Steve Finnan",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ian Harte",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kenny Cunningham",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steve Staunton",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roy Keane*",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jason McAteer",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Matt Holland",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Damien Duff",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robbie Keane",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kevin Kilbane",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark Kinsella",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Connolly",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gary Breen",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Richard Dunne",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dean Kiely",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Niall Quinn",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gary Kelly",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Clinton Morrison",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrew O'Brien",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Reid",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lee Carsley",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alan Kelly",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Nasser Al-Johar"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mohamed Al-Deayea",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mohammed Sheliah",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Redha Tukar",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdullah Zubromawi",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohsin Al-Harthi",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fouzi Al-Shehri",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ibrahim Suwayed",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohammed Noor",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sami Al-Jaber",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mohammad Al-Shalhoub",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Obeid Al-Dosari",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ahmed Al-Dokhi",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hussein Abdulghani",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdulaziz Al-Khathran",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdullah Al-Jumaan",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Khamis Al-Owairan",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdullah Al-Waked",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nawaf Al-Temyat",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Omar Al-Ghamdi",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Al-Hasan Al-Yami",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mabrouk Zaid",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mohammed Al-Khojali",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mansour Al-Thagafi",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Marcelo Bielsa"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Germán Burgos",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Roberto Ayala",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan Pablo Sorín",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mauricio Pochettino",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matías Almeyda",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Walter Samuel",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Claudio López",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Javier Zanetti",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gabriel Batistuta",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ariel Ortega",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juan Sebastián Verón",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pablo Cavallero",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Diego Placente",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Diego Simeone",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Claudio Husaín",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pablo Aimar",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gustavo López",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kily González",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hernán Crespo",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marcelo Gallardo",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Claudio Caniggia",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "José Chamot",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roberto Bonano",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Sven-Göran Eriksson"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "David Seaman",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Danny Mills",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ashley Cole",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Trevor Sinclair",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rio Ferdinand",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sol Campbell",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Beckham",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul Scholes",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robbie Fowler",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michael Owen",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Emile Heskey",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Wes Brown",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nigel Martyn",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Wayne Bridge",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Martin Keown",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gareth Southgate",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Teddy Sheringham",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Owen Hargreaves",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joe Cole",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Darius Vassell",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Nicky Butt",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David James",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kieron Dyer",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Festus Onigbinde"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ike Shorunmu",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Joseph Yobo",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Celestine Babayaro",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nwankwo Kanu",
+                    "position": "Atacante",
+                    "shirt_number": 4,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Isaac Okoronkwo",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Taribo West",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pius Ikedia",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mutiu Adepoju",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bartholomew Ogbeche",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jay-Jay Okocha",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Garba Lawal",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Austin Ejide",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Rabiu Afolabi",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ifeanyi Udeze",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Justice Christopher",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Efe Sodje",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julius Aghahowa",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Benedict Akwuegbu",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eric Ejiofor",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "James Obiorah",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "John Utaka",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vincent Enyeama",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Femi Opabunmi",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Lars Lagerbäck e Tommy Söderberg"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Magnus Hedman",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Olof Mellberg",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Patrik Andersson",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Johan Mjällby",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michael Svensson",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tobias Linderoth",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Niclas Alexandersson",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Anders Svensson",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Freddie Ljungberg",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcus Allbäck",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Henrik Larsson",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Magnus Kihlstedt",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tomas Antonelius",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Erik Edman",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andreas Jakobsson",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Teddy Lučić",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Magnus Svensson",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mattias Jonson",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pontus Farnerud",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel Andersson",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zlatan Ibrahimović",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andreas Andersson",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andreas Isaksson",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Mirko Jozić"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Stipe Pletikosa",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Anthony Šerić",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Josip Šimunić",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stjepan Tomas",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Milan Rapaić",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Boris Živković",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Davor Vugrinec",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Robert Prosinečki",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Davor Šuker",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Niko Kovač",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alen Bokšić",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tomislav Butina",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mario Stanić",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zvonimir Soldo",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel Šarić",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jurica Vranješ",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Jarni",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ivica Olić",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Goran Vlaović",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dario Šimić",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Robert Kovač",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Boško Balaban",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vladimir Vasilj",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Hernán Darío Gómez"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "José Francisco Cevallos",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Augusto Poroso",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iván Hurtado",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ulises de la Cruz",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alfonso Obregón",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Raúl Guerrón",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nicolás Asencio",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luis Gómez",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Iván Kaviedes",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Álex Aguinaga",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Agustín Delgado",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Oswaldo Ibarra",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ángel Fernández",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Juan Carlos Burbano",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marlon Ayoví",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cléber Chalá",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Giovanny Espinoza",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Tenorio",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Édison Méndez",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Edwin Tenorio",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Wellington Sánchez",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel Viteri",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Walter Ayoví",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Giovanni Trapattoni"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Gianluigi Buffon",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Christian Panucci",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paolo Maldini",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Francesco Coco",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabio Cannavaro",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cristiano Zanetti",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alessandro Del Piero",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gennaro Gattuso",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Filippo Inzaghi",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Francesco Totti",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cristiano Doni",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Abbiati",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alessandro Nesta",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luigi Di Biagio",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark Iuliano",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Angelo Di Livio",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Damiano Tommasi",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marco Delvecchio",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gianluca Zambrotta",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Vincenzo Montella",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Vieri",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Francesco Toldo",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marco Materazzi",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Javier Aguirre"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Óscar Pérez",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Francisco Gabriel de Anda",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rafael García",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rafael Márquez",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Manuel Vidrio",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gerardo Torrado",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ramón Morales",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alberto García Aspe",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jared Borgetti",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cuauhtémoc Blanco",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Braulio Luna",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oswaldo Sánchez",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sigifredo Mercado",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Germán Villa",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luis Hernández",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Salvador Carmona",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Francisco Palencia",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Johan Rodríguez",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gabriel Caballero",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Melvin Brown",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jesús Arellano",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alberto Rodríguez",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jorge Campos",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Robert Waseige"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Geert De Vlieger",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Eric Deflandre",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Glen De Boeck",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eric Van Meir",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nico Van Kerckhoven",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Timmy Simons",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marc Wilmots",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bart Goor",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Wesley Sonck",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Johan Walem",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gert Verheyen",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Peter Van der Heyden",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Franky Vandendriessche",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sven Vermant",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacky Peeters",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniel Van Buyten",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gaëtan Englebert",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yves Vanderhaeghe",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bernd Thijs",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Branko Strupar",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Danny Boffin",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mbo Mpenza",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Frédéric Herpoel",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Philippe Troussier"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Yoshikatsu Kawaguchi",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Yutaka Akita",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Naoki Matsuda",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ryuzo Morioka",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Junichi Inamoto",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Toshihiro Hattori",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hidetoshi Nakata",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hiroaki Morishima",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Akinori Nishizawa",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Masashi Nakayama",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Takayuki Suzuki",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Seigo Narazaki",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Atsushi Yanagisawa",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alessandro Santos",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Takashi Fukunishi",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kōji Nakata",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tsuneyasu Miyamoto",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Shinji Ono",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mitsuo Ogasawara",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tomokazu Myojin",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kazuyuki Toda",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daisuke Ichikawa",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hitoshi Sogahata",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Rússia",
+            "slug": "russia",
+            "short_name": "RUS",
+            "country_code": "RUS",
+            "flag": "🇷🇺",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Oleg Romantsev"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ruslan Nigmatullin",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Yuri Kovtun",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yuriy Nikiforov",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alexey Smertin",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andrei Solomatin",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Igor Semshov",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Viktor Onopko",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Valery Karpin",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yegor Titov",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aleksandr Mostovoi",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vladimir Beschastnykh",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Stanislav Cherchesov",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vyacheslav Dayev",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Igor Chugainov",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dmitri Alenichev",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aleksandr Kerzhakov",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sergei Semak",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dmitri Sennikov",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ruslan Pimenov",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marat Izmailov",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dmitri Khokhlov",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dmitri Sychev",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aleksandr Filimonov",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Ammar Souayah"
+            },
+            "source": "Wikipedia 2002 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ali Boumnijel",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Khaled Badra",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Zoubeir Baya",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohamed Mkacher",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ziad Jaziri",
+                    "position": "Atacante",
+                    "shirt_number": 5,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hatem Trabelsi",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Imed Mhedhebi",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hassen Gabsi",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Riadh Jelassi",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kaies Ghodhbane",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Adel Sellimi",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Raouf Bouzaiene",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Riadh Bouazizi",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hamdi Marzouki",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Radhi Jaïdi",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hassen Bejaoui",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Tarek Thabet",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Selim Benachour",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Emir Mkademi",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ali Zitouni",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mourad Melki",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ahmed El-Jaouachi",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "José Clayton",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        }
+    ]
+}

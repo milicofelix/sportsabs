@@ -1,0 +1,3513 @@
+{
+    "competition_slug": "copa-do-mundo-1990",
+    "source": {
+        "name": "1990 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_squads"
+    },
+    "teams": [
+        {
+            "name": "Áustria",
+            "slug": "austria",
+            "short_name": "AUT",
+            "country_code": "AUT",
+            "flag": "🇦🇹",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Josef Hickersberger"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Klaus Lindenberger",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ernst Aigner",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Robert Pecl",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anton Pfeffer",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Peter Schöttel",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Manfred Zsak",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kurt Russ",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Peter Artner",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Toni Polster",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Manfred Linzmaier",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alfred Hörtnagl",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Michael Baur",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andreas Ogris",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gerhard Rodax",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Keglevits",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andreas Reisinger",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Heimo Pfeifenberger",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michael Streiter",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gerald Glatzmayer",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andi Herzog",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Michael Konsel",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Otto Konrad",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Tchecoslováquia",
+            "slug": "tchecoslovaquia",
+            "short_name": "TCH",
+            "country_code": "TCH",
+            "flag": "🇨🇿",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Jozef Vengloš"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jan Stejskal",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Július Bielik",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Miroslav Kadlec",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ivan Hašek",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ján Kocian",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "František Straka",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michal Bílek",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jozef Chovanec",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luboš Kubík",
+                    "position": "Defensor",
+                    "shirt_number": 9,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tomáš Skuhravý",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ľubomír Moravčík",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Peter Fieber",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jiří Němec",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vladimír Weiss",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vladimír Kinier",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Viliam Hýravý",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ivo Knoflíček",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Milan Luhový",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Stanislav Griga",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Václav Němeček",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luděk Mikloško",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Peter Palúch",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Azeglio Vicini"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Walter Zenga",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Franco Baresi",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Giuseppe Bergomi",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luigi De Agostini",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ciro Ferrara",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Riccardo Ferri",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paolo Maldini",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pietro Vierchowod",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlo Ancelotti",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nicola Berti",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fernando De Napoli",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stefano Tacconi",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Giuseppe Giannini",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Giancarlo Marocchi",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roberto Baggio",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrea Carnevale",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Roberto Donadoni",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roberto Mancini",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Salvatore Schillaci",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aldo Serena",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gianluca Vialli",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gianluca Pagliuca",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Bob Gansler"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Tony Meola",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Steve Trittschuh",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Doyle",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jimmy Banks",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mike Windischmann",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Harkes",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tab Ramos",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Brian Bliss",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Christopher Sullivan",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Peter Vermes",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eric Wynalda",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Paul Krumpe",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eric Eichmann",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Stollmeyer",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Desmond Armstrong",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bruce Murray",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marcelo Balboa",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kasey Keller",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chris Henderson",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul Caligiuri",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Neil Covone",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Vanole",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Carlos Bilardo"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Nery Pumpido",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sergio Batista",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abel Balbo",
+                    "position": "Atacante",
+                    "shirt_number": 3,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "José Basualdo",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Edgardo Bauza",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gabriel Calderón",
+                    "position": "Atacante",
+                    "shirt_number": 6,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jorge Burruchaga",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Claudio Caniggia",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gustavo Dezotti",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Diego Maradona",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Néstor Fabbri",
+                    "position": "Defensor",
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sergio Goycochea",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Néstor Lorenzo",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Giusti",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pedro Monzón",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julio Olarticoechea",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roberto Sensini",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Serrizuela",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Oscar Ruggeri",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan Simón",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pedro Troglio",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fabián Cancelarich",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Valery Nepomnyashchy"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Joseph-Antoine Bell",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "André Kana-Biyik",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jules Onana",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Benjamin Massing",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bertin Ebwellé",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emmanuel Kundé",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "François Omam-Biyik",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Émile Mbouh",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roger Milla",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Louis-Paul M'Fédé",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Eugène Ekéké",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alphonse Yombi",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jean-Claude Pagal",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stephen Tataw",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Thomas Libiih",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thomas N'Kono",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Victor N'Dip",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bonaventure Djonkep",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Roger Feutmba",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cyrille Makanaky",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Emmanuel Maboang",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacques Songo'o",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Romênia",
+            "slug": "romenia",
+            "short_name": "ROU",
+            "country_code": "ROU",
+            "flag": "🇷🇴",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Emerich Jenei"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Silviu Lung",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mircea Rednic",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michael Klein",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ioan Andone",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iosif Rotariu",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gheorghe Popescu",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marius Lăcătuș",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ioan Sabău",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rodion Cămătaru",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gheorghe Hagi",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dănuț Lupu",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bogdan Stelea",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Adrian Popescu",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Florin Răducioiu",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dorin Mateuț",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel Timofte",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ilie Dumitrescu",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gabi Balint",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Emil Săndoi",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Zsolt Muzsnay",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ioan Lupescu",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gheorghe Liliac",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "União Soviética",
+            "slug": "uniao-sovietica",
+            "short_name": "URS",
+            "country_code": "URS",
+            "flag": "🇷🇺",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Valeriy Lobanovskyi"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Rinat Dasayev",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Volodymyr Bezsonov",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Vagiz Khidiyatullin",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Oleh Kuznetsov",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anatoliy Demyanenko",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Vasyl Rats",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergei Aleinikov",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gennadiy Lytovchenko",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oleksandr Zavarov",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oleh Protasov",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Igor Dobrovolski",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aleksandr Borodyuk",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Akhrik Tsveiba",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Volodymyr Lyutyi",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ivan Yaremchuk",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Viktor Chanov",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Andrei Zygmantovich",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Igor Shalimov",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergei Fokin",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sergei Gorlukovich",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Valeri Broshin",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aleksandr Uvarov",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Sebastião Lazaroni"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Cláudio Taffarel",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jorginho",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Gomes",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dunga",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alemão",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Branco",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bismarck",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Valdo",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Careca",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Paulo Silas",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Romário",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Acácio",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Carlos Mozer",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aldair",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Müller",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bebeto",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Renato Gaúcho",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mazinho",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Rocha",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tita",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mauro Galvão",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Zé Carlos",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Bora Milutinović"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Luis Gabelo Conejo",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vladimir Quesada",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Róger Flores",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rónald González Brenes",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marvin Obando",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Carlos Chaves",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hernán Medford",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Germán Chavarría",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alexandre Guimarães",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oscar Ramírez",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Claudio Jara",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Róger Gómez",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miguel Davis",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juan Cayasso",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rónald Marín",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Jaikel",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Roy Myers",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Geovanny Jara",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Héctor Marchena",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mauricio Montero",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hermidio Barrantes",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Miguel Segura",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Escócia",
+            "slug": "escocia",
+            "short_name": "SCO",
+            "country_code": "SCO",
+            "flag": "🏴",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Andy Roxburgh"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jim Leighton",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alex McLeish",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roy Aitken",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Richard Gough",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paul McStay",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Maurice Malpas",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mo Johnston",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jim Bett",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ally McCoist",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Murdo MacLeod",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gary Gillespie",
+                    "position": "Defensor",
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andy Goram",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gordon Durie",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alan McInally",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Craig Levein",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stuart McCall",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stewart McKimmie",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Collins",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David McPherson",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gary McAllister",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Fleck",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bryan Gunn",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Olle Nordin"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Sven Andersson",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jan Eriksson",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Glenn Hysén",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Peter Larsson",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roger Ljung",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roland Nilsson",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Niklas Nyhlén",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stefan Schwarz",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Leif Engqvist",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Klas Ingesson",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ulrik Jansson",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lars Eriksson",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Anders Limpar",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joakim Nilsson",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Glenn Strömberg",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jonas Thern",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tomas Brolin",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Johnny Ekström",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mats Gren",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mats Magnusson",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Stefan Pettersson",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thomas Ravelli",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Francisco Maturana"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "René Higuita",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Andrés Escobar",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gildardo Gómez",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Herrera",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "León Villa",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José Ricardo Pérez",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Estrada",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gabriel Gómez",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miguel Guerrero",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Carlos Valderrama",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bernardo Redín",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Eduardo Niño",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Carlos Hoyos",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Leonel Álvarez",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luis Carlos Perea",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Arnoldo Iguarán",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Geovanis Cassiani",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wílmer Cabrera",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Freddy Rincón",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luis Fajardo",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alexis Mendoza",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rubén Darío Hernández",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Emirados Árabes Unidos",
+            "slug": "emirados-arabes-unidos",
+            "short_name": "UAE",
+            "country_code": "UAE",
+            "flag": "🇦🇪",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Carlos Alberto Parreira"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Abdullah Musa",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Khalil Ghanim",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ali Thani Jumaa",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mubarak Ghanim",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdualla Sultan",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdulrahman Mohamed",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fahad Khamees",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Khalid Ismail",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Abdulaziz Mohamed",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Adnan Al Talyani",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zuhair Bakheet",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hussain Ghuloum",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hassan Mohamed",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nasir Khamees",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ibrahim Meer",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohamed Salim",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Muhsin Musabah",
+                    "position": "Goleiro",
+                    "shirt_number": 17,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Fahad Abdulrahman",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Eissa Meer",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yousuf Hussain",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdulrahman Al-Haddad",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdulqadir Hassan",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Alemanha Ocidental",
+            "slug": "alemanha-ocidental",
+            "short_name": "FRG",
+            "country_code": "FRG",
+            "flag": "🇩🇪",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Franz Beckenbauer"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Bodo Illgner",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Stefan Reuter",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andreas Brehme",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jürgen Kohler",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Klaus Augenthaler",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Guido Buchwald",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pierre Littbarski",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thomas Häßler",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rudi Völler",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lothar Matthäus",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Frank Mill",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Raimond Aumann",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Karl-Heinz Riedle",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thomas Berthold",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Uwe Bein",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul Steiner",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andreas Möller",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jürgen Klinsmann",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hans Pflügler",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Olaf Thon",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Günter Hermann",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andreas Köpke",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Iugoslávia",
+            "slug": "iugoslavia",
+            "short_name": "YUG",
+            "country_code": "YUG",
+            "flag": "🇷🇸",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Ivica Osim"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Tomislav Ivković",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vujadin Stanojković",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Predrag Spasić",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Zoran Vulić",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Faruk Hadžibegić",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Davor Jozić",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dragoljub Brnović",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Safet Sušić",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Darko Pančev",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dragan Stojković",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zlatko Vujović",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Fahrudin Omerović",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Srečko Katanec",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alen Bokšić",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Robert Prosinečki",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Refik Šabanadžović",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Jarni",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mirsad Baljić",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dejan Savićević",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Davor Šuker",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrej Panadić",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dragoje Leković",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Guy Thys"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Michel Preud'homme",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Eric Gerets",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Philippe Albert",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lei Clijsters",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bruno Versavel",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marc Emmers",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stéphane Demol",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Franky Van der Elst",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marc Degryse",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Enzo Scifo",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jan Ceulemans",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gilbert Bodart",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Georges Grün",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nico Claesen",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jean-François De Sart",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michel De Wolf",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pascal Plovie",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lorenzo Staelens",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marc Van Der Linden",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Filip De Wilde",
+                    "position": "Goleiro",
+                    "shirt_number": 20,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marc Wilmots",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Patrick Vervoort",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Lee Hoe-taik"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Kim Poong-joo",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Park Kyung-hoon",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Kang-hee",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yoon Deok-yeo",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Chung Yong-hwan",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lee Tae-ho",
+                    "position": "Atacante",
+                    "shirt_number": 6,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Noh Soo-jin",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chung Hae-won",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hwangbo Kwan",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lee Sang-yoon",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Byun Byung-joo",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Heung-sil",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chung Jong-soo",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Soon-ho",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cho Min-kook",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Joo-sung",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gu Sang-bum",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hwang Sun-hong",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jeong Gi-dong",
+                    "position": "Goleiro",
+                    "shirt_number": 19,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hong Myung-bo",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi In-young",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Lee Young-jin",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Luis Suárez"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Andoni Zubizarreta",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chendo",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Manolo Jiménez",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Genar Andrinúa",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Manolo Sanchís",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rafael Martín Vázquez",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Miguel Pardeza",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Quique Sánchez Flores",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emilio Butragueño",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Fernando",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Francisco Villarroya",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rafael Alkorta",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan Carlos Ablanedo",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alberto Górriz",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Roberto",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José Mari Bakero",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fernando Hierro",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rafael Paz",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Julio Salinas",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Manolo",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Míchel",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José Manuel Ochotorena",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Óscar Tabárez"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Fernando Álvez",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nelson Gutiérrez",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hugo de León",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Oscar Herrera",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Perdomo",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alfonso Domínguez",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Antonio Alzamendi",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Santiago Ostolaza",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Enzo Francescoli",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rubén Paz",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rubén Sosa",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eduardo Pereira",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daniel Revelez",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Pintos Saldanha",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gabriel Correa",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pablo Bengoechea",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergio Martínez",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Carlos Aguilera",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Daniel Fonseca",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ruben Pereira",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "William Castro",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Javier Zeoli",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Egito",
+            "slug": "egito",
+            "short_name": "EGY",
+            "country_code": "EGY",
+            "flag": "🇪🇬",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Mahmoud Al-Gohari"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ahmed Shobair",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ibrahim Hassan",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rabie Yassin",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hany Ramzy",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hesham Yakan",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ashraf Kasem",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ismail Youssef",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Magdi Abdelghani",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hossam Hassan",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gamal Abdel-Hamid",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tarek Soliman",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Taher Abouzeid",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ahmed Ramzy",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alaa Maihoub",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Saber Eid",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Magdy Tolba",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ayman Shawky",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Osama Orabi",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Adel Abdel Rahman",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ahmed El-Kass",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ayman Taher",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Thabet El-Batal",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Bobby Robson"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Peter Shilton",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gary Stevens",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stuart Pearce",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Neil Webb",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Des Walker",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Terry Butcher",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bryan Robson",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chris Waddle",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Peter Beardsley",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gary Lineker",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Barnes",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul Parker",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Chris Woods",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mark Wright",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tony Dorigo",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steve McMahon",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Platt",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Steve Hodge",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul Gascoigne",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Trevor Steven",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Steve Bull",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "David Seaman",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Leo Beenhakker"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Hans van Breukelen",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Berry van Aerle",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Frank Rijkaard",
+                    "position": "Meio-campista",
+                    "shirt_number": 3,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ronald Koeman",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Adri van Tiggelen",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jan Wouters",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Erwin Koeman",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gerald Vanenburg",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marco van Basten",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ruud Gullit",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Richard Witschge",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Wim Kieft",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Graeme Rutjes",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John van 't Schip",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Bryan Roy",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Joop Hiele",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hans Gillhaus",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Henk Fraser",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John van Loen",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aron Winter",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Danny Blind",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Stanley Menzo",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Irlanda",
+            "slug": "irlanda",
+            "short_name": "IRL",
+            "country_code": "IRL",
+            "flag": "🇮🇪",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Jack Charlton"
+            },
+            "source": "Wikipedia 1990 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Packie Bonner",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chris Morris",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steve Staunton",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mick McCarthy",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kevin Moran",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ronnie Whelan",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paul McGrath",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ray Houghton",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "John Aldridge",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tony Cascarino",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kevin Sheedy",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David O'Leary",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andy Townsend",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chris Hughton",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bernie Slaven",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Sheridan",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Niall Quinn",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Frank Stapleton",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "David Kelly",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Byrne",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alan McLoughlin",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gerry Peyton",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                }
+            ]
+        }
+    ]
+}

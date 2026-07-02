@@ -101,6 +101,8 @@ foreach ($xpath->query('//h3[@id]') as $heading) {
         continue;
     }
 
+    $coach = coachNameNear($table);
+
     $payloadTeams[] = [
         'name' => $teamName,
         'slug' => $teams[$teamName]['slug'],
@@ -108,6 +110,7 @@ foreach ($xpath->query('//h3[@id]') as $heading) {
         'country_code' => $teams[$teamName]['country_code'],
         'flag' => $teams[$teamName]['flag'],
         'group' => $teams[$teamName]['group'],
+        'coach' => $coach ? ['name' => $coach] : null,
         'source' => 'Wikipedia 2022 FIFA World Cup squads, final squad lists',
         'players' => $players,
     ];
@@ -150,6 +153,38 @@ function positionLabel(string $code): ?string
         'FW' => 'Atacante',
         default => null,
     };
+}
+
+function coachNameNear(DOMElement $table): ?string
+{
+    $current = $table->previousSibling;
+
+    while ($current) {
+        if (! $current instanceof DOMElement) {
+            $current = $current->previousSibling;
+            continue;
+        }
+
+        if (strtolower($current->tagName) === 'h3') {
+            return null;
+        }
+
+        if (strtolower($current->tagName) !== 'p' || ! str_starts_with(normalize($current->textContent), 'Coach:')) {
+            $current = $current->previousSibling;
+            continue;
+        }
+
+        $links = $current->getElementsByTagName('a');
+        $lastLink = $links->item($links->length - 1);
+
+        if ($lastLink instanceof DOMElement) {
+            return normalize($lastLink->textContent);
+        }
+
+        return normalize(str_replace('Coach:', '', $current->textContent));
+    }
+
+    return null;
 }
 
 function normalize(string $value): string

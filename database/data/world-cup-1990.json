@@ -1,0 +1,2168 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 1990",
+        "slug": "copa-do-mundo-1990",
+        "sport": "football",
+        "season": "1990",
+        "country": "Itália",
+        "starts_on": "1990-06-08",
+        "ends_on": "1990-07-08",
+        "format": {
+            "qualified_third_place_count": 4,
+            "points_for_win": 2
+        },
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha Ocidental",
+            "slug": "alemanha-ocidental",
+            "short_name": "FRG",
+            "country_code": "FRG",
+            "flag": "🇩🇪",
+            "group": "Grupo D",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 2,
+                "draws": 1,
+                "losses": 0,
+                "goals_for": 10,
+                "goals_against": 3,
+                "goal_difference": 7,
+                "points": 5
+            }
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo B",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 1,
+                "draws": 1,
+                "losses": 1,
+                "goals_for": 3,
+                "goals_against": 2,
+                "goal_difference": 1,
+                "points": 3
+            }
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo C",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 3,
+                "draws": 0,
+                "losses": 0,
+                "goals_for": 4,
+                "goals_against": 1,
+                "goal_difference": 3,
+                "points": 6
+            }
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo E",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 2,
+                "draws": 0,
+                "losses": 1,
+                "goals_for": 6,
+                "goals_against": 3,
+                "goal_difference": 3,
+                "points": 4
+            }
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo B",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 2,
+                "draws": 0,
+                "losses": 1,
+                "goals_for": 3,
+                "goals_against": 5,
+                "goal_difference": -2,
+                "points": 4
+            }
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo D",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 1,
+                "draws": 1,
+                "losses": 1,
+                "goals_for": 3,
+                "goals_against": 2,
+                "goal_difference": 1,
+                "points": 3
+            }
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo C",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 2,
+                "draws": 0,
+                "losses": 1,
+                "goals_for": 3,
+                "goals_against": 2,
+                "goal_difference": 1,
+                "points": 4
+            }
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo A",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 0,
+                "draws": 0,
+                "losses": 3,
+                "goals_for": 2,
+                "goals_against": 8,
+                "goal_difference": -6,
+                "points": 0
+            }
+        },
+        {
+            "name": "Egito",
+            "slug": "egito",
+            "short_name": "EGY",
+            "country_code": "EGY",
+            "flag": "🇪🇬",
+            "group": "Grupo F",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 0,
+                "draws": 2,
+                "losses": 1,
+                "goals_for": 1,
+                "goals_against": 2,
+                "goal_difference": -1,
+                "points": 2
+            }
+        },
+        {
+            "name": "Emirados Árabes Unidos",
+            "slug": "emirados-arabes-unidos",
+            "short_name": "UAE",
+            "country_code": "UAE",
+            "flag": "🇦🇪",
+            "group": "Grupo D",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 0,
+                "draws": 0,
+                "losses": 3,
+                "goals_for": 2,
+                "goals_against": 11,
+                "goal_difference": -9,
+                "points": 0
+            }
+        },
+        {
+            "name": "Escócia",
+            "slug": "escocia",
+            "short_name": "SCO",
+            "country_code": "SCO",
+            "flag": "🏴",
+            "group": "Grupo C",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 1,
+                "draws": 0,
+                "losses": 2,
+                "goals_for": 2,
+                "goals_against": 3,
+                "goal_difference": -1,
+                "points": 2
+            }
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo E",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 2,
+                "draws": 1,
+                "losses": 0,
+                "goals_for": 5,
+                "goals_against": 2,
+                "goal_difference": 3,
+                "points": 5
+            }
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo F",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 0,
+                "draws": 3,
+                "losses": 0,
+                "goals_for": 2,
+                "goals_against": 2,
+                "goal_difference": 0,
+                "points": 3
+            }
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴",
+            "group": "Grupo F",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 1,
+                "draws": 2,
+                "losses": 0,
+                "goals_for": 2,
+                "goals_against": 1,
+                "goal_difference": 1,
+                "points": 4
+            }
+        },
+        {
+            "name": "Irlanda",
+            "slug": "irlanda",
+            "short_name": "IRL",
+            "country_code": "IRL",
+            "flag": "🇮🇪",
+            "group": "Grupo F",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 0,
+                "draws": 3,
+                "losses": 0,
+                "goals_for": 2,
+                "goals_against": 2,
+                "goal_difference": 0,
+                "points": 3
+            }
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo A",
+            "standing": {
+                "position": 1,
+                "played": 3,
+                "wins": 3,
+                "draws": 0,
+                "losses": 0,
+                "goals_for": 4,
+                "goals_against": 0,
+                "goal_difference": 4,
+                "points": 6
+            }
+        },
+        {
+            "name": "Iugoslávia",
+            "slug": "iugoslavia",
+            "short_name": "YUG",
+            "country_code": "YUG",
+            "flag": "🇷🇸",
+            "group": "Grupo D",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 2,
+                "draws": 0,
+                "losses": 1,
+                "goals_for": 6,
+                "goals_against": 5,
+                "goal_difference": 1,
+                "points": 4
+            }
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo E",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 0,
+                "draws": 0,
+                "losses": 3,
+                "goals_for": 1,
+                "goals_against": 6,
+                "goal_difference": -5,
+                "points": 0
+            }
+        },
+        {
+            "name": "Romênia",
+            "slug": "romenia",
+            "short_name": "ROU",
+            "country_code": "ROU",
+            "flag": "🇷🇴",
+            "group": "Grupo B",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 1,
+                "draws": 1,
+                "losses": 1,
+                "goals_for": 4,
+                "goals_against": 3,
+                "goal_difference": 1,
+                "points": 3
+            }
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo C",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 0,
+                "draws": 0,
+                "losses": 3,
+                "goals_for": 3,
+                "goals_against": 6,
+                "goal_difference": -3,
+                "points": 0
+            }
+        },
+        {
+            "name": "Tchecoslováquia",
+            "slug": "tchecoslovaquia",
+            "short_name": "TCH",
+            "country_code": "TCH",
+            "flag": "🇨🇿",
+            "group": "Grupo A",
+            "standing": {
+                "position": 2,
+                "played": 3,
+                "wins": 2,
+                "draws": 0,
+                "losses": 1,
+                "goals_for": 6,
+                "goals_against": 3,
+                "goal_difference": 3,
+                "points": 4
+            }
+        },
+        {
+            "name": "União Soviética",
+            "slug": "uniao-sovietica",
+            "short_name": "URS",
+            "country_code": "URS",
+            "flag": "🇷🇺",
+            "group": "Grupo B",
+            "standing": {
+                "position": 4,
+                "played": 3,
+                "wins": 1,
+                "draws": 0,
+                "losses": 2,
+                "goals_for": 4,
+                "goals_against": 4,
+                "goal_difference": 0,
+                "points": 2
+            }
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo E",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 1,
+                "draws": 1,
+                "losses": 1,
+                "goals_for": 2,
+                "goals_against": 3,
+                "goal_difference": -1,
+                "points": 3
+            }
+        },
+        {
+            "name": "Áustria",
+            "slug": "austria",
+            "short_name": "AUT",
+            "country_code": "AUT",
+            "flag": "🇦🇹",
+            "group": "Grupo A",
+            "standing": {
+                "position": 3,
+                "played": 3,
+                "wins": 1,
+                "draws": 0,
+                "losses": 2,
+                "goals_for": 2,
+                "goals_against": 3,
+                "goal_difference": -1,
+                "points": 2
+            }
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "italia",
+            "away_team": "austria",
+            "slug": "italia-austria-1990-06-09",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-09 16:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Salvatore Schillaci",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "tchecoslovaquia",
+            "slug": "eua-tchecoslovaquia-1990-06-10",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-10 12:00:00",
+            "venue": "Stadio Comunale, Florence",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 5
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Paul Caligiuri",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Tomáš Skuhravý",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Tomáš Skuhravý",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Michal Bílek",
+                    "penalty": true,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Ivan Hašek",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Milan Luhový",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "eua",
+            "slug": "italia-eua-1990-06-14",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-14 16:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Giuseppe Giannini",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "austria",
+            "away_team": "tchecoslovaquia",
+            "slug": "austria-tchecoslovaquia-1990-06-15",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-15 12:00:00",
+            "venue": "Stadio Comunale, Florence",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Michal Bílek",
+                    "penalty": true,
+                    "team": "tchecoslovaquia"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "tchecoslovaquia",
+            "slug": "italia-tchecoslovaquia-1990-06-19",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-19 16:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Salvatore Schillaci",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "austria",
+            "away_team": "eua",
+            "slug": "austria-eua-1990-06-19",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1990-06-19 16:00:00",
+            "venue": "Stadio Comunale, Florence",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Andreas Ogris",
+                    "penalty": false,
+                    "team": "austria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Gerhard Rodax",
+                    "penalty": false,
+                    "team": "austria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Bruce Murray (soccer)",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "camaroes",
+            "slug": "argentina-camaroes-1990-06-08",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-08 13:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "François Omam-Biyik",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "uniao-sovietica",
+            "away_team": "romenia",
+            "slug": "uniao-sovietica-romenia-1990-06-09",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-09 12:00:00",
+            "venue": "Stadio San Nicola, Bari",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Marius Lăcătuș",
+                    "penalty": true,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Marius Lăcătuș",
+                    "penalty": true,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "uniao-sovietica",
+            "slug": "argentina-uniao-sovietica-1990-06-13",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-13 16:00:00",
+            "venue": "Stadio San Paolo, Naples",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Pedro Troglio",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Jorge Burruchaga",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "romenia",
+            "slug": "camaroes-romenia-1990-06-14",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-14 12:00:00",
+            "venue": "Stadio San Nicola, Bari",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Roger Milla",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Roger Milla",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Gavril Balint",
+                    "penalty": false,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "romenia",
+            "slug": "argentina-romenia-1990-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-18 16:00:00",
+            "venue": "Stadio San Paolo, Naples",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Pedro Monzón",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Gavril Balint",
+                    "penalty": false,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "uniao-sovietica",
+            "slug": "camaroes-uniao-sovietica-1990-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1990-06-18 16:00:00",
+            "venue": "Stadio San Nicola, Bari",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 4
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Oleh Protasov",
+                    "penalty": false,
+                    "team": "uniao-sovietica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Andrei Zygmantovich",
+                    "penalty": false,
+                    "team": "uniao-sovietica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Oleksandr Zavarov",
+                    "penalty": false,
+                    "team": "uniao-sovietica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Igor Dobrovolski",
+                    "penalty": false,
+                    "team": "uniao-sovietica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "suecia",
+            "slug": "brasil-suecia-1990-06-10",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-10 16:00:00",
+            "venue": "Stadio Delle Alpi, Turin",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Careca",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Careca",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Tomas Brolin",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "escocia",
+            "slug": "costa-rica-escocia-1990-06-11",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-11 12:00:00",
+            "venue": "Stadio Luigi Ferraris, Genoa",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Juan Cayasso",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "costa-rica",
+            "slug": "brasil-costa-rica-1990-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-16 12:00:00",
+            "venue": "Stadio Delle Alpi, Turin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Müller (footballer, born 1966)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "escocia",
+            "slug": "suecia-escocia-1990-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-16 16:00:00",
+            "venue": "Stadio Luigi Ferraris, Genoa",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Glenn Strömberg",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Stuart McCall",
+                    "penalty": false,
+                    "team": "escocia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Mo Johnston",
+                    "penalty": true,
+                    "team": "escocia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "escocia",
+            "slug": "brasil-escocia-1990-06-20",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-20 16:00:00",
+            "venue": "Stadio Delle Alpi, Turin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Müller (footballer, born 1966)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "costa-rica",
+            "slug": "suecia-costa-rica-1990-06-20",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1990-06-20 16:00:00",
+            "venue": "Stadio Luigi Ferraris, Genoa",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Johnny Ekström",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Róger Flores",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Hernán Medford",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "emirados-arabes-unidos",
+            "away_team": "colombia",
+            "slug": "emirados-arabes-unidos-colombia-1990-06-09",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-09 12:00:00",
+            "venue": "Stadio Renato Dall'Ara, Bologna",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Bernardo Redín",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Carlos Valderrama",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "iugoslavia",
+            "slug": "alemanha-ocidental-iugoslavia-1990-06-10",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-10 16:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Lothar Matthäus",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Lothar Matthäus",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Rudi Völler",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Davor Jozić",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "iugoslavia",
+            "away_team": "colombia",
+            "slug": "iugoslavia-colombia-1990-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-14 12:00:00",
+            "venue": "Stadio Renato Dall'Ara, Bologna",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Davor Jozić",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "emirados-arabes-unidos",
+            "slug": "alemanha-ocidental-emirados-arabes-unidos-1990-06-15",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-15 16:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 5,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Rudi Völler",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Rudi Völler",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Lothar Matthäus",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Uwe Bein",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Khalid Ismaïl",
+                    "penalty": false,
+                    "team": "emirados-arabes-unidos"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "colombia",
+            "slug": "alemanha-ocidental-colombia-1990-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-19 12:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Pierre Littbarski",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Freddy Rincón",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "iugoslavia",
+            "away_team": "emirados-arabes-unidos",
+            "slug": "iugoslavia-emirados-arabes-unidos-1990-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1990-06-19 12:00:00",
+            "venue": "Stadio Renato Dall'Ara, Bologna",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Safet Sušić",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Darko Pančev",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Darko Pančev",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Robert Prosinečki",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Ali Thani Jumaa",
+                    "penalty": false,
+                    "team": "emirados-arabes-unidos"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "republica-da-coreia",
+            "slug": "belgica-republica-da-coreia-1990-06-12",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-12 12:00:00",
+            "venue": "Stadio Marc'Antonio Bentegodi, Verona",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Marc Degryse",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Michel De Wolf",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "espanha",
+            "slug": "uruguai-espanha-1990-06-13",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-13 12:00:00",
+            "venue": "Stadio Friuli, Udine",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "uruguai",
+            "slug": "belgica-uruguai-1990-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-17 16:00:00",
+            "venue": "Stadio Marc'Antonio Bentegodi, Verona",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 15,
+                    "player": "Lei Clijsters",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Enzo Scifo",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Jan Ceulemans",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Pablo Bengoechea",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "espanha",
+            "slug": "republica-da-coreia-espanha-1990-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-17 16:00:00",
+            "venue": "Stadio Friuli, Udine",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Hwangbo Kwan",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Míchel (footballer, born 1963)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Míchel (footballer, born 1963)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Míchel (footballer, born 1963)",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "espanha",
+            "slug": "belgica-espanha-1990-06-21",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-21 12:00:00",
+            "venue": "Stadio Marc'Antonio Bentegodi, Verona",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Patrick Vervoort",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Míchel (footballer, born 1963)",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Alberto Górriz",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "uruguai",
+            "slug": "republica-da-coreia-uruguai-1990-06-21",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1990-06-21 12:00:00",
+            "venue": "Stadio Friuli, Udine",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Daniel Fonseca",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "irlanda",
+            "slug": "inglaterra-irlanda-1990-06-11",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-11 16:00:00",
+            "venue": "Stadio Sant'Elia, Cagliari",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Gary Lineker",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Kevin Sheedy (Irish footballer)",
+                    "penalty": false,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "egito",
+            "slug": "holanda-egito-1990-06-12",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-12 16:00:00",
+            "venue": "Stadio La Favorita, Palermo",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Wim Kieft",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Magdi Abdelghani",
+                    "penalty": true,
+                    "team": "egito"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "holanda",
+            "slug": "inglaterra-holanda-1990-06-16",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-16 16:00:00",
+            "venue": "Stadio Sant'Elia, Cagliari",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "egito",
+            "slug": "irlanda-egito-1990-06-17",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-17 12:00:00",
+            "venue": "Stadio La Favorita, Palermo",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "egito",
+            "slug": "inglaterra-egito-1990-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-21 16:00:00",
+            "venue": "Stadio Sant'Elia, Cagliari",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Mark Wright (footballer, born 1963)",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "holanda",
+            "slug": "irlanda-holanda-1990-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1990-06-21 16:00:00",
+            "venue": "Stadio La Favorita, Palermo",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Niall Quinn",
+                    "penalty": false,
+                    "team": "irlanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Ruud Gullit",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "colombia",
+            "slug": "camaroes-colombia-1990-06-23",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-23 12:00:00",
+            "venue": "Stadio San Paolo, Naples",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 106,
+                    "player": "Roger Milla",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 108,
+                    "player": "Roger Milla",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 115,
+                    "player": "Bernardo Redín",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "tchecoslovaquia",
+            "away_team": "costa-rica",
+            "slug": "tchecoslovaquia-costa-rica-1990-06-23",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-23 16:00:00",
+            "venue": "Stadio San Nicola, Bari",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Tomáš Skuhravý",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Tomáš Skuhravý",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Tomáš Skuhravý",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Luboš Kubík",
+                    "penalty": false,
+                    "team": "tchecoslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Rónald González Brenes",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "argentina",
+            "slug": "brasil-argentina-1990-06-24",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-24 12:00:00",
+            "venue": "Stadio Delle Alpi, Turin",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Claudio Caniggia",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "holanda",
+            "slug": "alemanha-ocidental-holanda-1990-06-24",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-24 16:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Andreas Brehme",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Ronald Koeman",
+                    "penalty": true,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "romenia",
+            "slug": "irlanda-romenia-1990-06-25",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-25 12:00:00",
+            "venue": "Stadio Luigi Ferraris, Genoa",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 5,
+                "away": 4
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "italia",
+            "away_team": "uruguai",
+            "slug": "italia-uruguai-1990-06-25",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-25 16:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Salvatore Schillaci",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Aldo Serena",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "iugoslavia",
+            "slug": "espanha-iugoslavia-1990-06-26",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-26 12:00:00",
+            "venue": "Stadio Marc'Antonio Bentegodi, Verona",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Julio Salinas",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Dragan Stojković",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 93,
+                    "player": "Dragan Stojković",
+                    "penalty": false,
+                    "team": "iugoslavia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "belgica",
+            "slug": "inglaterra-belgica-1990-06-26",
+            "stage": "round_of_16",
+            "starts_at": "1990-06-26 16:00:00",
+            "venue": "Stadio Renato Dall'Ara, Bologna",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 119,
+                    "player": "David Platt (footballer)",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "iugoslavia",
+            "slug": "argentina-iugoslavia-1990-06-30",
+            "stage": "quarter_final",
+            "starts_at": "1990-06-30 12:00:00",
+            "venue": "Stadio Comunale, Florence",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "italia",
+            "slug": "irlanda-italia-1990-06-30",
+            "stage": "quarter_final",
+            "starts_at": "1990-06-30 16:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Salvatore Schillaci",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "tchecoslovaquia",
+            "away_team": "alemanha-ocidental",
+            "slug": "tchecoslovaquia-alemanha-ocidental-1990-07-01",
+            "stage": "quarter_final",
+            "starts_at": "1990-07-01 12:00:00",
+            "venue": "San Siro, Milan",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Lothar Matthäus",
+                    "penalty": true,
+                    "team": "alemanha-ocidental"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "inglaterra",
+            "slug": "camaroes-inglaterra-1990-07-01",
+            "stage": "quarter_final",
+            "starts_at": "1990-07-01 16:00:00",
+            "venue": "Stadio San Paolo, Naples",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Emmanuel Kundé",
+                    "penalty": true,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Eugène Ekéké",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "David Platt (footballer)",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Gary Lineker",
+                    "penalty": true,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 105,
+                    "player": "Gary Lineker",
+                    "penalty": true,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "italia",
+            "slug": "argentina-italia-1990-07-03",
+            "stage": "semi_final",
+            "starts_at": "1990-07-03 15:00:00",
+            "venue": "Stadio San Paolo, Naples",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 3
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Claudio Caniggia",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Salvatore Schillaci",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "inglaterra",
+            "slug": "alemanha-ocidental-inglaterra-1990-07-04",
+            "stage": "semi_final",
+            "starts_at": "1990-07-04 15:00:00",
+            "venue": "Stadio delle Alpi, Turin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 3
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Andreas Brehme",
+                    "penalty": false,
+                    "team": "alemanha-ocidental"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Gary Lineker",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "inglaterra",
+            "slug": "italia-inglaterra-1990-07-07",
+            "stage": "third_place",
+            "starts_at": "1990-07-07 15:00:00",
+            "venue": "Stadio San Nicola, Bari",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Salvatore Schillaci",
+                    "penalty": true,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "David Platt (footballer)",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha-ocidental",
+            "away_team": "argentina",
+            "slug": "alemanha-ocidental-argentina-1990-07-08",
+            "stage": "final",
+            "starts_at": "1990-07-08 15:00:00",
+            "venue": "Stadio Olimpico, Rome",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 1990 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Andreas Brehme",
+                    "penalty": true,
+                    "team": "alemanha-ocidental"
+                }
+            ]
+        }
+    ]
+}

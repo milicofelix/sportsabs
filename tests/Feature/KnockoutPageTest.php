@@ -98,6 +98,23 @@ class KnockoutPageTest extends TestCase
         $this->assertSame('suica', $j90['home']['slug']);
     }
 
+    public function test_it_blocks_knockout_score_updates_for_historical_competitions(): void
+    {
+        $competition = $this->createCompetition();
+        $competition->update(['season' => '1998']);
+
+        $this->post("/mata-mata/{$competition->slug}/placar", [
+            'code' => 'J73',
+            'home_score' => 2,
+            'away_score' => 1,
+        ])->assertSessionHasErrors('score');
+
+        $this->assertDatabaseMissing('matches', [
+            'competition_id' => $competition->id,
+            'slug' => 'knockout-j73',
+        ]);
+    }
+
     public function test_it_does_not_resolve_third_place_slots_before_candidate_groups_are_complete(): void
     {
         $competition = $this->createCompetition();

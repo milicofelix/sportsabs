@@ -296,6 +296,96 @@ class KnockoutBracket
     private function officialThirdPlaceAllocationMap(): array
     {
         return [
+            'ABCD' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'A',
+                '1D' => 'B',
+            ],
+            'ABCE' => [
+                '1A' => 'C',
+                '1B' => 'A',
+                '1C' => 'B',
+                '1D' => 'E',
+            ],
+            'ABCF' => [
+                '1A' => 'C',
+                '1B' => 'A',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'ABDE' => [
+                '1A' => 'D',
+                '1B' => 'A',
+                '1C' => 'B',
+                '1D' => 'E',
+            ],
+            'ABDF' => [
+                '1A' => 'D',
+                '1B' => 'A',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'ABEF' => [
+                '1A' => 'E',
+                '1B' => 'A',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'ACDE' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'A',
+                '1D' => 'E',
+            ],
+            'ACDF' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'A',
+                '1D' => 'F',
+            ],
+            'ACEF' => [
+                '1A' => 'C',
+                '1B' => 'A',
+                '1C' => 'F',
+                '1D' => 'E',
+            ],
+            'ADEF' => [
+                '1A' => 'D',
+                '1B' => 'A',
+                '1C' => 'F',
+                '1D' => 'E',
+            ],
+            'BCDE' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'B',
+                '1D' => 'E',
+            ],
+            'BCDF' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'BCEF' => [
+                '1A' => 'E',
+                '1B' => 'C',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'BDEF' => [
+                '1A' => 'E',
+                '1B' => 'D',
+                '1C' => 'B',
+                '1D' => 'F',
+            ],
+            'CDEF' => [
+                '1A' => 'C',
+                '1B' => 'D',
+                '1C' => 'F',
+                '1D' => 'E',
+            ],
             'BDEFIJKL' => [
                 '1A' => 'E',
                 '1B' => 'J',
@@ -392,11 +482,219 @@ class KnockoutBracket
 
     private function definitionsForCompetition(Competition $competition): array
     {
+        if ((int) $competition->season === 1994 || str_contains($competition->slug, '1994')) {
+            return $this->worldCup1994Definitions();
+        }
+
+        if ((int) $competition->season === 1990 || str_contains($competition->slug, '1990')) {
+            return $this->worldCup1990Definitions();
+        }
+
+        if ((int) $competition->season === 1998 || str_contains($competition->slug, '1998')) {
+            return $this->worldCup1998Definitions();
+        }
+
+        if ((int) $competition->season === 2002 || str_contains($competition->slug, '2002')) {
+            return $this->worldCup2002Definitions();
+        }
+
+        if ((int) $competition->season === 2006 || str_contains($competition->slug, '2006')) {
+            return $this->worldCup2006Definitions();
+        }
+
+        if ((int) $competition->season === 2010 || str_contains($competition->slug, '2010')) {
+            return $this->worldCup2010Definitions();
+        }
+
+        if ((int) $competition->season === 2014 || str_contains($competition->slug, '2014')) {
+            return $this->worldCup2014Definitions();
+        }
+
+        if ((int) $competition->season === 2018 || str_contains($competition->slug, '2018')) {
+            return $this->worldCup2018Definitions();
+        }
+
         if ((int) $competition->season === 2022 || str_contains($competition->slug, '2022')) {
             return $this->worldCup2022Definitions();
         }
 
         return $this->worldCup2026Definitions();
+    }
+
+    private function worldCup1994Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'alemanha-belgica-1994-07-02', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '3ABF', 'starts_at' => '1994-07-02 14:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'espanha-suica-1994-07-02', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '2C', 'away' => '2A', 'starts_at' => '1994-07-02 05:30:00'],
+            ['code' => 'J51', 'stored_slug' => 'arabia-saudita-suecia-1994-07-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '2F', 'away' => '2B', 'starts_at' => '1994-07-03 14:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'romenia-argentina-1994-07-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '3CDE', 'starts_at' => '1994-07-03 05:30:00'],
+            ['code' => 'J53', 'stored_slug' => 'holanda-irlanda-1994-07-04', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '1994-07-04 13:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'brasil-eua-1994-07-04', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '3ACD', 'starts_at' => '1994-07-04 16:30:00'],
+            ['code' => 'J55', 'stored_slug' => 'nigeria-italia-1994-07-05', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '3BEF', 'starts_at' => '1994-07-05 02:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'mexico-bulgaria-1994-07-05', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2D', 'starts_at' => '1994-07-05 05:30:00'],
+            ['code' => 'J57', 'stored_slug' => 'italia-espanha-1994-07-09', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W50', 'starts_at' => '1994-07-09 13:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'holanda-brasil-1994-07-09', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '1994-07-09 04:30:00'],
+            ['code' => 'J59', 'stored_slug' => 'bulgaria-alemanha-1994-07-10', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W56', 'away' => 'W49', 'starts_at' => '1994-07-10 13:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'romenia-suecia-1994-07-10', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W52', 'away' => 'W51', 'starts_at' => '1994-07-10 16:30:00'],
+            ['code' => 'J61', 'stored_slug' => 'bulgaria-italia-1994-07-13', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W57', 'starts_at' => '1994-07-13 05:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'suecia-brasil-1994-07-13', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W60', 'away' => 'W58', 'starts_at' => '1994-07-13 08:30:00'],
+            ['code' => 'J63', 'stored_slug' => 'suecia-bulgaria-1994-07-16', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L62', 'away' => 'L61', 'starts_at' => '1994-07-16 16:30:00'],
+            ['code' => 'J64', 'stored_slug' => 'brasil-italia-1994-07-17', 'round' => 'final', 'stage' => 'final', 'home' => 'W62', 'away' => 'W61', 'starts_at' => '1994-07-17 16:30:00'],
+        ];
+    }
+
+    private function worldCup1990Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'camaroes-colombia-1990-06-23', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '3ACD', 'starts_at' => '1990-06-23 12:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'tchecoslovaquia-costa-rica-1990-06-23', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '2A', 'away' => '2C', 'starts_at' => '1990-06-23 16:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'brasil-argentina-1990-06-24', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '3ABF', 'starts_at' => '1990-06-24 12:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'alemanha-ocidental-holanda-1990-06-24', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '3BEF', 'starts_at' => '1990-06-24 16:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'irlanda-romenia-1990-06-25', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '2F', 'away' => '2B', 'starts_at' => '1990-06-25 12:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'italia-uruguai-1990-06-25', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '3CDE', 'starts_at' => '1990-06-25 16:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'espanha-iugoslavia-1990-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2D', 'starts_at' => '1990-06-26 12:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'inglaterra-belgica-1990-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '1990-06-26 16:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'argentina-iugoslavia-1990-06-30', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W55', 'starts_at' => '1990-06-30 12:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'irlanda-italia-1990-06-30', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '1990-06-30 16:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'tchecoslovaquia-alemanha-ocidental-1990-07-01', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W50', 'away' => 'W52', 'starts_at' => '1990-07-01 12:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'camaroes-inglaterra-1990-07-01', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W56', 'starts_at' => '1990-07-01 16:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'argentina-italia-1990-07-03', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '1990-07-03 15:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'alemanha-ocidental-inglaterra-1990-07-04', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '1990-07-04 15:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'italia-inglaterra-1990-07-07', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '1990-07-07 15:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'alemanha-ocidental-argentina-1990-07-08', 'round' => 'final', 'stage' => 'final', 'home' => 'W62', 'away' => 'W61', 'starts_at' => '1990-07-08 15:00:00'],
+        ];
+    }
+
+    private function worldCup1998Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'italia-noruega-1998-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '1998-06-27 11:30:00'],
+            ['code' => 'J50', 'stored_slug' => 'brasil-chile-1998-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '1998-06-27 16:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'franca-paraguai-1998-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '1998-06-28 11:30:00'],
+            ['code' => 'J52', 'stored_slug' => 'nigeria-dinamarca-1998-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '1998-06-28 16:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'alemanha-mexico-1998-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '1998-06-29 11:30:00'],
+            ['code' => 'J54', 'stored_slug' => 'holanda-iugoslavia-1998-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '1998-06-29 16:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'romenia-croacia-1998-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '1998-06-30 11:30:00'],
+            ['code' => 'J56', 'stored_slug' => 'argentina-inglaterra-1998-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '1998-06-30 16:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'italia-franca-1998-07-03', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W51', 'starts_at' => '1998-07-03 11:30:00'],
+            ['code' => 'J58', 'stored_slug' => 'brasil-dinamarca-1998-07-03', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W50', 'away' => 'W52', 'starts_at' => '1998-07-03 16:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'holanda-argentina-1998-07-04', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W54', 'away' => 'W56', 'starts_at' => '1998-07-04 11:30:00'],
+            ['code' => 'J60', 'stored_slug' => 'alemanha-croacia-1998-07-04', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W55', 'starts_at' => '1998-07-04 16:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'brasil-holanda-1998-07-07', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W58', 'away' => 'W59', 'starts_at' => '1998-07-07 16:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'franca-croacia-1998-07-08', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W60', 'starts_at' => '1998-07-08 16:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'holanda-croacia-1998-07-11', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '1998-07-11 16:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'brasil-franca-1998-07-12', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '1998-07-12 16:00:00'],
+        ];
+    }
+
+    private function worldCup2002Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'alemanha-paraguai-2002-06-15', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2B', 'starts_at' => '2002-06-15 03:30:00'],
+            ['code' => 'J50', 'stored_slug' => 'dinamarca-inglaterra-2002-06-15', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2F', 'starts_at' => '2002-06-15 08:30:00'],
+            ['code' => 'J51', 'stored_slug' => 'suecia-senegal-2002-06-16', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2A', 'starts_at' => '2002-06-16 03:30:00'],
+            ['code' => 'J52', 'stored_slug' => 'espanha-irlanda-2002-06-16', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2E', 'starts_at' => '2002-06-16 08:30:00'],
+            ['code' => 'J53', 'stored_slug' => 'mexico-eua-2002-06-17', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2D', 'starts_at' => '2002-06-17 03:30:00'],
+            ['code' => 'J54', 'stored_slug' => 'brasil-belgica-2002-06-17', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2H', 'starts_at' => '2002-06-17 08:30:00'],
+            ['code' => 'J55', 'stored_slug' => 'japao-turquia-2002-06-18', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2C', 'starts_at' => '2002-06-18 03:30:00'],
+            ['code' => 'J56', 'stored_slug' => 'republica-da-coreia-italia-2002-06-18', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2G', 'starts_at' => '2002-06-18 08:30:00'],
+            ['code' => 'J57', 'stored_slug' => 'inglaterra-brasil-2002-06-21', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W50', 'away' => 'W54', 'starts_at' => '2002-06-21 03:30:00'],
+            ['code' => 'J58', 'stored_slug' => 'alemanha-eua-2002-06-21', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W53', 'starts_at' => '2002-06-21 08:30:00'],
+            ['code' => 'J59', 'stored_slug' => 'espanha-republica-da-coreia-2002-06-22', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W52', 'away' => 'W56', 'starts_at' => '2002-06-22 03:30:00'],
+            ['code' => 'J60', 'stored_slug' => 'senegal-turquia-2002-06-22', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W55', 'starts_at' => '2002-06-22 08:30:00'],
+            ['code' => 'J61', 'stored_slug' => 'alemanha-republica-da-coreia-2002-06-25', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W58', 'away' => 'W59', 'starts_at' => '2002-06-25 08:30:00'],
+            ['code' => 'J62', 'stored_slug' => 'brasil-turquia-2002-06-26', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W60', 'starts_at' => '2002-06-26 08:30:00'],
+            ['code' => 'J63', 'stored_slug' => 'republica-da-coreia-turquia-2002-06-29', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2002-06-29 08:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'alemanha-brasil-2002-06-30', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2002-06-30 08:00:00'],
+        ];
+    }
+
+    private function worldCup2006Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'alemanha-suecia-2006-06-24', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '2006-06-24 12:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'argentina-mexico-2006-06-24', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '2006-06-24 16:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'inglaterra-equador-2006-06-25', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '2006-06-25 12:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'portugal-holanda-2006-06-25', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '2006-06-25 16:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'italia-australia-2006-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '2006-06-26 12:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'suica-ucrania-2006-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '2006-06-26 16:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'brasil-gana-2006-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '2006-06-27 12:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'espanha-franca-2006-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '2006-06-27 16:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'alemanha-argentina-2006-06-30', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W50', 'starts_at' => '2006-06-30 12:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'italia-ucrania-2006-06-30', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '2006-06-30 16:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'inglaterra-portugal-2006-07-01', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W52', 'starts_at' => '2006-07-01 12:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'brasil-franca-2006-07-01', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W56', 'starts_at' => '2006-07-01 16:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'alemanha-italia-2006-07-04', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '2006-07-04 16:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'portugal-franca-2006-07-05', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '2006-07-05 16:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'alemanha-portugal-2006-07-08', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2006-07-08 16:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'italia-franca-2006-07-09', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2006-07-09 15:00:00'],
+        ];
+    }
+
+    private function worldCup2010Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'uruguai-republica-da-coreia-2010-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '2010-06-26 11:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'eua-gana-2010-06-26', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '2010-06-26 15:30:00'],
+            ['code' => 'J51', 'stored_slug' => 'alemanha-inglaterra-2010-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '2010-06-27 11:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'argentina-mexico-2010-06-27', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '2010-06-27 15:30:00'],
+            ['code' => 'J53', 'stored_slug' => 'holanda-eslovaquia-2010-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '2010-06-28 11:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'brasil-chile-2010-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '2010-06-28 15:30:00'],
+            ['code' => 'J55', 'stored_slug' => 'paraguai-japao-2010-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '2010-06-29 11:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'espanha-portugal-2010-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '2010-06-29 15:30:00'],
+            ['code' => 'J57', 'stored_slug' => 'holanda-brasil-2010-07-02', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '2010-07-02 11:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'uruguai-gana-2010-07-02', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W50', 'starts_at' => '2010-07-02 15:30:00'],
+            ['code' => 'J59', 'stored_slug' => 'argentina-alemanha-2010-07-03', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W52', 'starts_at' => '2010-07-03 11:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'paraguai-espanha-2010-07-03', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W56', 'starts_at' => '2010-07-03 15:30:00'],
+            ['code' => 'J61', 'stored_slug' => 'uruguai-holanda-2010-07-06', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '2010-07-06 15:30:00'],
+            ['code' => 'J62', 'stored_slug' => 'alemanha-espanha-2010-07-07', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '2010-07-07 15:30:00'],
+            ['code' => 'J63', 'stored_slug' => 'uruguai-alemanha-2010-07-10', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2010-07-10 15:30:00'],
+            ['code' => 'J64', 'stored_slug' => 'holanda-espanha-2010-07-11', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2010-07-11 15:30:00'],
+        ];
+    }
+
+    private function worldCup2014Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'brasil-chile-2014-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '2014-06-28 13:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'colombia-uruguai-2014-06-28', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '2014-06-28 17:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'holanda-mexico-2014-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '2014-06-29 13:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'costa-rica-grecia-2014-06-29', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '2014-06-29 17:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'franca-nigeria-2014-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '2014-06-30 13:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'alemanha-argelia-2014-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '2014-06-30 17:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'argentina-suica-2014-07-01', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '2014-07-01 13:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'belgica-eua-2014-07-01', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '2014-07-01 17:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'franca-alemanha-2014-07-04', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '2014-07-04 13:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'brasil-colombia-2014-07-04', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W50', 'starts_at' => '2014-07-04 17:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'argentina-belgica-2014-07-05', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W56', 'starts_at' => '2014-07-05 13:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'holanda-costa-rica-2014-07-05', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W52', 'starts_at' => '2014-07-05 17:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'brasil-alemanha-2014-07-08', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '2014-07-08 17:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'holanda-argentina-2014-07-09', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '2014-07-09 17:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'brasil-holanda-2014-07-12', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2014-07-12 17:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'alemanha-argentina-2014-07-13', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2014-07-13 16:00:00'],
+        ];
+    }
+
+    private function worldCup2018Definitions(): array
+    {
+        return [
+            ['code' => 'J49', 'stored_slug' => 'franca-argentina-2018-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1C', 'away' => '2D', 'starts_at' => '2018-06-30 11:00:00'],
+            ['code' => 'J50', 'stored_slug' => 'uruguai-portugal-2018-06-30', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1A', 'away' => '2B', 'starts_at' => '2018-06-30 15:00:00'],
+            ['code' => 'J51', 'stored_slug' => 'espanha-russia-2018-07-01', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1B', 'away' => '2A', 'starts_at' => '2018-07-01 11:00:00'],
+            ['code' => 'J52', 'stored_slug' => 'croacia-dinamarca-2018-07-01', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1D', 'away' => '2C', 'starts_at' => '2018-07-01 15:00:00'],
+            ['code' => 'J53', 'stored_slug' => 'brasil-mexico-2018-07-02', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1E', 'away' => '2F', 'starts_at' => '2018-07-02 12:00:00'],
+            ['code' => 'J54', 'stored_slug' => 'belgica-japao-2018-07-02', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1G', 'away' => '2H', 'starts_at' => '2018-07-02 15:00:00'],
+            ['code' => 'J55', 'stored_slug' => 'suecia-suica-2018-07-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1F', 'away' => '2E', 'starts_at' => '2018-07-03 11:00:00'],
+            ['code' => 'J56', 'stored_slug' => 'colombia-inglaterra-2018-07-03', 'round' => 'round_of_16', 'stage' => 'round_of_16', 'home' => '1H', 'away' => '2G', 'starts_at' => '2018-07-03 15:00:00'],
+            ['code' => 'J57', 'stored_slug' => 'uruguai-franca-2018-07-06', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W49', 'away' => 'W50', 'starts_at' => '2018-07-06 11:00:00'],
+            ['code' => 'J58', 'stored_slug' => 'brasil-belgica-2018-07-06', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W53', 'away' => 'W54', 'starts_at' => '2018-07-06 15:00:00'],
+            ['code' => 'J59', 'stored_slug' => 'suecia-inglaterra-2018-07-07', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W55', 'away' => 'W56', 'starts_at' => '2018-07-07 12:00:00'],
+            ['code' => 'J60', 'stored_slug' => 'russia-croacia-2018-07-07', 'round' => 'quarter_final', 'stage' => 'quarter_final', 'home' => 'W51', 'away' => 'W52', 'starts_at' => '2018-07-07 15:00:00'],
+            ['code' => 'J61', 'stored_slug' => 'franca-belgica-2018-07-10', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W57', 'away' => 'W58', 'starts_at' => '2018-07-10 15:00:00'],
+            ['code' => 'J62', 'stored_slug' => 'croacia-inglaterra-2018-07-11', 'round' => 'semi_final', 'stage' => 'semi_final', 'home' => 'W59', 'away' => 'W60', 'starts_at' => '2018-07-11 15:00:00'],
+            ['code' => 'J63', 'stored_slug' => 'belgica-inglaterra-2018-07-14', 'round' => 'third_place', 'stage' => 'third_place', 'home' => 'L61', 'away' => 'L62', 'starts_at' => '2018-07-14 11:00:00'],
+            ['code' => 'J64', 'stored_slug' => 'franca-croacia-2018-07-15', 'round' => 'final', 'stage' => 'final', 'home' => 'W61', 'away' => 'W62', 'starts_at' => '2018-07-15 12:00:00'],
+        ];
     }
 
     private function worldCup2022Definitions(): array

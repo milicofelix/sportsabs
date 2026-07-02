@@ -1,0 +1,4873 @@
+{
+    "competition_slug": "copa-do-mundo-2006",
+    "source": {
+        "name": "2006 FIFA World Cup squads",
+        "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
+    },
+    "teams": [
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Alexandre Guimarães"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Álvaro Mesén",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jervis Drummond",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Marín",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michael Umaña",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gilberto Martínez",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Danny Fonseca",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Bolaños",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mauricio Solís",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Paulo Wanchope",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Walter Centeno",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rónald Gómez",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Leonardo González",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kurt Bernard",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Randall Azofeifa",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Harold Wallace",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Hernández",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gabriel Badilla",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Francisco Porras",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Álvaro Saborío",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Douglas Sequeira",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Víctor Núñez",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michael Rodríguez",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Wardy Alfaro",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Luis Fernando Suárez"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Edwin Villafuerte",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jorge Guagua",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Iván Hurtado",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ulises de la Cruz",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Luis Perlaza",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Patricio Urrutia",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christian Lara",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Edison Méndez",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Félix Borja",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Iván Kaviedes",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Agustín Delgado",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cristian Mora",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Paúl Ambrosi",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Segundo Castillo",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marlon Ayoví",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Antonio Valencia",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Giovanny Espinoza",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Néicer Reasco",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Saritama",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Edwin Tenorio",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carlos Tenorio",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Damián Lanza",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Christian Benítez",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Jürgen Klinsmann"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jens Lehmann",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marcell Jansen",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Arne Friedrich",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Robert Huth",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Sebastian Kehl",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jens Nowotny",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bastian Schweinsteiger",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Torsten Frings",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mike Hanke",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Oliver Neuville",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Miroslav Klose",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Oliver Kahn",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Michael Ballack",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gerald Asamoah",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thomas Hitzlsperger",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Philipp Lahm",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Per Mertesacker",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tim Borowski",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bernd Schneider",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lukas Podolski",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christoph Metzelder",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Odonkor",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Timo Hildebrand",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo A",
+            "coach": {
+                "name": "Paweł Janas"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Artur Boruc",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mariusz Jop",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Seweryn Gancarczyk",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marcin Baszczyński",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kamil Kosowski",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacek Bąk",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Radosław Sobolewski",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jacek Krzynówek",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Maciej Żurawski",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mirosław Szymkowiak",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Grzegorz Rasiak",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tomasz Kuszczak",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sebastian Mila",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Michał Żewłakow",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ebi Smolarek",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Arkadiusz Radomski",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dariusz Dudka",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mariusz Lewandowski",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bartosz Bosacki",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Piotr Giza",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ireneusz Jeleń",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Łukasz Fabiański",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Paweł Brożek",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Sven-Göran Eriksson"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Paul Robinson",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gary Neville",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ashley Cole",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Steven Gerrard",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rio Ferdinand",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Terry",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Beckham",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Frank Lampard",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Wayne Rooney",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michael Owen",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Joe Cole",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sol Campbell",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David James",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Wayne Bridge",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jamie Carragher",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Owen Hargreaves",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jermaine Jenas",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Michael Carrick",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Aaron Lennon",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stewart Downing",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Peter Crouch",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Scott Carson",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Theo Walcott",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Aníbal Ruiz"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Justo Villar",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jorge Núñez",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Delio Toledo",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Gamarra",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julio César Cáceres",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Bonet",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Salvador Cabañas",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Édgar Barreto",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roque Santa Cruz",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Roberto Acuña",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Diego Gavilán",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Derlis Gómez",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Carlos Paredes",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paulo da Silva",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Julio César Manzur",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cristian Riveros",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José Montiel",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nelson Haedo Valdez",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Julio dos Santos",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dante López",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Denis Caniza",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aldo Bobadilla",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Nelson Cuevas",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Lars Lagerbäck"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Andreas Isaksson",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mikael Nilsson",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Olof Mellberg",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Teddy Lučić",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Erik Edman",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tobias Linderoth",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Niclas Alexandersson",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Anders Svensson",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Freddie Ljungberg",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zlatan Ibrahimović",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Henrik Larsson",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Alvbåge",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Petter Hansson",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fredrik Stenman",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Karl Svensson",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Källström",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Johan Elmander",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mattias Jonson",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Daniel Andersson",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Marcus Allbäck",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Christian Wilhelmsson",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Markus Rosenberg",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rami Shaaban",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Trinidad e Tobago",
+            "slug": "trinidad-e-tobago",
+            "short_name": "TRI",
+            "country_code": "TRI",
+            "flag": "🇹🇹",
+            "group": "Grupo B",
+            "coach": {
+                "name": "Leo Beenhakker"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Shaka Hislop",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ian Cox",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Avery John",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marvin Andrews",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Brent Sancho",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dennis Lawrence",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Chris Birchall",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cyd Gray",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Aurtis Whitley",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Russell Latapy",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carlos Edwards",
+                    "position": "Defensor",
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Collin Samuel",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Cornell Glen",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Stern John",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kenwyne Jones",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Evans Wise",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "David Atiba Charles",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Densill Theobald",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dwight Yorke",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jason Scotland",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kelvin Jack",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Clayton Ince",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Anthony Wolfe",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo C",
+            "coach": {
+                "name": "José Pekerman"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Roberto Abbondanzieri",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Roberto Ayala",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan Pablo Sorín",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabricio Coloccini",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Esteban Cambiasso",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Gabriel Heinze",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Javier Saviola",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Javier Mascherano",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Hernán Crespo",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Juan Román Riquelme",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Carlos Tevez",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Leo Franco",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Lionel Scaloni",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rodrigo Palacio",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gabriel Milito",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pablo Aimar",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Leandro Cufré",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Maxi Rodríguez",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lionel Messi",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Julio Cruz",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Nicolás Burdisso",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lucho González",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oscar Ustari",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Costa do Marfim",
+            "slug": "costa-do-marfim",
+            "short_name": "CIV",
+            "country_code": "CIV",
+            "flag": "🇨🇮",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Henri Michel"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Jean-Jacques Tizié",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kanga Akalé",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Arthur Boka",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kolo Touré",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Didier Zokora",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Blaise Kouassi",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emerse Faé",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bonaventure Kalou",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Arouna Koné",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gilles Yapi Yapo",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Didier Drogba",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Abdoulaye Méïté",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Zoro",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bakari Koné",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Aruna Dindane",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gérard Gnanhouan",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cyril Domoraud",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Abdul Kader Keïta",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Yaya Touré",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Guy Demel",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emmanuel Eboué",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Romaric",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Boubacar Barry",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Marco van Basten"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Edwin van der Sar",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kew Jaliens",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Khalid Boulahrouz",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joris Mathijsen",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Giovanni van Bronckhorst",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Denny Landzaat",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dirk Kuyt",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Phillip Cocu",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ruud van Nistelrooy",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rafael van der Vaart",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Arjen Robben",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jan Kromkamp",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "André Ooijer",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Heitinga",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tim de Cler",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hedwiges Maduro",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robin van Persie",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mark van Bommel",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jan Vennegoor of Hesselink",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Wesley Sneijder",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ryan Babel",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Henk Timmer",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Maarten Stekelenburg",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Sérvia e Montenegro",
+            "slug": "servia-e-montenegro",
+            "short_name": "SCG",
+            "country_code": "SCG",
+            "flag": "🇷🇸",
+            "group": "Grupo C",
+            "coach": {
+                "name": "Ilija Petković"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Dragoslav Jevrić",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ivan Ergić",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ivica Dragutinović",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Igor Duljaj",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nemanja Vidić",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Goran Gavrančić",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ognjen Koroman",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mateja Kežman",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Savo Milošević",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Dejan Stanković",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Predrag Đorđević",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oliver Kovačević",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Dušan Basta",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nenad Đorđević",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Milan Dudić",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dušan Petković[29]",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Albert Nađ",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zvonimir Vukić",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nikola Žigić",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mladen Krstajić",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Danijel Ljuboja",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Saša Ilić",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vladimir Stojković",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Angola",
+            "slug": "angola",
+            "short_name": "ANG",
+            "country_code": "ANG",
+            "flag": "🇦🇴",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Luis Oliveira Gonçalves"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "João Ricardo",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marco Airosa",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jamba",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lebo Lebo",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kali",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Miloy",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Paulo Figueiredo",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "André Macanga",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mantorras",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Akwá",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mateus",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lamá",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Edson Nobre",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mendonça",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rui Marques",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Flávio",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zé Kalanga",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Love",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Titi Buengo",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Locó",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Delgado",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mário Hipólito",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marco Abreu",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Branko Ivanković"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ebrahim Mirzapour",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mehdi Mahdavikia",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sohrab Bakhtiarizadeh",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yahya Golmohammadi",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rahman Rezaei",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Javad Nekounam",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ferydoon Zandi",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ali Karimi",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vahid Hashemian",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ali Daei",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rasoul Khatibi",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hassan Roudbarian",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hossein Kaebi",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andranik Teymourian",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Arash Borhani",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Reza Enayati",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Javad Kazemian",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Moharram Navidkia",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Amir Hossein Sadeghi",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mohammad Nosrati",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mehrzad Madanchi",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vahid Talebloo",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Masoud Shojaei",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Ricardo La Volpe"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Oswaldo Sánchez",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Claudio Suárez",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Salcido",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Rafael Márquez",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Osorio",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gerardo Torrado",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sinha",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pável Pardo",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jared Borgetti",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Guillermo Franco",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ramón Morales",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "José de Jesús Corona",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Guillermo Ochoa",
+                    "position": "Goleiro",
+                    "shirt_number": 13,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gonzalo Pineda",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "José Antonio Castro",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mario Méndez",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Francisco Fonseca",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andrés Guardado",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Omar Bravo",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Rafael García",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jesús Arellano",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Francisco Javier Rodríguez",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luis Ernesto Pérez",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo D",
+            "coach": {
+                "name": "Luiz Felipe Scolari"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ricardo",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Paulo Ferreira",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Caneira",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ricardo Costa",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fernando Meira",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Costinha",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luís Figo",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Petit",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pauleta",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hugo Viana",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Simão",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Quim",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Miguel",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nuno Valente",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luís Boa Morte",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ricardo Carvalho",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cristiano Ronaldo",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Maniche",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tiago",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Deco",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Nuno Gomes",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Paulo Santos",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hélder Postiga",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Tchéquia",
+            "slug": "tchequia",
+            "short_name": "CZE",
+            "country_code": "CZE",
+            "flag": "🇨🇿",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Karel Brückner"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Petr Čech",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Zdeněk Grygera",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pavel Mareš",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tomáš Galásek",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Radoslav Kováč",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marek Jankulovski",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Libor Sionko",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Karel Poborský",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jan Koller",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tomáš Rosický",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Pavel Nedvěd",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vratislav Lokvenc",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Martin Jiránek",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Jarolím",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Milan Baroš",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jaromír Blažek",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jiří Štajner",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marek Heinz",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jan Polák",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jaroslav Plašil",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tomáš Ujfaluši",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Rozehnal",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Antonín Kinský",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Ratomir Dujković"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Sammy Adjei",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hans Sarpei",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Asamoah Gyan",
+                    "position": "Atacante",
+                    "shirt_number": 3,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Samuel Kuffour",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "John Mensah",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emmanuel Pappoe",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Illiasu Shilla",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Michael Essien",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Derek Boateng",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Stephen Appiah",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sulley Muntari",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alex Tachie-Mensah",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Habib Mohamed",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Matthew Amoah",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "John Paintsil",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "George Owu",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daniel Quaye",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eric Addo",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Razak Pimpong",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Otto Addo",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Issah Ahmed",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Richard Kingson",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Haminu Draman",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Marcello Lippi"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Gianluigi Buffon",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cristian Zaccardo",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabio Grosso",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Daniele De Rossi",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fabio Cannavaro",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andrea Barzagli",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alessandro Del Piero",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gennaro Gattuso",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luca Toni",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Francesco Totti",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alberto Gilardino",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Angelo Peruzzi",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Alessandro Nesta",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Amelia",
+                    "position": "Goleiro",
+                    "shirt_number": 14,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vincenzo Iaquinta",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mauro Camoranesi",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Simone Barone",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Filippo Inzaghi",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gianluca Zambrotta",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Simone Perrotta",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Andrea Pirlo",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Massimo Oddo",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marco Materazzi",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo E",
+            "coach": {
+                "name": "Bruce Arena"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Tim Howard",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chris Albright",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Bocanegra",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pablo Mastroeni",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "John O'Brien",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Steve Cherundolo",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eddie Lewis",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Clint Dempsey",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Eddie Johnson",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Claudio Reyna",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Brian Ching",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Gregg Berhalter",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jimmy Conrad",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ben Olsen",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Bobby Convey",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Josh Wolff",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "DaMarcus Beasley",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kasey Keller",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Marcus Hahnemann",
+                    "position": "Goleiro",
+                    "shirt_number": 19,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Brian McBride",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Landon Donovan",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Oguchi Onyewu",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eddie Pope",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Guus Hiddink"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mark Schwarzer",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Lucas Neill",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Craig Moore",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Tim Cahill",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jason Culina",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tony Popovic",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Brett Emerton",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Josip Skoko",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark Viduka",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Harry Kewell",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Stan Lazaridis",
+                    "position": "Defensor",
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ante Covic",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Vince Grella",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Scott Chipperfield",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "John Aloisi",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Michael Beauchamp",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Archie Thompson",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zeljko Kalac",
+                    "position": "Goleiro",
+                    "shirt_number": 18,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Joshua Kennedy",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Luke Wilkshire",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mile Sterjovski",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mark Milligan",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mark Bresciano",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Carlos Alberto Parreira"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Dida",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cafu",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lúcio",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Juan",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emerson",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Roberto Carlos",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Adriano",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kaká",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ronaldo",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ronaldinho",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Zé Roberto",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Rogério Ceni",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Cicinho",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luisão",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cris",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gilberto",
+                    "position": "Defensor",
+                    "shirt_number": 16,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Gilberto Silva",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mineiro",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Juninho Pernambucano",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ricardinho",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fred",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Júlio César",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Robinho",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Zlatko Kranjčar"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Stipe Pletikosa",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Darijo Srna",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Josip Šimunić",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Robert Kovač",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Igor Tudor",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jurica Vranješ",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Dario Šimić",
+                    "position": "Defensor",
+                    "shirt_number": 7,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marko Babić",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Dado Pršo",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Niko Kovač",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mario Tokić",
+                    "position": "Defensor",
+                    "shirt_number": 11,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Joey Didulica",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Stjepan Tomas",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Luka Modrić",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ivan Leko",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Jerko Leko",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ivan Klasnić",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ivica Olić",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Niko Kranjčar",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Anthony Šerić",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Boško Balaban",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ivan Bošnjak",
+                    "position": "Atacante",
+                    "shirt_number": 22,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Tomislav Butina",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo F",
+            "coach": {
+                "name": "Zico"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Seigo Narazaki",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Teruyuki Moniwa",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yūichi Komano",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yasuhito Endō",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tsuneyasu Miyamoto",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kōji Nakata",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hidetoshi Nakata",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mitsuo Ogasawara",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Naohiro Takahara",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Shunsuke Nakamura",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Seiichiro Maki",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yoichi Doi",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Atsushi Yanagisawa",
+                    "position": "Atacante",
+                    "shirt_number": 13,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Alessandro Santos",
+                    "position": "Defensor",
+                    "shirt_number": 14,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Takashi Fukunishi",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Masashi Oguro",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Junichi Inamoto",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Shinji Ono",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Keisuke Tsuboi",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Keiji Tamada",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Akira Kaji",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yuji Nakazawa",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yoshikatsu Kawaguchi",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Raymond Domenech"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mickaël Landreau",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Jean-Alain Boumsong",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Eric Abidal",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Patrick Vieira",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "William Gallas",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Claude Makélélé",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Florent Malouda",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vikash Dhorasoo",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sidney Govou",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Zinedine Zidane",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sylvain Wiltord",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Thierry Henry",
+                    "position": "Atacante",
+                    "shirt_number": 12,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mikaël Silvestre",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Louis Saha",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lilian Thuram",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabien Barthez",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Gaël Givet",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alou Diarra",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Willy Sagnol",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Trezeguet",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pascal Chimbonda",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Franck Ribéry",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Grégory Coupet",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Dick Advocaat"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Lee Woon-jae",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kim Young-chul",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Dong-jin",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Choi Jin-cheul",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Kim Nam-il",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Jin-kyu",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Park Ji-sung",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Do-heon",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ahn Jung-hwan",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Park Chu-young",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Seol Ki-hyeon",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Young-pyo",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Lee Eul-yong",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Lee Chun-soo",
+                    "position": "Atacante",
+                    "shirt_number": 14,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Baek Ji-hoon",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chung Kyung-ho",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Lee Ho",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kim Sang-sik",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cho Jae-jin",
+                    "position": "Atacante",
+                    "shirt_number": 19,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kim Yong-dae",
+                    "position": "Goleiro",
+                    "shirt_number": 20,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Kim Young-kwang",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Song Chong-gug",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Cho Won-hee",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo G",
+            "coach": {
+                "name": "Köbi Kuhn"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Pascal Zuberbühler",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Johan Djourou",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ludovic Magnin",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Philippe Senderos",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Xavier Margairaz",
+                    "position": "Meio-campista",
+                    "shirt_number": 5,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Johann Vogel",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ricardo Cabanas",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Raphaël Wicky",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alexander Frei",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Daniel Gygax",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Marco Streller",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Diego Benaglio",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Stéphane Grichting",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Degen",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Blerim Džemaili",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Tranquillo Barnetta",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Christoph Spycher",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mauro Lustrinelli",
+                    "position": "Atacante",
+                    "shirt_number": 18,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Valon Behrami",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Patrick Müller",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Fabio Coltorti",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Hakan Yakin",
+                    "position": "Meio-campista",
+                    "shirt_number": 22,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Philipp Degen",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Togo",
+            "slug": "togo",
+            "short_name": "TOG",
+            "country_code": "TOG",
+            "flag": "🇹🇬",
+            "group": "Grupo G",
+            "coach": {
+                "name": "[78]"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ouro-Nimini Tchagnirou",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Daré Nibombé",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Jean-Paul Abalo",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Emmanuel Adebayor",
+                    "position": "Atacante",
+                    "shirt_number": 4,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Massamasso Tchangai",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yao Aziawonou",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Moustapha Salifou",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Kuami Agboh",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Thomas Dossevi",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Chérif Touré Mamam",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Robert Malm",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Eric Akoto",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Richmond Forson",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Adékambi Olufadé",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Alaixys Romao",
+                    "position": "Meio-campista",
+                    "shirt_number": 15,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kossi Agassa",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mohamed Kader",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Yao Junior Sènaya",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ludovic Assemoassa",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Affo Erassa",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Franck Atsou",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kodjovi Obilalé",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Assimiou Touré",
+                    "position": "Defensor",
+                    "shirt_number": 23,
+                    "source_position": "2DF"
+                }
+            ]
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Marcos Paquetá"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Mohamed Al-Deayea",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Ahmed Al-Dokhi",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Redha Tukar",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hamad Al-Montashari",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Naif Al-Qadi",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Omar Al-Ghamdi",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohammed Ameen",
+                    "position": "Meio-campista",
+                    "shirt_number": 7,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohammed Noor",
+                    "position": "Atacante",
+                    "shirt_number": 8,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Sami Al-Jaber",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mohammad Al-Shalhoub",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Saad Al-Harthi",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Abdulaziz Al-Khathran",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hussein Abdulghani",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Saud Kariri",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Ahmed Al-Bahri",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Khaled Aziz",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohamed Eid",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Nawaf Al-Temyat",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Mohammad Massad",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yasser Al-Qahtani",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mabrouk Zaid",
+                    "position": "Goleiro",
+                    "shirt_number": 21,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Mohammad Khouja",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Malek Mouath",
+                    "position": "Atacante",
+                    "shirt_number": 23,
+                    "source_position": "4FW"
+                }
+            ]
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Luis Aragonés"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Iker Casillas",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Míchel Salgado",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Mariano Pernía",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carlos Marchena",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Carles Puyol",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Albelda",
+                    "position": "Meio-campista",
+                    "shirt_number": 6,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Raúl",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Xavi",
+                    "position": "Meio-campista",
+                    "shirt_number": 8,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Fernando Torres",
+                    "position": "Atacante",
+                    "shirt_number": 9,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "José Antonio Reyes",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Luis García",
+                    "position": "Meio-campista",
+                    "shirt_number": 11,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Antonio López",
+                    "position": "Defensor",
+                    "shirt_number": 12,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andrés Iniesta",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Xabi Alonso",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Sergio Ramos",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Marcos Senna",
+                    "position": "Meio-campista",
+                    "shirt_number": 16,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Joaquín",
+                    "position": "Meio-campista",
+                    "shirt_number": 17,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Cesc Fàbregas",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Santiago Cañizares",
+                    "position": "Goleiro",
+                    "shirt_number": 19,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Juanito",
+                    "position": "Defensor",
+                    "shirt_number": 20,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "David Villa",
+                    "position": "Atacante",
+                    "shirt_number": 21,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Pablo Ibáñez",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Pepe Reina",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Roger Lemerre"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Ali Boumnijel",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Karim Essediri",
+                    "position": "Meio-campista",
+                    "shirt_number": 2,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Karim Haggui",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Alaeddine Yahia",
+                    "position": "Defensor",
+                    "shirt_number": 4,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Ziad Jaziri",
+                    "position": "Atacante",
+                    "shirt_number": 5,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Hatem Trabelsi",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Haykel Guemamdia",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Mehdi Nafti",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Yassine Chikhaoui",
+                    "position": "Meio-campista",
+                    "shirt_number": 9,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Kaies Ghodhbane",
+                    "position": "Meio-campista",
+                    "shirt_number": 10,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Francileudo Santos",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Jawhar Mnari",
+                    "position": "Meio-campista",
+                    "shirt_number": 12,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Riadh Bouazizi",
+                    "position": "Meio-campista",
+                    "shirt_number": 13,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Adel Chedli",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Radhi Jaïdi",
+                    "position": "Defensor",
+                    "shirt_number": 15,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Adel Nefzi",
+                    "position": "Goleiro",
+                    "shirt_number": 16,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Chaouki Ben Saada",
+                    "position": "Atacante",
+                    "shirt_number": 17,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "David Jemmali",
+                    "position": "Defensor",
+                    "shirt_number": 18,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anis Ayari",
+                    "position": "Defensor",
+                    "shirt_number": 19,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hamed Namouchi",
+                    "position": "Meio-campista",
+                    "shirt_number": 20,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Karim Saidi",
+                    "position": "Defensor",
+                    "shirt_number": 21,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Hamdi Kasraoui",
+                    "position": "Goleiro",
+                    "shirt_number": 22,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Sofiane Melliti",
+                    "position": "Meio-campista",
+                    "shirt_number": 23,
+                    "source_position": "3MF"
+                }
+            ]
+        },
+        {
+            "name": "Ucrânia",
+            "slug": "ucrania",
+            "short_name": "UKR",
+            "country_code": "UKR",
+            "flag": "🇺🇦",
+            "group": "Grupo H",
+            "coach": {
+                "name": "Oleg Blokhin"
+            },
+            "source": "Wikipedia 2006 FIFA World Cup squads, final squad lists",
+            "players": [
+                {
+                    "name": "Oleksandr Shovkovskyi",
+                    "position": "Goleiro",
+                    "shirt_number": 1,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Andriy Nesmachniy",
+                    "position": "Defensor",
+                    "shirt_number": 2,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Oleksandr Yatsenko",
+                    "position": "Defensor",
+                    "shirt_number": 3,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Anatoliy Tymoshchuk",
+                    "position": "Meio-campista",
+                    "shirt_number": 4,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Volodymyr Yezerskiy",
+                    "position": "Defensor",
+                    "shirt_number": 5,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andriy Rusol",
+                    "position": "Defensor",
+                    "shirt_number": 6,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andriy Shevchenko",
+                    "position": "Atacante",
+                    "shirt_number": 7,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Oleh Shelayev",
+                    "position": "Defensor",
+                    "shirt_number": 8,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Oleh Husyev",
+                    "position": "Defensor",
+                    "shirt_number": 9,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andriy Voronin",
+                    "position": "Atacante",
+                    "shirt_number": 10,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Serhii Rebrov",
+                    "position": "Atacante",
+                    "shirt_number": 11,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andriy Pyatov",
+                    "position": "Goleiro",
+                    "shirt_number": 12,
+                    "source_position": "1GK"
+                },
+                {
+                    "name": "Dmytro Chyhrynskyi",
+                    "position": "Defensor",
+                    "shirt_number": 13,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Andriy Husin",
+                    "position": "Meio-campista",
+                    "shirt_number": 14,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Artem Milevskyi",
+                    "position": "Atacante",
+                    "shirt_number": 15,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Andriy Vorobey",
+                    "position": "Atacante",
+                    "shirt_number": 16,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Vladyslav Vashchuk",
+                    "position": "Defensor",
+                    "shirt_number": 17,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Serhiy Nazarenko",
+                    "position": "Meio-campista",
+                    "shirt_number": 18,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Maksym Kalynychenko",
+                    "position": "Meio-campista",
+                    "shirt_number": 19,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Oleksiy Byelik",
+                    "position": "Atacante",
+                    "shirt_number": 20,
+                    "source_position": "4FW"
+                },
+                {
+                    "name": "Ruslan Rotan",
+                    "position": "Meio-campista",
+                    "shirt_number": 21,
+                    "source_position": "3MF"
+                },
+                {
+                    "name": "Vyacheslav Sviderskyi",
+                    "position": "Defensor",
+                    "shirt_number": 22,
+                    "source_position": "2DF"
+                },
+                {
+                    "name": "Bohdan Shust",
+                    "position": "Goleiro",
+                    "shirt_number": 23,
+                    "source_position": "1GK"
+                }
+            ]
+        }
+    ]
+}

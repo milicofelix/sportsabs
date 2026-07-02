@@ -45,6 +45,7 @@ class SportsDataJsonContract
                         ['path' => 'teams[].flag', 'type' => 'string', 'required' => false, 'description' => 'Emoji ou simbolo exibido no avatar.'],
                         ['path' => 'teams[].crest_url', 'type' => 'string', 'required' => false, 'description' => 'URL do escudo.'],
                         ['path' => 'teams[].group', 'type' => 'string', 'required' => false, 'description' => 'Grupo ou chave.'],
+                        ['path' => 'teams[].coach.name', 'type' => 'string', 'required' => false, 'description' => 'Nome do treinador. Quando informado, entra no elenco como Treinador.'],
                         ['path' => 'teams[].players', 'type' => 'array', 'required' => false, 'description' => 'Elenco do time.'],
                         ['path' => 'teams[].players[].name', 'type' => 'string', 'required' => true, 'description' => 'Nome do jogador quando players for informado.'],
                         ['path' => 'teams[].players[].position', 'type' => 'string', 'required' => false, 'description' => 'Posicao ou setor.'],
@@ -109,6 +110,7 @@ class SportsDataJsonContract
                         'slug' => 'brasil',
                         'short_name' => 'BRA',
                         'group' => 'Grupo A',
+                        'coach' => ['name' => 'Treinador Exemplo'],
                         'players' => [
                             ['name' => 'Jogador 1', 'position' => 'Atacantes', 'shirt_number' => 9],
                         ],

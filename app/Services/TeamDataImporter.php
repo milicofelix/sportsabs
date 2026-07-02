@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Models\Competition;
 use App\Models\Player;
 use App\Models\Team;
+use App\Support\RosterPlayersPayload;
 use App\Support\SportsDataImportValidation;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
@@ -13,6 +14,11 @@ use InvalidArgumentException;
 
 class TeamDataImporter
 {
+    public function __construct(
+        private readonly RosterPlayersPayload $rosterPlayersPayload,
+    ) {
+    }
+
     public function validate(string $path): SportsDataImportValidation
     {
         $payload = $this->readPayload($path);
@@ -52,6 +58,7 @@ class TeamDataImporter
                     'group',
                     'group_name',
                     'players',
+                    'coach',
                 ]),
             ];
 
@@ -74,13 +81,13 @@ class TeamDataImporter
             if (array_key_exists('players', $teamData)) {
                 $team->players()->delete();
 
-                foreach ($teamData['players'] as $playerData) {
+                foreach ($this->rosterPlayersPayload->fromTeamData($teamData) as $playerData) {
                     Player::query()->create([
                         'team_id' => $team->id,
                         'name' => $playerData['name'],
-                        'position' => $playerData['position'] ?? null,
-                        'shirt_number' => $playerData['shirt_number'] ?? null,
-                        'metadata' => Arr::except($playerData, ['name', 'position', 'shirt_number']),
+                        'position' => $playerData['position'],
+                        'shirt_number' => $playerData['shirt_number'],
+                        'metadata' => $playerData['metadata'],
                     ]);
                 }
             }

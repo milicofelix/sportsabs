@@ -1,0 +1,2388 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2006",
+        "slug": "copa-do-mundo-2006",
+        "sport": "football",
+        "season": "2006",
+        "country": "Alemanha",
+        "starts_on": "2006-06-09",
+        "ends_on": "2006-07-09",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Angola",
+            "slug": "angola",
+            "short_name": "ANG",
+            "country_code": "ANG",
+            "flag": "🇦🇴",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Costa Rica",
+            "slug": "costa-rica",
+            "short_name": "CRC",
+            "country_code": "CRC",
+            "flag": "🇨🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Costa do Marfim",
+            "slug": "costa-do-marfim",
+            "short_name": "CIV",
+            "country_code": "CIV",
+            "flag": "🇨🇮",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Croácia",
+            "slug": "croacia",
+            "short_name": "CRO",
+            "country_code": "CRO",
+            "flag": "🇭🇷",
+            "group": "Grupo F"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Equador",
+            "slug": "equador",
+            "short_name": "ECU",
+            "country_code": "ECU",
+            "flag": "🇪🇨",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo H"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo F"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Polônia",
+            "slug": "polonia",
+            "short_name": "POL",
+            "country_code": "POL",
+            "flag": "🇵🇱",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo D"
+        },
+        {
+            "name": "RI do Irã",
+            "slug": "ri-do-ira",
+            "short_name": "IRN",
+            "country_code": "IRN",
+            "flag": "🇮🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Sérvia e Montenegro",
+            "slug": "servia-e-montenegro",
+            "short_name": "SCG",
+            "country_code": "SCG",
+            "flag": "🇷🇸",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Tchéquia",
+            "slug": "tchequia",
+            "short_name": "CZE",
+            "country_code": "CZE",
+            "flag": "🇨🇿",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Togo",
+            "slug": "togo",
+            "short_name": "TOG",
+            "country_code": "TOG",
+            "flag": "🇹🇬",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Trinidad e Tobago",
+            "slug": "trinidad-e-tobago",
+            "short_name": "TRI",
+            "country_code": "TRI",
+            "flag": "🇹🇹",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Tunísia",
+            "slug": "tunisia",
+            "short_name": "TUN",
+            "country_code": "TUN",
+            "flag": "🇹🇳",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Ucrânia",
+            "slug": "ucrania",
+            "short_name": "UKR",
+            "country_code": "UKR",
+            "flag": "🇺🇦",
+            "group": "Grupo H"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "alemanha",
+            "away_team": "costa-rica",
+            "slug": "alemanha-costa-rica-2006-06-09",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-09 13:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Philipp Lahm",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Torsten Frings",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Paulo Wanchope",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Paulo Wanchope",
+                    "penalty": false,
+                    "team": "costa-rica"
+                }
+            ]
+        },
+        {
+            "home_team": "polonia",
+            "away_team": "equador",
+            "slug": "polonia-equador-2006-06-09",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-09 16:00:00",
+            "venue": "Arena AufSchalke, Gelsenkirchen",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Carlos Tenorio",
+                    "penalty": false,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Agustín Delgado",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "polonia",
+            "slug": "alemanha-polonia-2006-06-14",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-14 16:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Oliver Neuville",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "equador",
+            "away_team": "costa-rica",
+            "slug": "equador-costa-rica-2006-06-15",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-15 10:00:00",
+            "venue": "Volksparkstadion, Hamburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Carlos Tenorio",
+                    "penalty": false,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Agustín Delgado",
+                    "penalty": false,
+                    "team": "equador"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Iván Kaviedes",
+                    "penalty": false,
+                    "team": "equador"
+                }
+            ]
+        },
+        {
+            "home_team": "equador",
+            "away_team": "alemanha",
+            "slug": "equador-alemanha-2006-06-20",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-20 11:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Lukas Podolski",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "costa-rica",
+            "away_team": "polonia",
+            "slug": "costa-rica-polonia-2006-06-20",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2006-06-20 11:00:00",
+            "venue": "Niedersachsenstadion, Hanover",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Rónald Gómez",
+                    "penalty": false,
+                    "team": "costa-rica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Bartosz Bosacki",
+                    "penalty": false,
+                    "team": "polonia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Bartosz Bosacki",
+                    "penalty": false,
+                    "team": "polonia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "paraguai",
+            "slug": "inglaterra-paraguai-2006-06-10",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-10 10:00:00",
+            "venue": "Waldstadion, Frankfurt",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 4,
+                    "player": "Carlos Gamarra",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "trinidad-e-tobago",
+            "away_team": "suecia",
+            "slug": "trinidad-e-tobago-suecia-2006-06-10",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-10 13:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "trinidad-e-tobago",
+            "slug": "inglaterra-trinidad-e-tobago-2006-06-15",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-15 13:00:00",
+            "venue": "Frankenstadion, Nuremberg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Peter Crouch",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Steven Gerrard",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "paraguai",
+            "slug": "suecia-paraguai-2006-06-15",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-15 16:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Freddie Ljungberg",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "inglaterra",
+            "slug": "suecia-inglaterra-2006-06-20",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-20 16:00:00",
+            "venue": "RheinEnergieStadion, Cologne",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Marcus Allbäck",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Henrik Larsson",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Joe Cole",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Steven Gerrard",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "trinidad-e-tobago",
+            "slug": "paraguai-trinidad-e-tobago-2006-06-20",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2006-06-20 16:00:00",
+            "venue": "Fritz-Walter-Stadion, Kaiserslautern",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 25,
+                    "player": "Brent Sancho",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Nelson Cuevas",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "costa-do-marfim",
+            "slug": "argentina-costa-do-marfim-2006-06-10",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-10 16:00:00",
+            "venue": "Volksparkstadion, Hamburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Hernán Crespo",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Javier Saviola",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Didier Drogba",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "servia-e-montenegro",
+            "away_team": "holanda",
+            "slug": "servia-e-montenegro-holanda-2006-06-11",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-11 10:00:00",
+            "venue": "Zentralstadion, Leipzig",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "servia-e-montenegro",
+            "slug": "argentina-servia-e-montenegro-2006-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-16 10:00:00",
+            "venue": "Arena AufSchalke, Gelsenkirchen",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Maxi Rodríguez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Maxi Rodríguez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Esteban Cambiasso",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Hernán Crespo",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Carlos Tevez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Lionel Messi",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "costa-do-marfim",
+            "slug": "holanda-costa-do-marfim-2006-06-16",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-16 13:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Robin van Persie",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Ruud van Nistelrooy",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Bakari Koné",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "argentina",
+            "slug": "holanda-argentina-2006-06-21",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-21 16:00:00",
+            "venue": "Waldstadion, Frankfurt",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "costa-do-marfim",
+            "away_team": "servia-e-montenegro",
+            "slug": "costa-do-marfim-servia-e-montenegro-2006-06-21",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2006-06-21 16:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Aruna Dindane",
+                    "penalty": true,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Aruna Dindane",
+                    "penalty": true,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Bonaventure Kalou",
+                    "penalty": true,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Nikola Žigić",
+                    "penalty": false,
+                    "team": "servia-e-montenegro"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Saša Ilić (footballer, born 1977)",
+                    "penalty": false,
+                    "team": "servia-e-montenegro"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "ri-do-ira",
+            "slug": "mexico-ri-do-ira-2006-06-11",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-11 13:00:00",
+            "venue": "Frankenstadion, Nuremberg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Omar Bravo",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Omar Bravo",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Sinha (footballer)",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Yahya Golmohammadi",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                }
+            ]
+        },
+        {
+            "home_team": "angola",
+            "away_team": "portugal",
+            "slug": "angola-portugal-2006-06-11",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-11 16:00:00",
+            "venue": "RheinEnergieStadion, Cologne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Pauleta",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "angola",
+            "slug": "mexico-angola-2006-06-16",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-16 16:00:00",
+            "venue": "Niedersachsenstadion, Hanover",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "ri-do-ira",
+            "slug": "portugal-ri-do-ira-2006-06-17",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-17 10:00:00",
+            "venue": "Waldstadion, Frankfurt",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Deco",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": true,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "mexico",
+            "slug": "portugal-mexico-2006-06-21",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-21 11:00:00",
+            "venue": "Arena AufSchalke, Gelsenkirchen",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Maniche",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Simão Sabrosa",
+                    "penalty": true,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Francisco Fonseca",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "angola",
+            "slug": "ri-do-ira-angola-2006-06-21",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2006-06-21 11:00:00",
+            "venue": "Zentralstadion, Leipzig",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Sohrab Bakhtiarizadeh",
+                    "penalty": false,
+                    "team": "ri-do-ira"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Flávio Amado",
+                    "penalty": false,
+                    "team": "angola"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "tchequia",
+            "slug": "eua-tchequia-2006-06-12",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-12 13:00:00",
+            "venue": "Arena AufSchalke, Gelsenkirchen",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Jan Koller",
+                    "penalty": false,
+                    "team": "tchequia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Tomáš Rosický",
+                    "penalty": false,
+                    "team": "tchequia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Tomáš Rosický",
+                    "penalty": false,
+                    "team": "tchequia"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "gana",
+            "slug": "italia-gana-2006-06-12",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-12 16:00:00",
+            "venue": "Niedersachsenstadion, Hanover",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Andrea Pirlo",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Vincenzo Iaquinta",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "tchequia",
+            "away_team": "gana",
+            "slug": "tchequia-gana-2006-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-17 13:00:00",
+            "venue": "RheinEnergieStadion, Cologne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 2,
+                    "player": "Asamoah Gyan",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Sulley Muntari",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "eua",
+            "slug": "italia-eua-2006-06-17",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-17 16:00:00",
+            "venue": "Fritz-Walter-Stadion, Kaiserslautern",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Alberto Gilardino",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 27,
+                    "player": "Cristian Zaccardo",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "tchequia",
+            "away_team": "italia",
+            "slug": "tchequia-italia-2006-06-22",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-22 11:00:00",
+            "venue": "Volksparkstadion, Hamburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Marco Materazzi",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Filippo Inzaghi",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "gana",
+            "away_team": "eua",
+            "slug": "gana-eua-2006-06-22",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2006-06-22 11:00:00",
+            "venue": "Frankenstadion, Nuremberg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 22,
+                    "player": "Haminu Draman",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Stephen Appiah",
+                    "penalty": true,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Clint Dempsey",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "australia",
+            "away_team": "japao",
+            "slug": "australia-japao-2006-06-12",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-12 10:00:00",
+            "venue": "Fritz-Walter-Stadion, Kaiserslautern",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Tim Cahill",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Tim Cahill",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "John Aloisi",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Shunsuke Nakamura",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "croacia",
+            "slug": "brasil-croacia-2006-06-13",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-13 16:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Kaká",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "croacia",
+            "slug": "japao-croacia-2006-06-18",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-18 10:00:00",
+            "venue": "Frankenstadion, Nuremberg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "australia",
+            "slug": "brasil-australia-2006-06-18",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-18 13:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Adriano (footballer, born February 1982)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Fred (footballer, born 1983)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "brasil",
+            "slug": "japao-brasil-2006-06-22",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-22 16:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 4
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Keiji Tamada",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Juninho Pernambucano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Gilberto (footballer, born 1976)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "australia",
+            "slug": "croacia-australia-2006-06-22",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2006-06-22 16:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 2,
+                    "player": "Darijo Srna",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Niko Kovač",
+                    "penalty": false,
+                    "team": "croacia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Craig Moore",
+                    "penalty": true,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Harry Kewell",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "togo",
+            "slug": "republica-da-coreia-togo-2006-06-13",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-13 10:00:00",
+            "venue": "Waldstadion, Frankfurt",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 54,
+                    "player": "Lee Chun-soo",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Ahn Jung-hwan",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "Mohamed Kader",
+                    "penalty": false,
+                    "team": "togo"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "suica",
+            "slug": "franca-suica-2006-06-13",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-13 13:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "franca",
+            "away_team": "republica-da-coreia",
+            "slug": "franca-republica-da-coreia-2006-06-18",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-18 16:00:00",
+            "venue": "Zentralstadion, Leipzig",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 9,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Park Ji-sung",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "togo",
+            "away_team": "suica",
+            "slug": "togo-suica-2006-06-19",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-19 10:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Alexander Frei",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Tranquillo Barnetta",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "togo",
+            "away_team": "franca",
+            "slug": "togo-franca-2006-06-23",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-23 16:00:00",
+            "venue": "RheinEnergieStadion, Cologne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Patrick Vieira",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "republica-da-coreia",
+            "slug": "suica-republica-da-coreia-2006-06-23",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2006-06-23 16:00:00",
+            "venue": "Niedersachsenstadion, Hanover",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Philippe Senderos",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Alexander Frei",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "ucrania",
+            "slug": "espanha-ucrania-2006-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-14 10:00:00",
+            "venue": "Zentralstadion, Leipzig",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Xabi Alonso",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "David Villa",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "David Villa",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Fernando Torres",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "arabia-saudita",
+            "slug": "tunisia-arabia-saudita-2006-06-14",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-14 13:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Ziad Jaziri",
+                    "penalty": false,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Radhi Jaïdi",
+                    "penalty": false,
+                    "team": "tunisia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Yasser Al Qahtani",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Sami Al Jaber",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "ucrania",
+            "slug": "arabia-saudita-ucrania-2006-06-19",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-19 13:00:00",
+            "venue": "Volksparkstadion, Hamburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 4
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Andriy Rusol",
+                    "penalty": false,
+                    "team": "ucrania"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Serhii Rebrov",
+                    "penalty": false,
+                    "team": "ucrania"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Andriy Shevchenko",
+                    "penalty": false,
+                    "team": "ucrania"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Maksym Kalynychenko",
+                    "penalty": false,
+                    "team": "ucrania"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "tunisia",
+            "slug": "espanha-tunisia-2006-06-19",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-19 16:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Raúl (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Fernando Torres",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Fernando Torres",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Jawhar Mnari",
+                    "penalty": false,
+                    "team": "tunisia"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "espanha",
+            "slug": "arabia-saudita-espanha-2006-06-23",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-23 11:00:00",
+            "venue": "Fritz-Walter-Stadion, Kaiserslautern",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Juanito (footballer, born 1976)",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "ucrania",
+            "away_team": "tunisia",
+            "slug": "ucrania-tunisia-2006-06-23",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2006-06-23 11:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Andriy Shevchenko",
+                    "penalty": true,
+                    "team": "ucrania"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "suecia",
+            "slug": "alemanha-suecia-2006-06-24",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-24 12:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Lukas Podolski",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Lukas Podolski",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "mexico",
+            "slug": "argentina-mexico-2006-06-24",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-24 16:00:00",
+            "venue": "Zentralstadion, Leipzig",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Hernán Crespo",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 98,
+                    "player": "Maxi Rodríguez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Rafael Márquez",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "equador",
+            "slug": "inglaterra-equador-2006-06-25",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-25 12:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "David Beckham",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "holanda",
+            "slug": "portugal-holanda-2006-06-25",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-25 16:00:00",
+            "venue": "Frankenstadion, Nuremberg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Maniche",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "australia",
+            "slug": "italia-australia-2006-06-26",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-26 12:00:00",
+            "venue": "Fritz-Walter-Stadion, Kaiserslautern",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Francesco Totti",
+                    "penalty": true,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "ucrania",
+            "slug": "suica-ucrania-2006-06-26",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-26 16:00:00",
+            "venue": "RheinEnergieStadion, Cologne",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "gana",
+            "slug": "brasil-gana-2006-06-27",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-27 12:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Ronaldo (Brazilian footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Adriano (footballer, born February 1982)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Zé Roberto",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "franca",
+            "slug": "espanha-franca-2006-06-27",
+            "stage": "round_of_16",
+            "starts_at": "2006-06-27 16:00:00",
+            "venue": "Niedersachsenstadion, Hanover",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "David Villa",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Franck Ribéry",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Patrick Vieira",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Zinedine Zidane",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "argentina",
+            "slug": "alemanha-argentina-2006-06-30",
+            "stage": "quarter_final",
+            "starts_at": "2006-06-30 12:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Roberto Ayala",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "ucrania",
+            "slug": "italia-ucrania-2006-06-30",
+            "stage": "quarter_final",
+            "starts_at": "2006-06-30 16:00:00",
+            "venue": "Volksparkstadion, Hamburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Gianluca Zambrotta",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Luca Toni",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Luca Toni",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "portugal",
+            "slug": "inglaterra-portugal-2006-07-01",
+            "stage": "quarter_final",
+            "starts_at": "2006-07-01 12:00:00",
+            "venue": "Arena AufSchalke, Gelsenkirchen",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "franca",
+            "slug": "brasil-franca-2006-07-01",
+            "stage": "quarter_final",
+            "starts_at": "2006-07-01 16:00:00",
+            "venue": "Waldstadion, Frankfurt",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Thierry Henry",
+                    "penalty": false,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "italia",
+            "slug": "alemanha-italia-2006-07-04",
+            "stage": "semi_final",
+            "starts_at": "2006-07-04 16:00:00",
+            "venue": "Westfalenstadion, Dortmund",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 119,
+                    "player": "Fabio Grosso",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 120,
+                    "player": "Alessandro Del Piero",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "franca",
+            "slug": "portugal-franca-2006-07-05",
+            "stage": "semi_final",
+            "starts_at": "2006-07-05 16:00:00",
+            "venue": "Allianz Arena, Munich",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Zinedine Zidane",
+                    "penalty": true,
+                    "team": "franca"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "portugal",
+            "slug": "alemanha-portugal-2006-07-08",
+            "stage": "third_place",
+            "starts_at": "2006-07-08 16:00:00",
+            "venue": "Gottlieb-Daimler-Stadion, Stuttgart",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Bastian Schweinsteiger",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Bastian Schweinsteiger",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "own_goal",
+                    "minute": 60,
+                    "player": "Petit (Portuguese footballer)",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Nuno Gomes",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "franca",
+            "slug": "italia-franca-2006-07-09",
+            "stage": "final",
+            "starts_at": "2006-07-09 15:00:00",
+            "venue": "Olympiastadion, Berlin",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 5,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Marco Materazzi",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Zinedine Zidane",
+                    "penalty": true,
+                    "team": "franca"
+                }
+            ]
+        }
+    ]
+}

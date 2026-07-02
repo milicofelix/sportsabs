@@ -88,6 +88,24 @@ class TeamStatisticsImporter
                 $playersImported++;
             }
 
+            $coach = $payload['coach'] ?? null;
+
+            if (is_array($coach) && isset($coach['name']) && is_string($coach['name']) && trim($coach['name']) !== '') {
+                $team->players()->updateOrCreate(
+                    [
+                        'name' => trim($coach['name']),
+                        'position' => 'Treinador',
+                    ],
+                    [
+                        'shirt_number' => null,
+                        'metadata' => [
+                            ...Arr::except($coach, ['name']),
+                            'source_role' => 'coach',
+                        ],
+                    ],
+                );
+            }
+
             return [
                 'team' => $team->refresh(),
                 'playersImported' => $playersImported,
@@ -143,6 +161,14 @@ class TeamStatisticsImporter
             $errors[] = 'statistics: informe ao menos um jogador.';
 
             return $errors;
+        }
+
+        if (isset($payload['coach']) && ! is_array($payload['coach'])) {
+            $errors[] = 'coach: deve ser um objeto.';
+        }
+
+        if (isset($payload['coach']) && is_array($payload['coach']) && isset($payload['coach']['name']) && (! is_string($payload['coach']['name']) || trim($payload['coach']['name']) === '')) {
+            $errors[] = 'coach.name: deve ser texto.';
         }
 
         foreach ($payload['statistics'] as $index => $player) {

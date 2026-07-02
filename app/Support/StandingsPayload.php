@@ -63,13 +63,15 @@ class StandingsPayload
                 ['fair_play_points', 'desc'],
                 ['team.name', 'asc'],
             ])
-            ->take(8)
+            ->take($this->qualifiedThirdPlaceCount($competition))
             ->pluck('team.slug')
             ->all();
     }
 
     private function qualificationStatus(Competition $competition, array $row, array $qualifiedThirds, Collection $groupRows): array
     {
+        $groupComplete = $groupRows->every(fn (array $groupRow) => ($groupRow['played'] ?? 0) >= 3);
+
         if ($row['position'] <= 2) {
             return ['status' => 'direct', 'label' => 'Classifica'];
         }
@@ -79,10 +81,11 @@ class StandingsPayload
                 return ['status' => 'third_qualified', 'label' => 'Índice técnico'];
             }
 
-            return ['status' => 'third_risk', 'label' => '3º em risco'];
+            return [
+                'status' => $groupComplete ? 'eliminated' : 'third_risk',
+                'label' => $groupComplete ? 'Eliminado' : '3º em risco',
+            ];
         }
-
-        $groupComplete = $groupRows->every(fn (array $groupRow) => ($groupRow['played'] ?? 0) >= 3);
 
         return [
             'status' => $groupComplete ? 'eliminated' : 'outside',
@@ -97,5 +100,14 @@ class StandingsPayload
         }
 
         return $competition->teams()->count() > 32 && $competition->teams()->distinct('group_name')->count('group_name') >= 12;
+    }
+
+    private function qualifiedThirdPlaceCount(Competition $competition): int
+    {
+        if (($competition->metadata['format']['qualified_third_place_count'] ?? null) !== null) {
+            return (int) $competition->metadata['format']['qualified_third_place_count'];
+        }
+
+        return 8;
     }
 }

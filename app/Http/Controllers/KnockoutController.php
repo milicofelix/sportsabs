@@ -23,6 +23,8 @@ class KnockoutController extends Controller
             'competition' => [
                 'name' => $competition->name,
                 'slug' => $competition->slug,
+                'country' => $competition->country,
+                'can_edit_scores' => $competition->allowsScoreEditing(),
             ],
             'competitions' => Competition::query()
                 ->withCount(['teams', 'matches'])
@@ -31,8 +33,10 @@ class KnockoutController extends Controller
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
+                    'country' => $competition->country,
                     'teams_count' => $competition->teams_count,
                     'matches_count' => $competition->matches_count,
+                    'can_edit_scores' => $competition->allowsScoreEditing(),
                 ])
                 ->all(),
             'bracket' => $knockoutBracket->forCompetition($competition),
@@ -41,6 +45,12 @@ class KnockoutController extends Controller
 
     public function update(Request $request, Competition $competition, KnockoutBracket $knockoutBracket): RedirectResponse
     {
+        if (! $competition->allowsScoreEditing()) {
+            return back()->withErrors([
+                'score' => 'Placares de copas historicas ficam bloqueados para edicao.',
+            ]);
+        }
+
         $validated = $request->validate([
             'code' => ['required', 'string'],
             'home_score' => ['required', 'integer', 'min:0', 'max:99'],

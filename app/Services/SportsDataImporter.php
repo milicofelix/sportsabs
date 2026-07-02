@@ -7,6 +7,7 @@ use App\Models\GameMatch;
 use App\Models\MatchEvent;
 use App\Models\Player;
 use App\Models\Team;
+use App\Support\RosterPlayersPayload;
 use App\Support\SportsDataImportValidation;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
@@ -17,6 +18,7 @@ class SportsDataImporter
 {
     public function __construct(
         private readonly SportsDataImportValidator $validator,
+        private readonly RosterPlayersPayload $rosterPlayersPayload,
     ) {
     }
 
@@ -109,16 +111,17 @@ class SportsDataImporter
                     'crest_url',
                     'group',
                     'players',
+                    'coach',
                 ]),
             ]);
 
-            foreach ($teamData['players'] ?? [] as $playerData) {
+            foreach ($this->rosterPlayersPayload->fromTeamData($teamData) as $playerData) {
                 Player::query()->create([
                     'team_id' => $team->id,
                     'name' => $playerData['name'],
-                    'position' => $playerData['position'] ?? null,
-                    'shirt_number' => $playerData['shirt_number'] ?? null,
-                    'metadata' => Arr::except($playerData, ['name', 'position', 'shirt_number']),
+                    'position' => $playerData['position'],
+                    'shirt_number' => $playerData['shirt_number'],
+                    'metadata' => $playerData['metadata'],
                 ]);
             }
 

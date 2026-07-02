@@ -1,0 +1,2072 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 1994",
+        "slug": "copa-do-mundo-1994",
+        "sport": "football",
+        "season": "1994",
+        "country": "Estados Unidos",
+        "starts_on": "1994-06-17",
+        "ends_on": "1994-07-17",
+        "format": {
+            "qualified_third_place_count": 4
+        },
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Arábia Saudita",
+            "slug": "arabia-saudita",
+            "short_name": "KSA",
+            "country_code": "KSA",
+            "flag": "🇸🇦",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Bolívia",
+            "slug": "bolivia",
+            "short_name": "BOL",
+            "country_code": "BOL",
+            "flag": "🇧🇴",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Bulgária",
+            "slug": "bulgaria",
+            "short_name": "BUL",
+            "country_code": "BUL",
+            "flag": "🇧🇬",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Bélgica",
+            "slug": "belgica",
+            "short_name": "BEL",
+            "country_code": "BEL",
+            "flag": "🇧🇪",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Colômbia",
+            "slug": "colombia",
+            "short_name": "COL",
+            "country_code": "COL",
+            "flag": "🇨🇴",
+            "group": "Grupo A"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Grécia",
+            "slug": "grecia",
+            "short_name": "GRE",
+            "country_code": "GRE",
+            "flag": "🇬🇷",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Irlanda",
+            "slug": "irlanda",
+            "short_name": "IRL",
+            "country_code": "IRL",
+            "flag": "🇮🇪",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Marrocos",
+            "slug": "marrocos",
+            "short_name": "MAR",
+            "country_code": "MAR",
+            "flag": "🇲🇦",
+            "group": "Grupo F"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Noruega",
+            "slug": "noruega",
+            "short_name": "NOR",
+            "country_code": "NOR",
+            "flag": "🇳🇴",
+            "group": "Grupo E"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Romênia",
+            "slug": "romenia",
+            "short_name": "ROU",
+            "country_code": "ROU",
+            "flag": "🇷🇴",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Rússia",
+            "slug": "russia",
+            "short_name": "RUS",
+            "country_code": "RUS",
+            "flag": "🇷🇺",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Suécia",
+            "slug": "suecia",
+            "short_name": "SWE",
+            "country_code": "SWE",
+            "flag": "🇸🇪",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo A"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "eua",
+            "away_team": "suica",
+            "slug": "eua-suica-1994-06-18",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-18 12:30:00",
+            "venue": "Pontiac Silverdome, Pontiac",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Eric Wynalda",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Georges Bregy",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "romenia",
+            "slug": "colombia-romenia-1994-06-18",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-18 08:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Adolfo Valencia",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Florin Răducioiu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Florin Răducioiu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Gheorghe Hagi",
+                    "penalty": false,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "suica",
+            "slug": "romenia-suica-1994-06-22",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-22 05:00:00",
+            "venue": "Pontiac Silverdome, Pontiac",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 4
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Gheorghe Hagi",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Alain Sutter",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Stéphane Chapuisat",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Adrian Knup",
+                    "penalty": false,
+                    "team": "suica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Adrian Knup",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "colombia",
+            "slug": "eua-colombia-1994-06-22",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-22 08:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 35,
+                    "player": "Andrés Escobar",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Earnie Stewart",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Adolfo Valencia",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "colombia",
+            "slug": "suica-colombia-1994-06-26",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-26 05:00:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Hernán Gaviria",
+                    "penalty": false,
+                    "team": "colombia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Harold Lozano",
+                    "penalty": false,
+                    "team": "colombia"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "romenia",
+            "slug": "eua-romenia-1994-06-26",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "1994-06-26 05:00:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Dan Petrescu",
+                    "penalty": false,
+                    "team": "romenia"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "suecia",
+            "slug": "camaroes-suecia-1994-06-19",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-19 08:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 31,
+                    "player": "David Embé",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "François Omam-Biyik",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Roger Ljung",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Martin Dahlin",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "russia",
+            "slug": "brasil-russia-1994-06-20",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-20 05:00:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Romário",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Raí",
+                    "penalty": true,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "camaroes",
+            "slug": "brasil-camaroes-1994-06-24",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-24 05:00:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Romário",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "Márcio Roberto dos Santos",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "russia",
+            "slug": "suecia-russia-1994-06-24",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-24 08:30:00",
+            "venue": "Pontiac Silverdome, Pontiac",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Tomas Brolin",
+                    "penalty": true,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Martin Dahlin",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Martin Dahlin",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                }
+            ]
+        },
+        {
+            "home_team": "russia",
+            "away_team": "camaroes",
+            "slug": "russia-camaroes-1994-06-28",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-28 05:00:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 6,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 15,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Oleg Salenko",
+                    "penalty": true,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Dmitri Radchenko",
+                    "penalty": false,
+                    "team": "russia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 46,
+                    "player": "Roger Milla",
+                    "penalty": false,
+                    "team": "camaroes"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "suecia",
+            "slug": "brasil-suecia-1994-06-28",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "1994-06-28 05:00:00",
+            "venue": "Pontiac Silverdome, Pontiac",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Romário",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Kennet Andersson",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "bolivia",
+            "slug": "alemanha-bolivia-1994-06-17",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-17 04:00:00",
+            "venue": "Soldier Field, Chicago",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "republica-da-coreia",
+            "slug": "espanha-republica-da-coreia-1994-06-17",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-17 08:30:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Julio Salinas",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Ion Andoni Goikoetxea",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Hong Myung-bo",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Seo Jung-won",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "espanha",
+            "slug": "alemanha-espanha-1994-06-21",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-21 05:00:00",
+            "venue": "Soldier Field, Chicago",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Andoni Goikoetxea",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "bolivia",
+            "slug": "republica-da-coreia-bolivia-1994-06-23",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-23 08:30:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "bolivia",
+            "away_team": "espanha",
+            "slug": "bolivia-espanha-1994-06-27",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-27 05:00:00",
+            "venue": "Soldier Field, Chicago",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Erwin Sánchez",
+                    "penalty": false,
+                    "team": "bolivia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Pep Guardiola",
+                    "penalty": true,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 66,
+                    "player": "José Luis Caminero",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "José Luis Caminero",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "republica-da-coreia",
+            "slug": "alemanha-republica-da-coreia-1994-06-27",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "1994-06-27 05:00:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Karlheinz Riedle",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Hwang Sun-hong",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Hong Myung-bo",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "grecia",
+            "slug": "argentina-grecia-1994-06-21",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-21 13:30:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 2,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Diego Maradona",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "bulgaria",
+            "slug": "nigeria-bulgaria-1994-06-21",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-21 08:30:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Rashidi Yekini",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Daniel Amokachi",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Emmanuel Amunike",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "nigeria",
+            "slug": "argentina-nigeria-1994-06-25",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-25 05:00:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Claudio Caniggia",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Claudio Caniggia",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Samson Siasia",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "bulgaria",
+            "away_team": "grecia",
+            "slug": "bulgaria-grecia-1994-06-26",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-26 13:30:00",
+            "venue": "Soldier Field, Chicago",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Hristo Stoichkov",
+                    "penalty": true,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Hristo Stoichkov",
+                    "penalty": true,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Yordan Letchkov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Daniel Borimirov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "bulgaria",
+            "slug": "argentina-bulgaria-1994-06-30",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-30 08:30:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Hristo Stoichkov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Nasko Sirakov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                }
+            ]
+        },
+        {
+            "home_team": "grecia",
+            "away_team": "nigeria",
+            "slug": "grecia-nigeria-1994-06-30",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "1994-06-30 08:30:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Finidi George",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Daniel Amokachi",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "irlanda",
+            "slug": "italia-irlanda-1994-06-18",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-18 05:00:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Ray Houghton",
+                    "penalty": false,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "noruega",
+            "away_team": "mexico",
+            "slug": "noruega-mexico-1994-06-19",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-19 05:00:00",
+            "venue": "RFK Stadium, Washington, D.C.",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Kjetil Rekdal",
+                    "penalty": false,
+                    "team": "noruega"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "noruega",
+            "slug": "italia-noruega-1994-06-23",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-23 05:00:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Dino Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "irlanda",
+            "slug": "mexico-irlanda-1994-06-24",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-24 13:30:00",
+            "venue": "Citrus Bowl, Orlando",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Luis García Postigo",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Luis García Postigo",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "John Aldridge",
+                    "penalty": false,
+                    "team": "irlanda"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "mexico",
+            "slug": "italia-mexico-1994-06-28",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-28 13:30:00",
+            "venue": "RFK Stadium, Washington, D.C.",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Daniele Massaro",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 57,
+                    "player": "Marcelino Bernal",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "irlanda",
+            "away_team": "noruega",
+            "slug": "irlanda-noruega-1994-06-28",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "1994-06-28 13:30:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "marrocos",
+            "slug": "belgica-marrocos-1994-06-19",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-19 13:30:00",
+            "venue": "Citrus Bowl, Orlando",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Marc Degryse",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "arabia-saudita",
+            "slug": "holanda-arabia-saudita-1994-06-20",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-20 08:30:00",
+            "venue": "RFK Stadium, Washington, D.C.",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Wim Jonk",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Gaston Taument",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Fuad Anwar",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "holanda",
+            "slug": "belgica-holanda-1994-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-25 13:30:00",
+            "venue": "Citrus Bowl, Orlando",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Philippe Albert",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "marrocos",
+            "slug": "arabia-saudita-marrocos-1994-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-25 13:30:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Sami Al-Jaber",
+                    "penalty": true,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Fuad Anwar",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Mohammed Chaouch",
+                    "penalty": false,
+                    "team": "marrocos"
+                }
+            ]
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "arabia-saudita",
+            "slug": "belgica-arabia-saudita-1994-06-29",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-29 13:30:00",
+            "venue": "RFK Stadium, Washington, D.C.",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Saeed Al-Owairan",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                }
+            ]
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "holanda",
+            "slug": "marrocos-holanda-1994-06-29",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "1994-06-29 13:30:00",
+            "venue": "Citrus Bowl, Orlando",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Hassan Nader",
+                    "penalty": false,
+                    "team": "marrocos"
+                },
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Bryan Roy",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "belgica",
+            "slug": "alemanha-belgica-1994-07-02",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-02 14:00:00",
+            "venue": "Soldier Field, Chicago",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Rudi Völler",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Rudi Völler",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Jürgen Klinsmann",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Georges Grün",
+                    "penalty": false,
+                    "team": "belgica"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Philippe Albert",
+                    "penalty": false,
+                    "team": "belgica"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "suica",
+            "slug": "espanha-suica-1994-07-02",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-02 05:30:00",
+            "venue": "RFK Stadium, Washington, D.C.",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 15,
+                    "player": "Fernando Hierro",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Luis Enrique (footballer)",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Txiki Begiristain",
+                    "penalty": true,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "suecia",
+            "slug": "arabia-saudita-suecia-1994-07-03",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-03 14:00:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Fahad Al-Ghesheyan",
+                    "penalty": false,
+                    "team": "arabia-saudita"
+                },
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Martin Dahlin",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Kennet Andersson",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Kennet Andersson",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "argentina",
+            "slug": "romenia-argentina-1994-07-03",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-03 05:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Ilie Dumitrescu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Ilie Dumitrescu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "Gheorghe Hagi",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Gabriel Batistuta",
+                    "penalty": true,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Abel Balbo",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "irlanda",
+            "slug": "holanda-irlanda-1994-07-04",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-04 13:00:00",
+            "venue": "Citrus Bowl, Orlando",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Wim Jonk",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "eua",
+            "slug": "brasil-eua-1994-07-04",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-04 16:30:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "italia",
+            "slug": "nigeria-italia-1994-07-05",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-05 02:00:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Emmanuel Amunike",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Roberto Baggio",
+                    "penalty": true,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 102,
+                    "player": "Roberto Baggio",
+                    "penalty": true,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "bulgaria",
+            "slug": "mexico-bulgaria-1994-07-05",
+            "stage": "round_of_16",
+            "starts_at": "1994-07-05 05:30:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Alberto García Aspe",
+                    "penalty": true,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Hristo Stoichkov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "espanha",
+            "slug": "italia-espanha-1994-07-09",
+            "stage": "quarter_final",
+            "starts_at": "1994-07-09 13:00:00",
+            "venue": "Foxboro Stadium, Foxborough",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Dino Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 58,
+                    "player": "José Luis Caminero",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "brasil",
+            "slug": "holanda-brasil-1994-07-09",
+            "stage": "quarter_final",
+            "starts_at": "1994-07-09 04:30:00",
+            "venue": "Cotton Bowl, Dallas",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Dennis Bergkamp",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Aron Winter",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Romário",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Bebeto",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Branco (footballer)",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "bulgaria",
+            "away_team": "alemanha",
+            "slug": "bulgaria-alemanha-1994-07-10",
+            "stage": "quarter_final",
+            "starts_at": "1994-07-10 13:00:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Hristo Stoichkov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Yordan Letchkov",
+                    "penalty": false,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Lothar Matthäus",
+                    "penalty": true,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "romenia",
+            "away_team": "suecia",
+            "slug": "romenia-suecia-1994-07-10",
+            "stage": "quarter_final",
+            "starts_at": "1994-07-10 16:30:00",
+            "venue": "Stanford Stadium, Stanford",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 5
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 88,
+                    "player": "Florin Răducioiu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 101,
+                    "player": "Florin Răducioiu",
+                    "penalty": false,
+                    "team": "romenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 78,
+                    "player": "Tomas Brolin",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 115,
+                    "player": "Kennet Andersson",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "bulgaria",
+            "away_team": "italia",
+            "slug": "bulgaria-italia-1994-07-13",
+            "stage": "semi_final",
+            "starts_at": "1994-07-13 05:00:00",
+            "venue": "Giants Stadium, East Rutherford",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Hristo Stoichkov",
+                    "penalty": true,
+                    "team": "bulgaria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 21,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Roberto Baggio",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "brasil",
+            "slug": "suecia-brasil-1994-07-13",
+            "stage": "semi_final",
+            "starts_at": "1994-07-13 08:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Romário",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "bulgaria",
+            "slug": "suecia-bulgaria-1994-07-16",
+            "stage": "third_place",
+            "starts_at": "1994-07-16 16:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Tomas Brolin",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 30,
+                    "player": "Håkan Mild",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Henrik Larsson",
+                    "penalty": false,
+                    "team": "suecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Kennet Andersson",
+                    "penalty": false,
+                    "team": "suecia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "italia",
+            "slug": "brasil-italia-1994-07-17",
+            "stage": "final",
+            "starts_at": "1994-07-17 16:30:00",
+            "venue": "Rose Bowl, Pasadena",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2006 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        }
+    ]
+}

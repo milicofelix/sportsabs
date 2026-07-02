@@ -142,7 +142,7 @@ class ImportMatchDataCommandTest extends TestCase
     private function createCompetitionWithTeams(): Competition
     {
         $competition = Competition::query()->create([
-            'name' => 'Copa do Mundo 2026 - Snapshot FIFA',
+            'name' => 'Copa do Mundo 2026',
             'slug' => 'copa-do-mundo-2026-fifa-snapshot',
             'sport' => 'football',
             'season' => '2026',

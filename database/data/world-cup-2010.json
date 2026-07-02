@@ -1,0 +1,2364 @@
+{
+    "competition": {
+        "name": "Copa do Mundo 2010",
+        "slug": "copa-do-mundo-2010",
+        "sport": "football",
+        "season": "2010",
+        "country": "África do Sul",
+        "starts_on": "2010-06-11",
+        "ends_on": "2010-07-11",
+        "source": "Wikipedia/FIFA match reports snapshot generated for Arena ABS"
+    },
+    "teams": [
+        {
+            "name": "Alemanha",
+            "slug": "alemanha",
+            "short_name": "GER",
+            "country_code": "GER",
+            "flag": "🇩🇪",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Argentina",
+            "slug": "argentina",
+            "short_name": "ARG",
+            "country_code": "ARG",
+            "flag": "🇦🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Argélia",
+            "slug": "argelia",
+            "short_name": "ALG",
+            "country_code": "ALG",
+            "flag": "🇩🇿",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Austrália",
+            "slug": "australia",
+            "short_name": "AUS",
+            "country_code": "AUS",
+            "flag": "🇦🇺",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Brasil",
+            "slug": "brasil",
+            "short_name": "BRA",
+            "country_code": "BRA",
+            "flag": "🇧🇷",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Camarões",
+            "slug": "camaroes",
+            "short_name": "CMR",
+            "country_code": "CMR",
+            "flag": "🇨🇲",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Chile",
+            "slug": "chile",
+            "short_name": "CHI",
+            "country_code": "CHI",
+            "flag": "🇨🇱",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Coreia do Norte",
+            "slug": "coreia-do-norte",
+            "short_name": "PRK",
+            "country_code": "PRK",
+            "flag": "🇰🇵",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Costa do Marfim",
+            "slug": "costa-do-marfim",
+            "short_name": "CIV",
+            "country_code": "CIV",
+            "flag": "🇨🇮",
+            "group": "Grupo G"
+        },
+        {
+            "name": "Dinamarca",
+            "slug": "dinamarca",
+            "short_name": "DEN",
+            "country_code": "DEN",
+            "flag": "🇩🇰",
+            "group": "Grupo E"
+        },
+        {
+            "name": "EUA",
+            "slug": "eua",
+            "short_name": "USA",
+            "country_code": "USA",
+            "flag": "🇺🇸",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Eslováquia",
+            "slug": "eslovaquia",
+            "short_name": "SVK",
+            "country_code": "SVK",
+            "flag": "🇸🇰",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Eslovênia",
+            "slug": "eslovenia",
+            "short_name": "SVN",
+            "country_code": "SVN",
+            "flag": "🇸🇮",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Espanha",
+            "slug": "espanha",
+            "short_name": "ESP",
+            "country_code": "ESP",
+            "flag": "🇪🇸",
+            "group": "Grupo H"
+        },
+        {
+            "name": "França",
+            "slug": "franca",
+            "short_name": "FRA",
+            "country_code": "FRA",
+            "flag": "🇫🇷",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Gana",
+            "slug": "gana",
+            "short_name": "GHA",
+            "country_code": "GHA",
+            "flag": "🇬🇭",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Grécia",
+            "slug": "grecia",
+            "short_name": "GRE",
+            "country_code": "GRE",
+            "flag": "🇬🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Holanda",
+            "slug": "holanda",
+            "short_name": "NED",
+            "country_code": "NED",
+            "flag": "🇳🇱",
+            "group": "Grupo E"
+        },
+        {
+            "name": "Honduras",
+            "slug": "honduras",
+            "short_name": "HON",
+            "country_code": "HON",
+            "flag": "🇭🇳",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Inglaterra",
+            "slug": "inglaterra",
+            "short_name": "ENG",
+            "country_code": "ENG",
+            "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+            "group": "Grupo C"
+        },
+        {
+            "name": "Itália",
+            "slug": "italia",
+            "short_name": "ITA",
+            "country_code": "ITA",
+            "flag": "🇮🇹",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Japão",
+            "slug": "japao",
+            "short_name": "JPN",
+            "country_code": "JPN",
+            "flag": "🇯🇵",
+            "group": "Grupo E"
+        },
+        {
+            "name": "México",
+            "slug": "mexico",
+            "short_name": "MEX",
+            "country_code": "MEX",
+            "flag": "🇲🇽",
+            "group": "Grupo A"
+        },
+        {
+            "name": "Nigéria",
+            "slug": "nigeria",
+            "short_name": "NGA",
+            "country_code": "NGA",
+            "flag": "🇳🇬",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Nova Zelândia",
+            "slug": "nova-zelandia",
+            "short_name": "NZL",
+            "country_code": "NZL",
+            "flag": "🇳🇿",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Paraguai",
+            "slug": "paraguai",
+            "short_name": "PAR",
+            "country_code": "PAR",
+            "flag": "🇵🇾",
+            "group": "Grupo F"
+        },
+        {
+            "name": "Portugal",
+            "slug": "portugal",
+            "short_name": "POR",
+            "country_code": "POR",
+            "flag": "🇵🇹",
+            "group": "Grupo G"
+        },
+        {
+            "name": "República da Coreia",
+            "slug": "republica-da-coreia",
+            "short_name": "KOR",
+            "country_code": "KOR",
+            "flag": "🇰🇷",
+            "group": "Grupo B"
+        },
+        {
+            "name": "Suíça",
+            "slug": "suica",
+            "short_name": "SUI",
+            "country_code": "SUI",
+            "flag": "🇨🇭",
+            "group": "Grupo H"
+        },
+        {
+            "name": "Sérvia",
+            "slug": "servia",
+            "short_name": "SRB",
+            "country_code": "SRB",
+            "flag": "🇷🇸",
+            "group": "Grupo D"
+        },
+        {
+            "name": "Uruguai",
+            "slug": "uruguai",
+            "short_name": "URU",
+            "country_code": "URU",
+            "flag": "🇺🇾",
+            "group": "Grupo A"
+        },
+        {
+            "name": "África do Sul",
+            "slug": "africa-do-sul",
+            "short_name": "RSA",
+            "country_code": "RSA",
+            "flag": "🇿🇦",
+            "group": "Grupo A"
+        }
+    ],
+    "matches": [
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "mexico",
+            "slug": "africa-do-sul-mexico-2010-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-11 11:00:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Siphiwe Tshabalala",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Rafael Márquez",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "franca",
+            "slug": "uruguai-franca-2010-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-11 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "uruguai",
+            "slug": "africa-do-sul-uruguai-2010-06-16",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-16 15:30:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "Diego Forlán",
+                    "penalty": true,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Diego Forlán",
+                    "penalty": true,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Álvaro Pereira",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "mexico",
+            "slug": "franca-mexico-2010-06-17",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-17 15:30:00",
+            "venue": "Peter Mokaba Stadium, Polokwane",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 64,
+                    "player": "Javier Hernández",
+                    "penalty": false,
+                    "team": "mexico"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Cuauhtémoc Blanco",
+                    "penalty": true,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "uruguai",
+            "slug": "mexico-uruguai-2010-06-22",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-22 11:00:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 43,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                }
+            ]
+        },
+        {
+            "home_team": "franca",
+            "away_team": "africa-do-sul",
+            "slug": "franca-africa-do-sul-2010-06-22",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2010-06-22 11:00:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Florent Malouda",
+                    "penalty": false,
+                    "team": "franca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Bongani Khumalo",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Katlego Mphela",
+                    "penalty": false,
+                    "team": "africa-do-sul"
+                }
+            ]
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "grecia",
+            "slug": "republica-da-coreia-grecia-2010-06-12",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-12 08:30:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Lee Jung-soo",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Park Ji-sung",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "nigeria",
+            "slug": "argentina-nigeria-2010-06-12",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-12 11:00:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 6,
+                    "player": "Gabriel Heinze",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "republica-da-coreia",
+            "slug": "argentina-republica-da-coreia-2010-06-17",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-17 08:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 17,
+                    "player": "Park Chu-young",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Gonzalo Higuaín",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 76,
+                    "player": "Gonzalo Higuaín",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Gonzalo Higuaín",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Lee Chung-yong",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "grecia",
+            "away_team": "nigeria",
+            "slug": "grecia-nigeria-2010-06-17",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-17 11:00:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 44,
+                    "player": "Dimitris Salpingidis",
+                    "penalty": false,
+                    "team": "grecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Vasilis Torosidis",
+                    "penalty": false,
+                    "team": "grecia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 16,
+                    "player": "Kalu Uche",
+                    "penalty": false,
+                    "team": "nigeria"
+                }
+            ]
+        },
+        {
+            "home_team": "nigeria",
+            "away_team": "republica-da-coreia",
+            "slug": "nigeria-republica-da-coreia-2010-06-22",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-22 15:30:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 12,
+                    "player": "Kalu Uche",
+                    "penalty": false,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Yakubu (footballer)",
+                    "penalty": true,
+                    "team": "nigeria"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Lee Jung-soo",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 49,
+                    "player": "Park Chu-young",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "grecia",
+            "away_team": "argentina",
+            "slug": "grecia-argentina-2010-06-22",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2010-06-22 15:30:00",
+            "venue": "Peter Mokaba Stadium, Polokwane",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 77,
+                    "player": "Martín Demichelis",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Martín Palermo",
+                    "penalty": false,
+                    "team": "argentina"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "eua",
+            "slug": "inglaterra-eua-2010-06-12",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-12 15:30:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 4,
+                    "player": "Steven Gerrard",
+                    "penalty": false,
+                    "team": "inglaterra"
+                },
+                {
+                    "type": "goal",
+                    "minute": 40,
+                    "player": "Clint Dempsey",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "argelia",
+            "away_team": "eslovenia",
+            "slug": "argelia-eslovenia-2010-06-13",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-13 08:30:00",
+            "venue": "Peter Mokaba Stadium, Polokwane",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Robert Koren",
+                    "penalty": false,
+                    "team": "eslovenia"
+                }
+            ]
+        },
+        {
+            "home_team": "eslovenia",
+            "away_team": "eua",
+            "slug": "eslovenia-eua-2010-06-18",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-18 11:00:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 13,
+                    "player": "Valter Birsa",
+                    "penalty": false,
+                    "team": "eslovenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 42,
+                    "player": "Zlatan Ljubijankić",
+                    "penalty": false,
+                    "team": "eslovenia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 48,
+                    "player": "Landon Donovan",
+                    "penalty": false,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Michael Bradley (soccer)",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "argelia",
+            "slug": "inglaterra-argelia-2010-06-18",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-18 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "eslovenia",
+            "away_team": "inglaterra",
+            "slug": "eslovenia-inglaterra-2010-06-23",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-23 11:00:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 23,
+                    "player": "Jermain Defoe",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "argelia",
+            "slug": "eua-argelia-2010-06-23",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2010-06-23 11:00:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Landon Donovan",
+                    "penalty": false,
+                    "team": "eua"
+                }
+            ]
+        },
+        {
+            "home_team": "servia",
+            "away_team": "gana",
+            "slug": "servia-gana-2010-06-13",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-13 11:00:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Asamoah Gyan",
+                    "penalty": true,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "australia",
+            "slug": "alemanha-australia-2010-06-13",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-13 15:30:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Lukas Podolski",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Cacau",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "servia",
+            "slug": "alemanha-servia-2010-06-18",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-18 08:30:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Milan Jovanović (footballer, born 1981)",
+                    "penalty": false,
+                    "team": "servia"
+                }
+            ]
+        },
+        {
+            "home_team": "gana",
+            "away_team": "australia",
+            "slug": "gana-australia-2010-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-19 11:00:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Asamoah Gyan",
+                    "penalty": true,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 11,
+                    "player": "Brett Holman",
+                    "penalty": false,
+                    "team": "australia"
+                }
+            ]
+        },
+        {
+            "home_team": "gana",
+            "away_team": "alemanha",
+            "slug": "gana-alemanha-2010-06-23",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-23 15:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Mesut Özil",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "australia",
+            "away_team": "servia",
+            "slug": "australia-servia-2010-06-23",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2010-06-23 15:30:00",
+            "venue": "Mbombela Stadium, Nelspruit",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 69,
+                    "player": "Tim Cahill",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Brett Holman",
+                    "penalty": false,
+                    "team": "australia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Marko Pantelić",
+                    "penalty": false,
+                    "team": "servia"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "dinamarca",
+            "slug": "holanda-dinamarca-2010-06-14",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-14 08:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "own_goal",
+                    "minute": 46,
+                    "player": "Daniel Agger",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 85,
+                    "player": "Dirk Kuyt",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "japao",
+            "away_team": "camaroes",
+            "slug": "japao-camaroes-2010-06-14",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-14 11:00:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Keisuke Honda",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "japao",
+            "slug": "holanda-japao-2010-06-19",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-19 08:30:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "dinamarca",
+            "slug": "camaroes-dinamarca-2010-06-19",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-19 15:30:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Samuel Eto'o",
+                    "penalty": false,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Nicklas Bendtner",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 61,
+                    "player": "Dennis Rommedahl",
+                    "penalty": false,
+                    "team": "dinamarca"
+                }
+            ]
+        },
+        {
+            "home_team": "dinamarca",
+            "away_team": "japao",
+            "slug": "dinamarca-japao-2010-06-24",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-24 15:30:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Jon Dahl Tomasson",
+                    "penalty": false,
+                    "team": "dinamarca"
+                },
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "Keisuke Honda",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 30,
+                    "player": "Yasuhito Endō",
+                    "penalty": false,
+                    "team": "japao"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Shinji Okazaki",
+                    "penalty": false,
+                    "team": "japao"
+                }
+            ]
+        },
+        {
+            "home_team": "camaroes",
+            "away_team": "holanda",
+            "slug": "camaroes-holanda-2010-06-24",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2010-06-24 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 65,
+                    "player": "Samuel Eto'o",
+                    "penalty": true,
+                    "team": "camaroes"
+                },
+                {
+                    "type": "goal",
+                    "minute": 36,
+                    "player": "Robin van Persie",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "Klaas-Jan Huntelaar",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "paraguai",
+            "slug": "italia-paraguai-2010-06-14",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-14 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "Daniele De Rossi",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 39,
+                    "player": "Antolín Alcaraz",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "nova-zelandia",
+            "away_team": "eslovaquia",
+            "slug": "nova-zelandia-eslovaquia-2010-06-15",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-15 08:30:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Winston Reid (footballer)",
+                    "penalty": false,
+                    "team": "nova-zelandia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Róbert Vittek",
+                    "penalty": false,
+                    "team": "eslovaquia"
+                }
+            ]
+        },
+        {
+            "home_team": "eslovaquia",
+            "away_team": "paraguai",
+            "slug": "eslovaquia-paraguai-2010-06-20",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-20 08:30:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 27,
+                    "player": "Enrique Vera",
+                    "penalty": false,
+                    "team": "paraguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 86,
+                    "player": "Cristian Riveros",
+                    "penalty": false,
+                    "team": "paraguai"
+                }
+            ]
+        },
+        {
+            "home_team": "italia",
+            "away_team": "nova-zelandia",
+            "slug": "italia-nova-zelandia-2010-06-20",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-20 11:00:00",
+            "venue": "Mbombela Stadium, Nelspruit",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Vincenzo Iaquinta",
+                    "penalty": true,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 7,
+                    "player": "Shane Smeltz",
+                    "penalty": false,
+                    "team": "nova-zelandia"
+                }
+            ]
+        },
+        {
+            "home_team": "eslovaquia",
+            "away_team": "italia",
+            "slug": "eslovaquia-italia-2010-06-24",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-24 11:00:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Róbert Vittek",
+                    "penalty": false,
+                    "team": "eslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Róbert Vittek",
+                    "penalty": false,
+                    "team": "eslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Kamil Kopúnek",
+                    "penalty": false,
+                    "team": "eslovaquia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Antonio Di Natale",
+                    "penalty": false,
+                    "team": "italia"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Fabio Quagliarella",
+                    "penalty": false,
+                    "team": "italia"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "nova-zelandia",
+            "slug": "paraguai-nova-zelandia-2010-06-24",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2010-06-24 11:00:00",
+            "venue": "Peter Mokaba Stadium, Polokwane",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "costa-do-marfim",
+            "away_team": "portugal",
+            "slug": "costa-do-marfim-portugal-2010-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-15 11:00:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "coreia-do-norte",
+            "slug": "brasil-coreia-do-norte-2010-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-15 15:30:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Maicon Sisenando",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 72,
+                    "player": "Elano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Ji Yun-nam",
+                    "penalty": false,
+                    "team": "coreia-do-norte"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "costa-do-marfim",
+            "slug": "brasil-costa-do-marfim-2010-06-20",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-20 15:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 25,
+                    "player": "Luís Fabiano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 50,
+                    "player": "Luís Fabiano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Elano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 79,
+                    "player": "Didier Drogba",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "coreia-do-norte",
+            "slug": "portugal-coreia-do-norte-2010-06-21",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-21 08:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 7,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 29,
+                    "player": "Raul Meireles",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Simão Sabrosa",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Hugo Almeida",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 60,
+                    "player": "Tiago Mendes",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Tiago Mendes",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 81,
+                    "player": "Liédson",
+                    "penalty": false,
+                    "team": "portugal"
+                },
+                {
+                    "type": "goal",
+                    "minute": 87,
+                    "player": "Cristiano Ronaldo",
+                    "penalty": false,
+                    "team": "portugal"
+                }
+            ]
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "brasil",
+            "slug": "portugal-brasil-2010-06-25",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-25 11:00:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "coreia-do-norte",
+            "away_team": "costa-do-marfim",
+            "slug": "coreia-do-norte-costa-do-marfim-2010-06-25",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2010-06-25 11:00:00",
+            "venue": "Mbombela Stadium, Nelspruit",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 14,
+                    "player": "Yaya Touré",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Romaric (footballer)",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Salomon Kalou",
+                    "penalty": false,
+                    "team": "costa-do-marfim"
+                }
+            ]
+        },
+        {
+            "home_team": "honduras",
+            "away_team": "chile",
+            "slug": "honduras-chile-2010-06-16",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-16 08:30:00",
+            "venue": "Mbombela Stadium, Nelspruit",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 34,
+                    "player": "Jean Beausejour",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "suica",
+            "slug": "espanha-suica-2010-06-16",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-16 11:00:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Gelson Fernandes",
+                    "penalty": false,
+                    "team": "suica"
+                }
+            ]
+        },
+        {
+            "home_team": "chile",
+            "away_team": "suica",
+            "slug": "chile-suica-2010-06-21",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-21 11:00:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 75,
+                    "player": "Mark González",
+                    "penalty": false,
+                    "team": "chile"
+                }
+            ]
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "honduras",
+            "slug": "espanha-honduras-2010-06-21",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-21 15:30:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 17,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "chile",
+            "away_team": "espanha",
+            "slug": "chile-espanha-2010-06-25",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-25 15:30:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 47,
+                    "player": "Rodrigo Millar",
+                    "penalty": false,
+                    "team": "chile"
+                },
+                {
+                    "type": "goal",
+                    "minute": 24,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Andrés Iniesta",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "suica",
+            "away_team": "honduras",
+            "slug": "suica-honduras-2010-06-25",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2010-06-25 15:30:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "republica-da-coreia",
+            "slug": "uruguai-republica-da-coreia-2010-06-26",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-26 11:00:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 8,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 80,
+                    "player": "Luis Suárez",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Lee Chung-yong",
+                    "penalty": false,
+                    "team": "republica-da-coreia"
+                }
+            ]
+        },
+        {
+            "home_team": "eua",
+            "away_team": "gana",
+            "slug": "eua-gana-2010-06-26",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-26 15:30:00",
+            "venue": "Royal Bafokeng Stadium, Rustenburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 62,
+                    "player": "Landon Donovan",
+                    "penalty": true,
+                    "team": "eua"
+                },
+                {
+                    "type": "goal",
+                    "minute": 5,
+                    "player": "Kevin-Prince Boateng",
+                    "penalty": false,
+                    "team": "gana"
+                },
+                {
+                    "type": "goal",
+                    "minute": 93,
+                    "player": "Asamoah Gyan",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "inglaterra",
+            "slug": "alemanha-inglaterra-2010-06-27",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-27 11:00:00",
+            "venue": "Free State Stadium, Bloemfontein",
+            "status": "finished",
+            "score": {
+                "home": 4,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 20,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 32,
+                    "player": "Lukas Podolski",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 67,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 37,
+                    "player": "Matthew Upson",
+                    "penalty": false,
+                    "team": "inglaterra"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "mexico",
+            "slug": "argentina-mexico-2010-06-27",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-27 15:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 26,
+                    "player": "Carlos Tevez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 52,
+                    "player": "Carlos Tevez",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 33,
+                    "player": "Gonzalo Higuaín",
+                    "penalty": false,
+                    "team": "argentina"
+                },
+                {
+                    "type": "goal",
+                    "minute": 71,
+                    "player": "Javier Hernández",
+                    "penalty": false,
+                    "team": "mexico"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "eslovaquia",
+            "slug": "holanda-eslovaquia-2010-06-28",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-28 11:00:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 84,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Róbert Vittek",
+                    "penalty": true,
+                    "team": "eslovaquia"
+                }
+            ]
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "chile",
+            "slug": "brasil-chile-2010-06-28",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-28 15:30:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 35,
+                    "player": "Juan (footballer, born 1979)",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 38,
+                    "player": "Luís Fabiano",
+                    "penalty": false,
+                    "team": "brasil"
+                },
+                {
+                    "type": "goal",
+                    "minute": 59,
+                    "player": "Robinho",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "japao",
+            "slug": "paraguai-japao-2010-06-29",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-29 11:00:00",
+            "venue": "Loftus Versfeld Stadium, Pretoria",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 0
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 5,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": []
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "portugal",
+            "slug": "espanha-portugal-2010-06-29",
+            "stage": "round_of_16",
+            "starts_at": "2010-06-29 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 0
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 63,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "brasil",
+            "slug": "holanda-brasil-2010-07-02",
+            "stage": "quarter_final",
+            "starts_at": "2010-07-02 11:00:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 53,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 10,
+                    "player": "Robinho",
+                    "penalty": false,
+                    "team": "brasil"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "gana",
+            "slug": "uruguai-gana-2010-07-02",
+            "stage": "quarter_final",
+            "starts_at": "2010-07-02 15:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "penalty_score": {
+                "home": 4,
+                "away": 2
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 55,
+                    "player": "Diego Forlán",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 45,
+                    "player": "Sulley Muntari",
+                    "penalty": false,
+                    "team": "gana"
+                }
+            ]
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "alemanha",
+            "slug": "argentina-alemanha-2010-07-03",
+            "stage": "quarter_final",
+            "starts_at": "2010-07-03 11:00:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 4
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 3,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 68,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 89,
+                    "player": "Miroslav Klose",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 74,
+                    "player": "Arne Friedrich",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "espanha",
+            "slug": "paraguai-espanha-2010-07-03",
+            "stage": "quarter_final",
+            "starts_at": "2010-07-03 15:30:00",
+            "venue": "Ellis Park Stadium, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 83,
+                    "player": "David Villa",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "holanda",
+            "slug": "uruguai-holanda-2010-07-06",
+            "stage": "semi_final",
+            "starts_at": "2010-07-06 15:30:00",
+            "venue": "Cape Town Stadium, Cape Town",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 41,
+                    "player": "Diego Forlán",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 90,
+                    "player": "Maxi Pereira",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 18,
+                    "player": "Giovanni van Bronckhorst",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 70,
+                    "player": "Wesley Sneijder",
+                    "penalty": false,
+                    "team": "holanda"
+                },
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Arjen Robben",
+                    "penalty": false,
+                    "team": "holanda"
+                }
+            ]
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "espanha",
+            "slug": "alemanha-espanha-2010-07-07",
+            "stage": "semi_final",
+            "starts_at": "2010-07-07 15:30:00",
+            "venue": "Moses Mabhida Stadium, Durban",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 73,
+                    "player": "Carles Puyol",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "alemanha",
+            "slug": "uruguai-alemanha-2010-07-10",
+            "stage": "third_place",
+            "starts_at": "2010-07-10 15:30:00",
+            "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 3
+            },
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 28,
+                    "player": "Edinson Cavani",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 51,
+                    "player": "Diego Forlán",
+                    "penalty": false,
+                    "team": "uruguai"
+                },
+                {
+                    "type": "goal",
+                    "minute": 19,
+                    "player": "Thomas Müller",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 56,
+                    "player": "Marcell Jansen",
+                    "penalty": false,
+                    "team": "alemanha"
+                },
+                {
+                    "type": "goal",
+                    "minute": 82,
+                    "player": "Sami Khedira",
+                    "penalty": false,
+                    "team": "alemanha"
+                }
+            ]
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "espanha",
+            "slug": "holanda-espanha-2010-07-11",
+            "stage": "final",
+            "starts_at": "2010-07-11 15:30:00",
+            "venue": "Soccer City, Johannesburg",
+            "status": "finished",
+            "score": {
+                "home": 0,
+                "away": 1
+            },
+            "score_note": "apos prorrogacao",
+            "source": "Wikipedia 2010 FIFA World Cup match page with FIFA match report references",
+            "events": [
+                {
+                    "type": "goal",
+                    "minute": 116,
+                    "player": "Andrés Iniesta",
+                    "penalty": false,
+                    "team": "espanha"
+                }
+            ]
+        }
+    ]
+}

@@ -8,11 +8,13 @@ import type { MatchSummary, TeamSummary } from '../types';
 type CompetitionFilter = {
     name: string;
     slug: string;
+    country?: string | null;
+    can_edit_scores?: boolean;
     matches_count: number;
 };
 
 type MatchWithCompetition = MatchSummary & {
-    competition: Pick<CompetitionFilter, 'name' | 'slug'>;
+    competition: Pick<CompetitionFilter, 'name' | 'slug' | 'can_edit_scores'>;
 };
 
 type Props = {
@@ -20,6 +22,7 @@ type Props = {
         competition?: string;
         status?: string;
     };
+    competition?: CompetitionFilter | null;
     competitions: CompetitionFilter[];
     matches: MatchWithCompetition[];
 };
@@ -39,14 +42,14 @@ const statusFilters = [
     { label: 'Encerrados', value: 'finished' },
 ];
 
-export default function Matches({ filters, competitions, matches }: Props) {
+export default function Matches({ competition, filters, competitions, matches }: Props) {
     const { errors, flash } = usePage<SharedProps>().props;
     const scheduledCount = matches.filter((match) => match.status === 'scheduled').length;
     const finishedCount = matches.filter((match) => match.status === 'finished').length;
     const groupedMatches = groupByDate(matches);
 
     return (
-        <AppShell competitionName="Jogos">
+        <AppShell competitionCountry={competition?.country} competitionName="Jogos">
             <Head title="Jogos" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">
@@ -133,10 +136,15 @@ export default function Matches({ filters, competitions, matches }: Props) {
 
 function MatchListRow({ match }: { match: MatchWithCompetition }) {
     const isFinished = match.status === 'finished';
+    const canEditScores = match.competition.can_edit_scores ?? true;
     const [homeScore, setHomeScore] = useState(match.home_score ?? '');
     const [awayScore, setAwayScore] = useState(match.away_score ?? '');
 
     const save = () => {
+        if (!canEditScores) {
+            return;
+        }
+
         router.post(`/jogos/${match.slug}/placar`, {
             home_score: homeScore === '' ? null : Number(homeScore),
             away_score: awayScore === '' ? null : Number(awayScore),
@@ -157,21 +165,25 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
                 isFinished={isFinished}
                 setAwayScore={setAwayScore}
                 setHomeScore={setHomeScore}
+                readOnly={!canEditScores}
             />
             <TeamInline team={match.away_team} />
             <div className="match-meta text-right">
                 <span className="block font-semibold text-white/72">{match.competition.name}</span>
+                {!canEditScores && <span className="mt-1 block text-xs font-black uppercase text-white/38">Somente leitura</span>}
                 {match.venue && <span className="mt-1 block text-xs text-white/42">{match.venue}</span>}
             </div>
             <div className="match-actions flex min-w-0 items-center justify-end gap-2">
-                <button
-                    className="inline-flex h-9 w-[92px] shrink-0 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
-                    onClick={save}
-                    type="button"
-                >
-                    <Save className="h-4 w-4" />
-                    Salvar
-                </button>
+                {canEditScores && (
+                    <button
+                        className="inline-flex h-9 w-[92px] shrink-0 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
+                        onClick={save}
+                        type="button"
+                    >
+                        <Save className="h-4 w-4" />
+                        Salvar
+                    </button>
+                )}
                 <Link className="inline-flex h-9 w-11 shrink-0 items-center justify-center rounded-md border border-white/10 text-xs font-black text-white/62 transition hover:text-white" href={`/jogos/${match.slug}`}>
                     Ver
                 </Link>
@@ -184,12 +196,14 @@ function ScoreEditor({
     awayScore,
     homeScore,
     isFinished,
+    readOnly,
     setAwayScore,
     setHomeScore,
 }: {
     awayScore: number | string;
     homeScore: number | string;
     isFinished: boolean;
+    readOnly: boolean;
     setAwayScore: (value: string) => void;
     setHomeScore: (value: string) => void;
 }) {
@@ -197,17 +211,18 @@ function ScoreEditor({
         <div className={`grid grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-md px-2 py-1 ${
             isFinished ? 'bg-[#29c65f]/18 ring-1 ring-[#29c65f]/30' : 'bg-white/8 ring-1 ring-white/10'
         }`}>
-            <ScoreInput value={homeScore} onChange={setHomeScore} />
+            <ScoreInput readOnly={readOnly} value={homeScore} onChange={setHomeScore} />
             <span className="text-xs font-black text-white/58">x</span>
-            <ScoreInput value={awayScore} onChange={setAwayScore} />
+            <ScoreInput readOnly={readOnly} value={awayScore} onChange={setAwayScore} />
         </div>
     );
 }
 
-function ScoreInput({ onChange, value }: { onChange: (value: string) => void; value: number | string }) {
+function ScoreInput({ onChange, readOnly, value }: { onChange: (value: string) => void; readOnly: boolean; value: number | string }) {
     return (
         <input
-            className="h-8 w-full rounded-md border border-white/10 bg-[#07111a] text-center text-sm font-black text-white outline-none transition focus:border-[#29c65f]"
+            className="h-8 w-full rounded-md border border-white/10 bg-[#07111a] text-center text-sm font-black text-white outline-none transition focus:border-[#29c65f] disabled:cursor-not-allowed disabled:bg-white/5 disabled:text-white/48"
+            disabled={readOnly}
             min={0}
             onChange={(event) => onChange(event.target.value)}
             placeholder="-"

@@ -1,6 +1,9 @@
 {
   "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
   "team_slug": "alemanha",
+  "coach": {
+    "name": "Julian Nagelsmann"
+  },
   "statistics": [
     {
       "rank": 4,

@@ -9,6 +9,8 @@ import {
     ListOrdered,
     Network,
     Newspaper,
+    PanelLeftClose,
+    PanelLeftOpen,
     Search,
     Settings,
     Shield,
@@ -18,10 +20,11 @@ import {
     Video,
     Volleyball,
 } from 'lucide-react';
-import type { PropsWithChildren } from 'react';
+import { useEffect, useState, type PropsWithChildren } from 'react';
 
 type Props = PropsWithChildren<{
     competitionName?: string;
+    competitionCountry?: string | null;
 }>;
 
 const tabs = [
@@ -56,28 +59,56 @@ const mobileItems = [
 ];
 const competitionAwarePaths = new Set(['/jogos', '/classificacao', '/analises', '/mata-mata', '/times', '/estatisticas', '/noticias']);
 
-export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: Props) {
+export function AppShell({ children, competitionName = 'Copa do Mundo 2026', competitionCountry = null }: Props) {
     const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
     const currentHash = typeof window !== 'undefined' ? window.location.hash : '';
     const currentCompetitionSlug = currentCompetitionFromLocation();
+    const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
     const hrefFor = (href: string) => competitionAwareHref(href, currentCompetitionSlug);
     const homeHref = currentCompetitionSlug ? `/competicoes/${currentCompetitionSlug}` : '/';
 
+    useEffect(() => {
+        setSidebarCollapsed(window.localStorage.getItem('arena-abs-sidebar-collapsed') === 'true');
+    }, []);
+
+    const toggleSidebar = () => {
+        setSidebarCollapsed((current) => {
+            const next = !current;
+
+            window.localStorage.setItem('arena-abs-sidebar-collapsed', String(next));
+
+            return next;
+        });
+    };
+
     return (
-        <div className="min-h-screen pb-24 lg:grid lg:grid-cols-[290px_1fr] lg:pb-0">
-            <aside className="hidden border-r border-white/10 bg-[#050b11]/92 lg:flex lg:min-h-screen lg:flex-col">
-                <div className="border-b border-white/10 px-5 py-7">
-                    <Link href={homeHref} className="flex items-center gap-3 text-white">
+        <div
+            className="min-h-screen pb-24 lg:grid lg:pb-0"
+            style={{ gridTemplateColumns: sidebarCollapsed ? '88px minmax(0, 1fr)' : '290px minmax(0, 1fr)' }}
+        >
+            <aside className="relative hidden border-r border-white/10 bg-[#050b11]/92 transition-[width] duration-300 lg:flex lg:min-h-screen lg:flex-col">
+                <button
+                    aria-label={sidebarCollapsed ? 'Mostrar menu lateral' : 'Ocultar menu lateral'}
+                    className="absolute -right-4 top-7 z-30 grid h-9 w-9 place-items-center rounded-full border border-white/12 bg-[#0b141d] text-white shadow-lg shadow-black/20 transition hover:border-[#29c65f]/60 hover:text-[#29c65f]"
+                    onClick={toggleSidebar}
+                    title={sidebarCollapsed ? 'Mostrar menu' : 'Ocultar menu'}
+                    type="button"
+                >
+                    {sidebarCollapsed ? <PanelLeftOpen className="h-4 w-4" /> : <PanelLeftClose className="h-4 w-4" />}
+                </button>
+
+                <div className={`${sidebarCollapsed ? 'px-4' : 'px-5'} border-b border-white/10 py-7`}>
+                    <Link href={homeHref} className={`flex items-center gap-3 text-white ${sidebarCollapsed ? 'justify-center' : ''}`}>
                         <span className="grid h-12 w-12 place-items-center rounded-full bg-[#29c65f]/16 ring-1 ring-[#29c65f]/35">
                             <Shield className="h-7 w-7 fill-[#29c65f]/25 text-[#29c65f]" aria-hidden="true" />
                         </span>
-                        <span className="text-2xl font-black">
+                        <span className={`${sidebarCollapsed ? 'hidden' : 'block'} text-2xl font-black`}>
                             ARENA <span className="text-[#29c65f]">ABS</span>
                         </span>
                     </Link>
                 </div>
 
-                <nav className="flex-1 space-y-2 px-4 py-6">
+                <nav className={`${sidebarCollapsed ? 'px-3' : 'px-4'} flex-1 space-y-2 py-6`}>
                     {sidebarItems.map(({ label, icon: Icon, href }) => {
                         const baseHref = href.split('#')[0];
                         const targetHash = href.includes('#') ? `#${href.split('#')[1]}` : '';
@@ -89,19 +120,21 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                         return (
                             <Link
                                 key={label}
-                                className={`flex h-12 w-full items-center gap-4 rounded-md px-4 text-sm font-bold transition ${
+                                aria-label={sidebarCollapsed ? label : undefined}
+                                className={`flex h-12 w-full items-center rounded-md text-sm font-bold transition ${
                                     active ? 'bg-[#29c65f] text-white shadow-lg shadow-[#29c65f]/18' : 'text-white/82 hover:bg-white/7 hover:text-white'
-                                }`}
+                                } ${sidebarCollapsed ? 'justify-center px-0' : 'gap-4 px-4'}`}
                                 href={itemHref}
+                                title={sidebarCollapsed ? label : undefined}
                             >
                                 <Icon className="h-5 w-5" aria-hidden="true" />
-                                {label}
+                                <span className={sidebarCollapsed ? 'hidden' : 'block'}>{label}</span>
                             </Link>
                         );
                     })}
                 </nav>
 
-                <div className="px-5 pb-8">
+                <div className={`${sidebarCollapsed ? 'hidden' : 'block'} px-5 pb-8`}>
                     <div className="overflow-hidden rounded-lg border border-white/12 bg-gradient-to-br from-[#10241b] to-[#081018] p-5">
                         <div className="mb-4 flex min-h-28 items-end justify-between gap-3">
                             <div>
@@ -133,18 +166,25 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
 
             <div className="min-w-0">
                 <header className="sticky top-0 z-20 border-b border-white/10 bg-[#071018]/92 text-white backdrop-blur-xl">
-                    <div className="flex h-[92px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-9">
-                        <div className="flex min-w-0 items-center gap-4">
+                    <div className="flex min-h-[92px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-9">
+                        <div className="flex min-w-0 flex-1 items-center gap-4">
                             <span className="text-4xl" aria-hidden="true">🏆</span>
-                            <div className="min-w-0">
+                            <div className="min-w-0 max-w-[min(56rem,calc(100vw-11rem))] flex-1">
                                 <h1 className="truncate text-2xl font-black">{competitionName}</h1>
-                                <span className="mt-1 inline-flex rounded-md bg-[#29c65f]/15 px-3 py-1 text-xs font-black text-[#29c65f]">
-                                    Em andamento
-                                </span>
+                                <div className="mt-1 flex flex-wrap items-center gap-2 overflow-hidden">
+                                    <span className="inline-flex rounded-md bg-[#29c65f]/15 px-3 py-1 text-xs font-black text-[#29c65f]">
+                                        Em andamento
+                                    </span>
+                                    {competitionCountry && (
+                                        <span className="inline-flex max-w-full whitespace-normal rounded-md border border-white/10 bg-white/5 px-3 py-1 text-xs font-black leading-5 text-white/72">
+                                            Sede: {competitionCountry}
+                                        </span>
+                                    )}
+                                </div>
                             </div>
                         </div>
 
-                        <nav className="hidden items-center gap-7 xl:flex">
+                        <nav className="hidden shrink-0 items-center gap-7 xl:flex">
                             {tabs.map((tab) => {
                                 const active = tab.href === '/' ? currentPath === '/' || currentPath.startsWith('/competicoes/') : currentPath.startsWith(tab.href);
                                 const tabHref = hrefFor(tab.href);
@@ -163,7 +203,7 @@ export function AppShell({ children, competitionName = 'Copa do Mundo 2026' }: P
                             )})}
                         </nav>
 
-                        <div className="flex items-center gap-3">
+                        <div className="flex shrink-0 items-center gap-3">
                             <Link className="grid h-12 w-12 place-items-center rounded-full border border-white/12 bg-white/5" href="/buscar" aria-label="Pesquisar">
                                 <Search className="h-5 w-5" />
                             </Link>

@@ -48,6 +48,7 @@ class DashboardData
             'name' => $competition->name,
             'slug' => $competition->slug,
             'season' => $competition->season,
+            'country' => $competition->country,
             'teams_count' => $competition->teams_count,
             'matches_count' => $competition->matches_count,
         ];

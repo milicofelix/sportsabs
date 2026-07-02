@@ -8,6 +8,7 @@ type CompetitionSummary = {
     name: string;
     slug: string;
     season?: string | null;
+    country?: string | null;
     teams_count?: number;
     matches_count?: number;
 };
@@ -61,7 +62,7 @@ export default function GroupAnalyses({ competition, competitions, filters, grou
     const activeGroup = groups.find((group) => group.group === filters.group) ?? groups[0];
 
     return (
-        <AppShell competitionName="Analises IA">
+        <AppShell competitionCountry={competition.country} competitionName="Analises IA">
             <Head title="Analises IA" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">

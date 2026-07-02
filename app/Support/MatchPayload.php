@@ -19,6 +19,7 @@ class MatchPayload
             'competition' => [
                 'name' => $match->competition->name,
                 'slug' => $match->competition->slug,
+                'can_edit_scores' => $match->competition->allowsScoreEditing(),
             ],
             'home_team' => $this->team($match->homeTeam),
             'away_team' => $this->team($match->awayTeam),

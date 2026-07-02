@@ -7,6 +7,7 @@ import type { CardLeader, TeamSummary, TopAssistant, TopScorer } from '../types'
 type CompetitionFilter = {
     name: string;
     slug: string;
+    country?: string | null;
     matches_count: number;
 };
 
@@ -19,15 +20,16 @@ type Props = {
     filters: {
         competition?: string;
     };
+    competition?: CompetitionFilter | null;
     competitions: CompetitionFilter[];
     topScorers: ScorerRow[];
     topAssists: AssistantRow[];
     cards: CardRow[];
 };
 
-export default function Statistics({ filters, competitions, topScorers, topAssists, cards }: Props) {
+export default function Statistics({ competition, filters, competitions, topScorers, topAssists, cards }: Props) {
     return (
-        <AppShell competitionName="Estatisticas">
+        <AppShell competitionCountry={competition?.country} competitionName="Estatisticas">
             <Head title="Estatisticas" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">

@@ -17,6 +17,7 @@ class MatchController extends Controller
             'competition' => [
                 'name' => $match->competition->name,
                 'slug' => $match->competition->slug,
+                'country' => $match->competition->country,
             ],
             'match' => [
                 'slug' => $match->slug,

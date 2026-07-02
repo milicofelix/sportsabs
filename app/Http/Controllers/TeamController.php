@@ -46,6 +46,7 @@ class TeamController extends Controller
             'competition' => [
                 'name' => $team->competition->name,
                 'slug' => $team->competition->slug,
+                'country' => $team->competition->country,
             ],
             'team' => [
                 'name' => $team->name,

@@ -1,6 +1,9 @@
 {
   "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
   "team_slug": "argentina",
+  "coach": {
+    "name": "Lionel Scaloni"
+  },
   "statistics": [
     {
       "rank": 1,

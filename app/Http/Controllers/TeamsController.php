@@ -15,6 +15,9 @@ class TeamsController extends Controller
     {
         $competitionSlug = $request->string('competition')->toString();
         $search = $request->string('search')->trim()->toString();
+        $competition = $competitionSlug !== ''
+            ? Competition::query()->where('slug', $competitionSlug)->firstOrFail()
+            : null;
 
         $teams = Team::query()
             ->with(['competition'])
@@ -39,6 +42,11 @@ class TeamsController extends Controller
                 'competition' => $competitionSlug,
                 'search' => $search,
             ],
+            'competition' => $competition ? [
+                'name' => $competition->name,
+                'slug' => $competition->slug,
+                'country' => $competition->country,
+            ] : null,
             'competitions' => Competition::query()
                 ->withCount('teams')
                 ->orderBy('name')
@@ -46,6 +54,7 @@ class TeamsController extends Controller
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
+                    'country' => $competition->country,
                     'teams_count' => $competition->teams_count,
                 ])
                 ->all(),

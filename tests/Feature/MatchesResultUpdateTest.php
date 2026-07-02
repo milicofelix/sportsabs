@@ -59,6 +59,40 @@ class MatchesResultUpdateTest extends TestCase
         $this->assertSame(4, Team::query()->where('slug', 'brasil')->firstOrFail()->metadata['standing']['points']);
     }
 
+    public function test_it_blocks_score_updates_for_historical_competitions(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa Historica',
+            'slug' => 'copa-historica',
+            'sport' => 'football',
+            'season' => '1998',
+        ]);
+        $brasil = $this->createTeam($competition, 'Brasil', 'brasil', 0, 0);
+        $franca = $this->createTeam($competition, 'Franca', 'franca', 0, 0);
+        $match = GameMatch::query()->create([
+            'competition_id' => $competition->id,
+            'home_team_id' => $brasil->id,
+            'away_team_id' => $franca->id,
+            'slug' => 'brasil-franca-1998-07-12',
+            'stage' => 'final',
+            'starts_at' => '1998-07-12 16:00:00',
+            'status' => 'finished',
+            'home_score' => 0,
+            'away_score' => 3,
+        ]);
+
+        $this->post("/jogos/{$match->slug}/placar", [
+            'home_score' => 3,
+            'away_score' => 0,
+        ])->assertSessionHasErrors('score');
+
+        $this->assertDatabaseHas('matches', [
+            'slug' => $match->slug,
+            'home_score' => 0,
+            'away_score' => 3,
+        ]);
+    }
+
     private function createTeam(Competition $competition, string $name, string $slug, int $points, int $played): Team
     {
         return Team::query()->create([

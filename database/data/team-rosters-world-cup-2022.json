@@ -12,6 +12,9 @@
             "country_code": "ECU",
             "flag": "🇪🇨",
             "group": "Grupo A",
+            "coach": {
+                "name": "Gustavo Alfaro"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -179,6 +182,9 @@
             "country_code": "NED",
             "flag": "🇳🇱",
             "group": "Grupo A",
+            "coach": {
+                "name": "Louis van Gaal"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -346,6 +352,9 @@
             "country_code": "QAT",
             "flag": "🇶🇦",
             "group": "Grupo A",
+            "coach": {
+                "name": "Félix Sánchez"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -513,6 +522,9 @@
             "country_code": "SEN",
             "flag": "🇸🇳",
             "group": "Grupo A",
+            "coach": {
+                "name": "Aliou Cissé"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -680,6 +692,9 @@
             "country_code": "ENG",
             "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
             "group": "Grupo B",
+            "coach": {
+                "name": "Gareth Southgate"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -847,6 +862,9 @@
             "country_code": "IRN",
             "flag": "🇮🇷",
             "group": "Grupo B",
+            "coach": {
+                "name": "Carlos Queiroz"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1008,6 +1026,9 @@
             "country_code": "USA",
             "flag": "🇺🇸",
             "group": "Grupo B",
+            "coach": {
+                "name": "Gregg Berhalter"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1175,6 +1196,9 @@
             "country_code": "WAL",
             "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
             "group": "Grupo B",
+            "coach": {
+                "name": "Rob Page"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1342,6 +1366,9 @@
             "country_code": "ARG",
             "flag": "🇦🇷",
             "group": "Grupo C",
+            "coach": {
+                "name": "Lionel Scaloni"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1509,6 +1536,9 @@
             "country_code": "MEX",
             "flag": "🇲🇽",
             "group": "Grupo C",
+            "coach": {
+                "name": "Gerardo Martino"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1676,6 +1706,9 @@
             "country_code": "POL",
             "flag": "🇵🇱",
             "group": "Grupo C",
+            "coach": {
+                "name": "Czesław Michniewicz"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -1843,6 +1876,9 @@
             "country_code": "KSA",
             "flag": "🇸🇦",
             "group": "Grupo C",
+            "coach": {
+                "name": "Hervé Renard"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2010,6 +2046,9 @@
             "country_code": "AUS",
             "flag": "🇦🇺",
             "group": "Grupo D",
+            "coach": {
+                "name": "Graham Arnold"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2177,6 +2216,9 @@
             "country_code": "DEN",
             "flag": "🇩🇰",
             "group": "Grupo D",
+            "coach": {
+                "name": "Kasper Hjulmand"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2344,6 +2386,9 @@
             "country_code": "FRA",
             "flag": "🇫🇷",
             "group": "Grupo D",
+            "coach": {
+                "name": "Didier Deschamps"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2511,6 +2556,9 @@
             "country_code": "TUN",
             "flag": "🇹🇳",
             "group": "Grupo D",
+            "coach": {
+                "name": "Jalel Kadri"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2678,6 +2726,9 @@
             "country_code": "CRC",
             "flag": "🇨🇷",
             "group": "Grupo E",
+            "coach": {
+                "name": "Luis Fernando Suárez"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -2845,6 +2896,9 @@
             "country_code": "GER",
             "flag": "🇩🇪",
             "group": "Grupo E",
+            "coach": {
+                "name": "Hans-Dieter Flick"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3012,6 +3066,9 @@
             "country_code": "JPN",
             "flag": "🇯🇵",
             "group": "Grupo E",
+            "coach": {
+                "name": "Hajime Moriyasu"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3179,6 +3236,9 @@
             "country_code": "ESP",
             "flag": "🇪🇸",
             "group": "Grupo E",
+            "coach": {
+                "name": "Luis Enrique"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3346,6 +3406,9 @@
             "country_code": "BEL",
             "flag": "🇧🇪",
             "group": "Grupo F",
+            "coach": {
+                "name": "Roberto Martínez"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3513,6 +3576,9 @@
             "country_code": "CAN",
             "flag": "🇨🇦",
             "group": "Grupo F",
+            "coach": {
+                "name": "John Herdman"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3680,6 +3746,9 @@
             "country_code": "CRO",
             "flag": "🇭🇷",
             "group": "Grupo F",
+            "coach": {
+                "name": "Zlatko Dalić"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -3847,6 +3916,9 @@
             "country_code": "MAR",
             "flag": "🇲🇦",
             "group": "Grupo F",
+            "coach": {
+                "name": "Walid Regragui"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4014,6 +4086,9 @@
             "country_code": "BRA",
             "flag": "🇧🇷",
             "group": "Grupo G",
+            "coach": {
+                "name": "Tite"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4181,6 +4256,9 @@
             "country_code": "CMR",
             "flag": "🇨🇲",
             "group": "Grupo G",
+            "coach": {
+                "name": "Rigobert Song"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4348,6 +4426,9 @@
             "country_code": "SRB",
             "flag": "🇷🇸",
             "group": "Grupo G",
+            "coach": {
+                "name": "Dragan Stojković"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4515,6 +4596,9 @@
             "country_code": "SUI",
             "flag": "🇨🇭",
             "group": "Grupo G",
+            "coach": {
+                "name": "Murat Yakin"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4682,6 +4766,9 @@
             "country_code": "GHA",
             "flag": "🇬🇭",
             "group": "Grupo H",
+            "coach": {
+                "name": "Otto Addo"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -4849,6 +4936,9 @@
             "country_code": "POR",
             "flag": "🇵🇹",
             "group": "Grupo H",
+            "coach": {
+                "name": "Fernando Santos"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -5016,6 +5106,9 @@
             "country_code": "KOR",
             "flag": "🇰🇷",
             "group": "Grupo H",
+            "coach": {
+                "name": "Paulo Bento"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {
@@ -5183,6 +5276,9 @@
             "country_code": "URU",
             "flag": "🇺🇾",
             "group": "Grupo H",
+            "coach": {
+                "name": "Diego Alonso"
+            },
             "source": "Wikipedia 2022 FIFA World Cup squads, final squad lists",
             "players": [
                 {

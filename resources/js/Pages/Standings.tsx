@@ -9,6 +9,7 @@ type CompetitionSummary = {
     name: string;
     slug: string;
     season?: string | null;
+    country?: string | null;
     teams_count?: number;
     matches_count?: number;
 };
@@ -28,7 +29,7 @@ export default function Standings({ filters, competition, competitions, standing
     const leader = groups[0]?.[1]?.[0]?.team.name ?? 'A definir';
 
     return (
-        <AppShell competitionName="Classificacao">
+        <AppShell competitionCountry={competition.country} competitionName="Classificacao">
             <Head title="Classificacao" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">

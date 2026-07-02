@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Models\Competition;
 use App\Models\Player;
 use App\Models\Team;
+use App\Support\RosterPlayersPayload;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -12,6 +13,11 @@ use InvalidArgumentException;
 
 class TeamRostersDataImporter
 {
+    public function __construct(
+        private readonly RosterPlayersPayload $rosterPlayersPayload,
+    ) {
+    }
+
     /**
      * @return array{teams: int, players: int}
      */
@@ -26,7 +32,7 @@ class TeamRostersDataImporter
 
         return [
             'teams' => count($payload['teams']),
-            'players' => collect($payload['teams'])->sum(fn (array $team) => count($team['players'] ?? [])),
+            'players' => collect($payload['teams'])->sum(fn (array $team) => count($this->rosterPlayersPayload->fromTeamData($team))),
         ];
     }
 
@@ -61,6 +67,7 @@ class TeamRostersDataImporter
                         'group',
                         'group_name',
                         'players',
+                        'coach',
                     ]),
                 ];
 
@@ -82,13 +89,13 @@ class TeamRostersDataImporter
 
                 $team->players()->delete();
 
-                foreach ($teamData['players'] as $playerData) {
+                foreach ($this->rosterPlayersPayload->fromTeamData($teamData) as $playerData) {
                     Player::query()->create([
                         'team_id' => $team->id,
                         'name' => $playerData['name'],
-                        'position' => $playerData['position'] ?? null,
-                        'shirt_number' => $playerData['shirt_number'] ?? null,
-                        'metadata' => Arr::except($playerData, ['name', 'position', 'shirt_number']),
+                        'position' => $playerData['position'],
+                        'shirt_number' => $playerData['shirt_number'],
+                        'metadata' => $playerData['metadata'],
                     ]);
                 }
             }
@@ -164,6 +171,14 @@ class TeamRostersDataImporter
             if (! isset($team['players']) || ! is_array($team['players']) || $team['players'] === []) {
                 $errors[] = "teams.{$teamIndex}.players: informe ao menos um jogador.";
                 continue;
+            }
+
+            if (isset($team['coach']) && ! is_array($team['coach'])) {
+                $errors[] = "teams.{$teamIndex}.coach: deve ser um objeto.";
+            }
+
+            if (isset($team['coach']) && is_array($team['coach']) && isset($team['coach']['name']) && (! is_string($team['coach']['name']) || trim($team['coach']['name']) === '')) {
+                $errors[] = "teams.{$teamIndex}.coach.name: deve ser texto.";
             }
 
             foreach ($team['players'] as $playerIndex => $player) {

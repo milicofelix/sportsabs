@@ -28,9 +28,15 @@ class StatisticsController extends Controller
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
+                    'country' => $competition->country,
                     'matches_count' => $competition->matches_count,
                 ])
                 ->all(),
+            'competition' => $competition ? [
+                'name' => $competition->name,
+                'slug' => $competition->slug,
+                'country' => $competition->country,
+            ] : null,
             'topScorers' => $leaderboard->topScorers($competition),
             'topAssists' => $leaderboard->topAssists($competition),
             'cards' => $leaderboard->cards($competition),

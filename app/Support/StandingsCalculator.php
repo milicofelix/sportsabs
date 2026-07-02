@@ -11,6 +11,7 @@ class StandingsCalculator
     public function forCompetition(Competition $competition): Collection
     {
         $teams = $competition->teams()->orderBy('group_name')->orderBy('name')->get();
+        $pointsForWin = $this->pointsForWin($competition);
 
         if ($teams->contains(fn ($team) => is_array($team->metadata) && isset($team->metadata['standing']))) {
             return $teams
@@ -64,7 +65,7 @@ class StandingsCalculator
                 continue;
             }
 
-            $this->applyMatch($rows, $match);
+            $this->applyMatch($rows, $match, $pointsForWin);
         }
 
         return collect($rows)
@@ -84,7 +85,7 @@ class StandingsCalculator
             ->groupBy(fn (array $row) => $row['team']->group_name ?: 'Geral');
     }
 
-    private function applyMatch(array &$rows, GameMatch $match): void
+    private function applyMatch(array &$rows, GameMatch $match, int $pointsForWin): void
     {
         $home = &$rows[$match->home_team_id];
         $away = &$rows[$match->away_team_id];
@@ -98,7 +99,7 @@ class StandingsCalculator
 
         if ($match->home_score > $match->away_score) {
             $home['wins']++;
-            $home['points'] += 3;
+            $home['points'] += $pointsForWin;
             $away['losses']++;
 
             return;
@@ -106,7 +107,7 @@ class StandingsCalculator
 
         if ($match->home_score < $match->away_score) {
             $away['wins']++;
-            $away['points'] += 3;
+            $away['points'] += $pointsForWin;
             $home['losses']++;
 
             return;
@@ -116,5 +117,16 @@ class StandingsCalculator
         $away['draws']++;
         $home['points']++;
         $away['points']++;
+    }
+
+    private function pointsForWin(Competition $competition): int
+    {
+        $points = $competition->metadata['format']['points_for_win'] ?? null;
+
+        if (is_numeric($points) && (int) $points > 0) {
+            return (int) $points;
+        }
+
+        return 3;
     }
 }

@@ -7,7 +7,7 @@ import { TeamAvatar } from '../Components/TeamAvatar';
 import type { MatchSummary } from '../types';
 
 type Props = {
-    competition: { name: string; slug: string };
+    competition: { name: string; slug: string; country?: string | null };
     team: {
         name: string;
         slug: string;
@@ -30,7 +30,7 @@ type Props = {
 
 export default function Team({ competition, team, matches }: Props) {
     return (
-        <AppShell competitionName={competition.name}>
+        <AppShell competitionCountry={competition.country} competitionName={competition.name}>
             <Head title={team.name} />
 
             <section className="mb-5 rounded-lg bg-white p-5 text-[#101820] shadow-sm ring-1 ring-black/8">
