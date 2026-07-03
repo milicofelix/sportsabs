@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "costa-do-marfim",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Yahia Fofana",
+            "rank": 100,
+            "country_code": "CIV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ousmane Diomande",
+            "rank": 101,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ghislain Konan",
+            "rank": 102,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jean Michaël Seri",
+            "rank": 103,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Wilfried Singo",
+            "rank": 104,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Seko Fofana",
+            "rank": 105,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Odilon Kossounou",
+            "rank": 106,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Franck Kessié",
+            "rank": 107,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ange-Yoan Bonny",
+            "rank": 108,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Simon Adingra",
+            "rank": 109,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yan Diomande",
+            "rank": 110,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elye Wahi",
+            "rank": 111,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Christopher Opéri",
+            "rank": 112,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Oumar Diakité",
+            "rank": 113,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amad Diallo",
+            "rank": 114,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Koné",
+            "rank": 115,
+            "country_code": "CIV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Guéla Doué",
+            "rank": 116,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahim Sangaré",
+            "rank": 117,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nicolas Pépé",
+            "rank": 118,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Emmanuel Agbadou",
+            "rank": 119,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Evan Ndicka",
+            "rank": 120,
+            "country_code": "CIV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Evann Guessand",
+            "rank": 121,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alban Lafont",
+            "rank": 122,
+            "country_code": "CIV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bazoumana Touré",
+            "rank": 123,
+            "country_code": "CIV",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Parfait Guiagon",
+            "rank": 124,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Christ Inao Oulaï",
+            "rank": 125,
+            "country_code": "CIV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Emerse Faé"
+    }
+}

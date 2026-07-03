@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "noruega",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Ørjan Nyland",
+            "rank": 100,
+            "country_code": "NOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Morten Thorsby",
+            "rank": 101,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kristoffer Ajer",
+            "rank": 102,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Leo Østigård",
+            "rank": 103,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Møller Wolfe",
+            "rank": 104,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Patrick Berg",
+            "rank": 105,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexander Sørloth",
+            "rank": 106,
+            "country_code": "NOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sander Berge",
+            "rank": 107,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Erling Haaland",
+            "rank": 108,
+            "country_code": "NOR",
+            "position_code": "FW",
+            "goals": 5,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martin Ødegaard",
+            "rank": 109,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jørgen Strand Larsen",
+            "rank": 110,
+            "country_code": "NOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sander Tangvik",
+            "rank": 111,
+            "country_code": "NOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Egil Selvik",
+            "rank": 112,
+            "country_code": "NOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fredrik Aursnes",
+            "rank": 113,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fredrik André Bjørkan",
+            "rank": 114,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marcus Holmgren Pedersen",
+            "rank": 115,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Torbjørn Heggem",
+            "rank": 116,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kristian Thorstvedt",
+            "rank": 117,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Thelo Aasgaard",
+            "rank": 118,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Antonio Nusa",
+            "rank": 119,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andreas Schjelderup",
+            "rank": 120,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Oscar Bobb",
+            "rank": 121,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jens Petter Hauge",
+            "rank": 122,
+            "country_code": "NOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sondre Langås",
+            "rank": 123,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Henrik Falchener",
+            "rank": 124,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Julian Ryerson",
+            "rank": 125,
+            "country_code": "NOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Ståle Solbakken"
+    }
+}

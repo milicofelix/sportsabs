@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "haiti",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Johny Placide",
+            "rank": 100,
+            "country_code": "HAI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carlens Arcus",
+            "rank": 101,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Keeto Thermoncy",
+            "rank": 102,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ricardo Adé",
+            "rank": 103,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hannes Delcroix",
+            "rank": 104,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carl Sainté",
+            "rank": 105,
+            "country_code": "HAI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Derrick Etienne Jr.",
+            "rank": 106,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martin Expérience",
+            "rank": 107,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Duckens Nazon",
+            "rank": 108,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jean-Ricner Bellegarde",
+            "rank": 109,
+            "country_code": "HAI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Louicius Deedson",
+            "rank": 110,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexandre Pierre",
+            "rank": 111,
+            "country_code": "HAI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Duke Lacroix",
+            "rank": 112,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Garven Metusala",
+            "rank": 113,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ruben Providence",
+            "rank": 114,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lenny Joseph",
+            "rank": 115,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Danley Jean Jacques",
+            "rank": 116,
+            "country_code": "HAI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Wilson Isidor",
+            "rank": 117,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yassin Fortuné",
+            "rank": 118,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Frantzdy Pierrot",
+            "rank": 119,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Josué Casimir",
+            "rank": 120,
+            "country_code": "HAI",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jean-Kévin Duverne",
+            "rank": 121,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Josué Duverger",
+            "rank": 122,
+            "country_code": "HAI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Wilguens Paugain",
+            "rank": 123,
+            "country_code": "HAI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dominique Simon",
+            "rank": 124,
+            "country_code": "HAI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Woodensky Pierre",
+            "rank": 125,
+            "country_code": "HAI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Sébastien Migné"
+    }
+}

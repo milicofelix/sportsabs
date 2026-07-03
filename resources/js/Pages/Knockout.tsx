@@ -1,5 +1,5 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
-import { Maximize2, Minimize2, Save, Trophy } from 'lucide-react';
+import { ListPlus, Maximize2, Minimize2, Save, Trophy, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Children, useEffect, useRef, useState, type ReactNode } from 'react';
 import { AppShell } from '../Components/AppShell';
@@ -27,6 +27,22 @@ type BracketMatch = {
     away_penalty_score: number | null;
     starts_at?: string | null;
     status: string;
+    stored_slug?: string | null;
+    home_players: PlayerSummary[];
+    away_players: PlayerSummary[];
+    event_stats: Record<string, EventStat>;
+};
+
+type PlayerSummary = {
+    id: number;
+    name: string;
+    position?: string | null;
+    shirt_number?: number | null;
+};
+
+type EventStat = {
+    goals: number;
+    assists: number;
 };
 
 type BracketRound = {
@@ -35,8 +51,20 @@ type BracketRound = {
     matches: BracketMatch[];
 };
 
+type SportsEventFilter = {
+    name: string;
+    slug: string;
+    sport: string;
+    competitions_count: number;
+};
+
 type Props = {
-    competition: CompetitionSummary;
+    filters: {
+        event?: string;
+        competition?: string;
+    };
+    competition?: CompetitionSummary | null;
+    events: SportsEventFilter[];
     competitions: CompetitionSummary[];
     bracket: {
         rounds: BracketRound[];
@@ -49,6 +77,7 @@ type SharedProps = {
     };
     errors?: {
         score?: string;
+        events?: string;
     };
 };
 
@@ -181,21 +210,23 @@ const levelSpacing: Record<string, { gap: number; paddingTop: number }> = {
     semiBase: { gap: 0, paddingTop: 214 },
 };
 
-export default function Knockout({ bracket, competition, competitions }: Props) {
+export default function Knockout({ bracket, competition, competitions, events, filters }: Props) {
     const { errors, flash } = usePage<SharedProps>().props;
     const bracketScrollerRef = useRef<HTMLElement | null>(null);
     const [isFocusMode, setIsFocusMode] = useState(false);
     const matches = Object.fromEntries(bracket.rounds.flatMap((round) => round.matches).map((match) => [match.code, match]));
-    const visualLayout = visualLayoutFor(competition.slug, matches);
+    const competitionSlug = competition?.slug ?? '';
+    const visualLayout = visualLayoutFor(competitionSlug, matches);
     const finalMatch = matches.J104 ?? matches.J64;
     const thirdPlaceMatch = matches.J103 ?? matches.J63;
-    const canEditScores = competition.can_edit_scores ?? true;
+    const canEditScores = competition?.can_edit_scores ?? false;
     const sideColumnCount = visualLayout.left.length;
     const champion = winnerTeam(finalMatch);
     const championSignature = champion && finalMatch
-        ? `${competition.slug}-${finalMatch.code}-${champion.slug}-${finalMatch.home_score}-${finalMatch.away_score}-${finalMatch.home_penalty_score ?? 'x'}-${finalMatch.away_penalty_score ?? 'x'}`
+        ? `${competitionSlug}-${finalMatch.code}-${champion.slug}-${finalMatch.home_score}-${finalMatch.away_score}-${finalMatch.home_penalty_score ?? 'x'}-${finalMatch.away_penalty_score ?? 'x'}`
         : null;
     const [celebration, setCelebration] = useState<{ signature: string; team: TeamSummary } | null>(null);
+    const [eventMatch, setEventMatch] = useState<BracketMatch | null>(null);
 
     useEffect(() => {
         const scroller = bracketScrollerRef.current;
@@ -205,7 +236,7 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
         }
 
         scroller.scrollLeft = Math.max((scroller.scrollWidth - scroller.clientWidth) / 2, 0);
-    }, [competition.slug, isFocusMode]);
+    }, [competitionSlug, isFocusMode]);
 
     useEffect(() => {
         document.body.style.overflow = isFocusMode ? 'hidden' : '';
@@ -244,14 +275,14 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
     }, [champion, championSignature]);
 
     return (
-        <AppShell competitionCountry={competition.country} competitionName="Mata-mata">
+        <AppShell competitionCountry={competition?.country} competitionName="Mata-mata">
             <Head title="Mata-mata" />
             <ChampionCelebration celebration={celebration} />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-slate-900/80 p-6 shadow-2xl shadow-black/10">
                 <div className="flex flex-wrap items-start justify-between gap-5">
                     <div>
-                        <p className="text-sm font-black uppercase text-emerald-400">{competition.name}</p>
+                        <p className="text-sm font-black uppercase text-emerald-400">{competition?.name ?? 'Evento sem registros'}</p>
                         <h1 className="mt-2 text-3xl font-black text-white">Chave do mata-mata</h1>
                         <p className="mt-3 max-w-2xl text-sm font-medium leading-6 text-white/62">
                             {canEditScores
@@ -267,13 +298,29 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                 </div>
             </section>
 
-            {(flash?.status || errors?.score) && (
+            {(flash?.status || errors?.score || errors?.events) && (
                 <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
-                    errors?.score ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-emerald-400/35 bg-emerald-500/10 text-emerald-100'
+                    errors?.score || errors?.events ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-emerald-400/35 bg-emerald-500/10 text-emerald-100'
                 }`}>
-                    {errors?.score ?? flash?.status}
+                    {errors?.score ?? errors?.events ?? flash?.status}
                 </div>
             )}
+
+            <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
+                {events.map((event) => (
+                    <Link
+                        key={event.slug}
+                        className={`whitespace-nowrap rounded-md border px-4 py-2 text-sm font-black transition ${
+                            filters.event === event.slug
+                                ? 'border-emerald-400/60 bg-emerald-500/15 text-emerald-400'
+                                : 'border-white/10 bg-white/5 text-white/62 hover:text-white'
+                        }`}
+                        href={`/mata-mata?event=${event.slug}`}
+                    >
+                        {event.name}
+                    </Link>
+                ))}
+            </section>
 
             <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
                 {competitions.map((item) => (
@@ -284,13 +331,14 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                                 ? 'border-emerald-400/60 bg-emerald-500/15 text-emerald-400'
                                 : 'border-white/10 bg-white/5 text-white/62 hover:text-white'
                         }`}
-                        href={`/mata-mata?competition=${item.slug}`}
+                        href={`/mata-mata?event=${filters.event ?? ''}&competition=${item.slug}`}
                     >
                         {item.name}
                     </Link>
                 ))}
             </section>
 
+            {competition ? (
             <section
                 ref={bracketScrollerRef}
                 className={`${isFocusMode ? 'fixed inset-0 z-[80] overflow-auto rounded-none border-0 p-6' : 'overflow-x-auto rounded-lg border border-white/10 p-8 shadow-2xl shadow-black/15'} bg-slate-100`}
@@ -328,17 +376,24 @@ export default function Knockout({ bracket, competition, competitions }: Props) 
                         }}
                     >
                         {visualLayout.left.map((column) => (
-                            <BracketColumn canEditScores={canEditScores} key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="left" />
+                            <BracketColumn canEditScores={canEditScores} key={`left-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} onOpenEvents={setEventMatch} side="left" />
                         ))}
 
-                        <CenterPodium canEditScores={canEditScores} competition={competition} finalMatch={finalMatch} thirdPlaceMatch={thirdPlaceMatch} />
+                        <CenterPodium canEditScores={canEditScores} competition={competition} finalMatch={finalMatch} onOpenEvents={setEventMatch} thirdPlaceMatch={thirdPlaceMatch} />
 
                         {visualLayout.right.map((column) => (
-                            <BracketColumn canEditScores={canEditScores} key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} side="right" />
+                            <BracketColumn canEditScores={canEditScores} key={`right-${column.level}`} column={column} competitionSlug={competition.slug} matches={matches} onOpenEvents={setEventMatch} side="right" />
                         ))}
                     </div>
                 </div>
             </section>
+            ) : (
+                <section className="rounded-lg border border-white/10 bg-slate-900/80 p-8 text-center shadow-2xl shadow-black/10">
+                    <h2 className="text-xl font-black text-white">Nenhuma chave encontrada</h2>
+                    <p className="mt-2 text-sm font-semibold text-white/58">Este evento ainda nao possui competicoes ou mata-mata cadastrado.</p>
+                </section>
+            )}
+            {eventMatch && <KnockoutEventsModal match={eventMatch} onClose={() => setEventMatch(null)} />}
         </AppShell>
     );
 }
@@ -394,12 +449,14 @@ function BracketColumn({
     column,
     competitionSlug,
     matches,
+    onOpenEvents,
     side,
 }: {
     canEditScores: boolean;
     column: { title: string; codes: string[]; level: string };
     competitionSlug: string;
     matches: Record<string, BracketMatch>;
+    onOpenEvents: (match: BracketMatch) => void;
     side: 'left' | 'right';
 }) {
     const spacing = levelSpacing[column.level];
@@ -419,7 +476,7 @@ function BracketColumn({
                 {codeGroups.map((codes) => (
                     <ConnectorGroup itemGap={spacing.gap} key={codes.join('-')} side={side}>
                         {codes.map((code) => (
-                            <MatchCard canEditScores={canEditScores} compact competitionSlug={competitionSlug} key={code} match={matches[code]} side={side} />
+                            <MatchCard canEditScores={canEditScores} compact competitionSlug={competitionSlug} key={code} match={matches[code]} onOpenEvents={onOpenEvents} side={side} />
                         ))}
                     </ConnectorGroup>
                 ))}
@@ -432,11 +489,13 @@ function CenterPodium({
     canEditScores,
     competition,
     finalMatch,
+    onOpenEvents,
     thirdPlaceMatch,
 }: {
     canEditScores: boolean;
     competition: CompetitionSummary;
     finalMatch?: BracketMatch;
+    onOpenEvents: (match: BracketMatch) => void;
     thirdPlaceMatch?: BracketMatch;
 }) {
     return (
@@ -458,14 +517,14 @@ function CenterPodium({
                 {finalMatch && (
                     <div>
                         <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Final</h3>
-                        <FinalMatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={finalMatch} />
+                        <FinalMatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={finalMatch} onOpenEvents={onOpenEvents} />
                     </div>
                 )}
 
                 {thirdPlaceMatch && (
                     <div>
                         <h3 className="mb-3 text-center text-base font-black text-slate-700" style={{ color: '#334155' }}>Decisao do 3º lugar</h3>
-                        <MatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={thirdPlaceMatch} side="center" />
+                        <MatchCard canEditScores={canEditScores} competitionSlug={competition.slug} match={thirdPlaceMatch} onOpenEvents={onOpenEvents} side="center" />
                     </div>
                 )}
             </div>
@@ -473,7 +532,7 @@ function CenterPodium({
     );
 }
 
-function FinalMatchCard({ canEditScores, competitionSlug, match }: { canEditScores: boolean; competitionSlug: string; match: BracketMatch }) {
+function FinalMatchCard({ canEditScores, competitionSlug, match, onOpenEvents }: { canEditScores: boolean; competitionSlug: string; match: BracketMatch; onOpenEvents: (match: BracketMatch) => void }) {
     const [homeScore, setHomeScore] = useState(match.home_score ?? '');
     const [awayScore, setAwayScore] = useState(match.away_score ?? '');
     const [homePenaltyScore, setHomePenaltyScore] = useState(match.home_penalty_score ?? '');
@@ -483,6 +542,7 @@ function FinalMatchCard({ canEditScores, competitionSlug, match }: { canEditScor
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
     const winner = winnerSide(match);
+    const canEditEvents = canEditScores && match.status === 'finished' && Boolean(match.stored_slug);
 
     useEffect(() => {
         setHomeScore(match.home_score ?? '');
@@ -545,6 +605,17 @@ function FinalMatchCard({ canEditScores, competitionSlug, match }: { canEditScor
                 </button>
             ) : (
                 <p className="mt-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2 text-center text-[11px] font-black uppercase text-slate-500">Somente leitura</p>
+            )}
+            {canEditScores && (
+                <button
+                    className="mt-2 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-3 text-xs font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+                    disabled={!canEditEvents}
+                    onClick={() => onOpenEvents(match)}
+                    type="button"
+                >
+                    <ListPlus className="h-4 w-4" />
+                    Gols e assists
+                </button>
             )}
         </motion.article>
     );
@@ -727,12 +798,14 @@ function MatchCard({
     compact = false,
     competitionSlug,
     match,
+    onOpenEvents,
     side,
 }: {
     canEditScores: boolean;
     compact?: boolean;
     competitionSlug: string;
     match?: BracketMatch;
+    onOpenEvents: (match: BracketMatch) => void;
     side: 'left' | 'right' | 'center';
 }) {
     const [homeScore, setHomeScore] = useState(match?.home_score ?? '');
@@ -744,6 +817,7 @@ function MatchCard({
     const showPenaltyFields = shouldShowPenaltyFields(homeScore, awayScore, homePenaltyScore, awayPenaltyScore);
     const penaltyScoreIncomplete = showPenaltyFields && (homePenaltyScore === '' || awayPenaltyScore === '');
     const winner = winnerSide(match);
+    const canEditEvents = canEditScores && match?.status === 'finished' && Boolean(match?.stored_slug);
 
     useEffect(() => {
         setHomeScore(match?.home_score ?? '');
@@ -796,34 +870,56 @@ function MatchCard({
                 />
             )}
             {!compact && canEditScores && (
-                <button
-                    className="mt-3 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
-                    disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
-                    onClick={save}
-                    style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
-                    type="button"
-                >
-                    <Save className="h-4 w-4" />
-                    Salvar placar
-                </button>
+                <div className="mt-3 grid grid-cols-[1fr_42px] gap-2">
+                    <button
+                        className="inline-flex h-9 items-center justify-center gap-2 rounded-md bg-emerald-500 px-3 text-xs font-black text-white transition hover:bg-emerald-600 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-500"
+                        disabled={locked || regularScoreIncomplete || penaltyScoreIncomplete}
+                        onClick={save}
+                        style={{ backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#cbd5e1' : '#22c55e', color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#64748b' : '#ffffff' }}
+                        type="button"
+                    >
+                        <Save className="h-4 w-4" />
+                        Salvar placar
+                    </button>
+                    <button
+                        className="inline-flex h-9 items-center justify-center rounded-md border border-slate-300 bg-white text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+                        disabled={!canEditEvents}
+                        onClick={() => onOpenEvents(match)}
+                        title="Gols e assistencias"
+                        type="button"
+                    >
+                        <ListPlus className="h-4 w-4" />
+                    </button>
+                </div>
             )}
             {!compact && !canEditScores && (
                 <p className="mt-3 rounded-md border border-slate-200 bg-slate-50 px-3 py-2 text-center text-[11px] font-black uppercase text-slate-500">Somente leitura</p>
             )}
             {compact && canEditScores && (
-                <button
-                    className="mt-2 h-7 w-full rounded-md border border-slate-300 text-[11px] font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
-                    disabled={locked || !competitionSlug || regularScoreIncomplete || penaltyScoreIncomplete}
-                    onClick={save}
-                    style={{
-                        backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#f1f5f9' : '#ffffff',
-                        borderColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#e2e8f0' : '#cbd5e1',
-                        color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#94a3b8' : '#475569',
-                    }}
-                    type="button"
-                >
-                    Salvar
-                </button>
+                <div className="mt-2 grid grid-cols-[1fr_32px] gap-2">
+                    <button
+                        className="h-7 rounded-md border border-slate-300 text-[11px] font-black text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+                        disabled={locked || !competitionSlug || regularScoreIncomplete || penaltyScoreIncomplete}
+                        onClick={save}
+                        style={{
+                            backgroundColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#f1f5f9' : '#ffffff',
+                            borderColor: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#e2e8f0' : '#cbd5e1',
+                            color: locked || regularScoreIncomplete || penaltyScoreIncomplete ? '#94a3b8' : '#475569',
+                        }}
+                        type="button"
+                    >
+                        Salvar
+                    </button>
+                    <button
+                        className="inline-flex h-7 items-center justify-center rounded-md border border-slate-300 bg-white text-slate-600 transition hover:border-emerald-500 hover:text-emerald-700 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400"
+                        disabled={!canEditEvents}
+                        onClick={() => onOpenEvents(match)}
+                        title="Gols e assistencias"
+                        type="button"
+                    >
+                        <ListPlus className="h-3.5 w-3.5" />
+                    </button>
+                </div>
             )}
             {compact && !canEditScores && (
                 <p className="mt-2 h-7 rounded-md border border-slate-200 bg-slate-50 text-center text-[10px] font-black uppercase leading-7 text-slate-500">Leitura</p>
@@ -879,6 +975,153 @@ function TeamLine({
             />
         </div>
     );
+}
+
+function KnockoutEventsModal({ match, onClose }: { match: BracketMatch; onClose: () => void }) {
+    const [stats, setStats] = useState<Record<number, EventStat>>(() => {
+        const initial: Record<number, EventStat> = {};
+
+        for (const [playerId, stat] of Object.entries(match.event_stats ?? {})) {
+            initial[Number(playerId)] = {
+                goals: stat.goals ?? 0,
+                assists: stat.assists ?? 0,
+            };
+        }
+
+        return initial;
+    });
+    const homeTotals = teamTotals(match.home_players, stats);
+    const awayTotals = teamTotals(match.away_players, stats);
+
+    const setPlayerStat = (playerId: number, field: keyof EventStat, value: string) => {
+        setStats((current) => ({
+            ...current,
+            [playerId]: {
+                goals: current[playerId]?.goals ?? 0,
+                assists: current[playerId]?.assists ?? 0,
+                [field]: value === '' ? 0 : Number(value),
+            },
+        }));
+    };
+
+    const save = () => {
+        if (!match.stored_slug) {
+            return;
+        }
+
+        router.post(`/jogos/${match.stored_slug}/eventos`, {
+            entries: [...match.home_players, ...match.away_players].map((player) => ({
+                player_id: player.id,
+                goals: stats[player.id]?.goals ?? 0,
+                assists: stats[player.id]?.assists ?? 0,
+            })),
+        }, {
+            preserveScroll: true,
+            onSuccess: onClose,
+        });
+    };
+
+    return (
+        <div className="fixed inset-0 z-[130] flex items-center justify-center bg-slate-950/72 p-4 backdrop-blur-sm">
+            <div className="max-h-[88vh] w-full max-w-5xl overflow-hidden rounded-lg border border-slate-300 bg-white shadow-2xl shadow-slate-950/30">
+                <header className="flex items-center justify-between gap-4 border-b border-slate-200 px-5 py-4">
+                    <div>
+                        <p className="text-xs font-black uppercase text-emerald-600">Gols e assistencias</p>
+                        <h2 className="mt-1 text-lg font-black text-slate-950">
+                            {match.code} · {match.home?.short_name ?? match.home?.name} {match.home_score} x {match.away_score} {match.away?.short_name ?? match.away?.name}
+                        </h2>
+                    </div>
+                    <button className="rounded-md border border-slate-200 p-2 text-slate-500 transition hover:text-slate-950" onClick={onClose} type="button">
+                        <X className="h-5 w-5" />
+                    </button>
+                </header>
+
+                <div className="max-h-[calc(88vh-142px)] overflow-y-auto p-5">
+                    <div className="grid gap-5 lg:grid-cols-2">
+                        <KnockoutTeamEventsPanel expectedGoals={match.home_score ?? 0} players={match.home_players} stats={stats} team={match.home} totals={homeTotals} onChange={setPlayerStat} />
+                        <KnockoutTeamEventsPanel expectedGoals={match.away_score ?? 0} players={match.away_players} stats={stats} team={match.away} totals={awayTotals} onChange={setPlayerStat} />
+                    </div>
+                </div>
+
+                <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 px-5 py-4">
+                    <span className={`text-sm font-bold ${homeTotals.goals === (match.home_score ?? 0) && awayTotals.goals === (match.away_score ?? 0) ? 'text-emerald-700' : 'text-amber-700'}`}>
+                        Gols: {homeTotals.goals}/{match.home_score ?? 0} e {awayTotals.goals}/{match.away_score ?? 0}
+                    </span>
+                    <div className="flex gap-2">
+                        <button className="h-10 rounded-md border border-slate-300 px-4 text-sm font-black text-slate-600 transition hover:text-slate-950" onClick={onClose} type="button">
+                            Cancelar
+                        </button>
+                        <button className="inline-flex h-10 items-center gap-2 rounded-md bg-emerald-500 px-4 text-sm font-black text-white transition hover:bg-emerald-600" onClick={save} type="button">
+                            <Save className="h-4 w-4" />
+                            Salvar eventos
+                        </button>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    );
+}
+
+function KnockoutTeamEventsPanel({
+    expectedGoals,
+    onChange,
+    players,
+    stats,
+    team,
+    totals,
+}: {
+    expectedGoals: number;
+    onChange: (playerId: number, field: keyof EventStat, value: string) => void;
+    players: PlayerSummary[];
+    stats: Record<number, EventStat>;
+    team: TeamSummary | null;
+    totals: EventStat;
+}) {
+    return (
+        <section className="overflow-hidden rounded-lg border border-slate-200">
+            <header className="flex items-center justify-between gap-3 bg-slate-50 px-4 py-3">
+                <span className="flex min-w-0 items-center gap-3">
+                    {team && <TeamAvatar team={team} size="sm" variant="light" />}
+                    <span className="truncate text-sm font-black text-slate-950">{team?.name ?? 'A definir'}</span>
+                </span>
+                <span className="text-xs font-black uppercase text-slate-500">{totals.goals}/{expectedGoals} gols</span>
+            </header>
+            <div className="divide-y divide-slate-100">
+                {players.map((player) => (
+                    <div key={player.id} className="grid grid-cols-[minmax(0,1fr)_72px_72px] items-center gap-3 px-4 py-3">
+                        <div className="min-w-0">
+                            <span className="block truncate text-sm font-bold text-slate-950">{player.name}</span>
+                            <span className="text-xs font-semibold text-slate-500">{player.position ?? 'Jogador'}</span>
+                        </div>
+                        <KnockoutSmallStatInput label="Gol" value={stats[player.id]?.goals ?? 0} onChange={(value) => onChange(player.id, 'goals', value)} />
+                        <KnockoutSmallStatInput label="Ast" value={stats[player.id]?.assists ?? 0} onChange={(value) => onChange(player.id, 'assists', value)} />
+                    </div>
+                ))}
+            </div>
+        </section>
+    );
+}
+
+function KnockoutSmallStatInput({ label, onChange, value }: { label: string; onChange: (value: string) => void; value: number }) {
+    return (
+        <label className="block">
+            <span className="mb-1 block text-center text-[10px] font-black uppercase text-slate-400">{label}</span>
+            <input
+                className="h-9 w-full rounded-md border border-slate-300 bg-white text-center text-sm font-black text-slate-950 outline-none transition focus:border-emerald-500"
+                min={0}
+                onChange={(event) => onChange(event.target.value)}
+                type="number"
+                value={value}
+            />
+        </label>
+    );
+}
+
+function teamTotals(players: PlayerSummary[], stats: Record<number, EventStat>): EventStat {
+    return players.reduce((totals, player) => ({
+        goals: totals.goals + (stats[player.id]?.goals ?? 0),
+        assists: totals.assists + (stats[player.id]?.assists ?? 0),
+    }), { goals: 0, assists: 0 });
 }
 
 function ChampionCelebration({ celebration }: { celebration: { signature: string; team: TeamSummary } | null }) {

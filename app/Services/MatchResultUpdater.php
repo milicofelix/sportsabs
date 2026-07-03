@@ -30,7 +30,10 @@ class MatchResultUpdater
             ]);
 
             $newResult = $this->resultSnapshot($match->refresh());
-            $this->syncManualStandings($match->homeTeam, $match->awayTeam, $oldResult, $newResult);
+
+            if ($match->stage === 'group') {
+                $this->syncManualStandings($match->homeTeam, $match->awayTeam, $oldResult, $newResult);
+            }
 
             return $match;
         });

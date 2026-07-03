@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "australia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Mathew Ryan",
+            "rank": 100,
+            "country_code": "AUS",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Miloš Degenek",
+            "rank": 101,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alessandro Circati",
+            "rank": 102,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jacob Italiano",
+            "rank": 103,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jordan Bos",
+            "rank": 104,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jason Geria",
+            "rank": 105,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mathew Leckie",
+            "rank": 106,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Connor Metcalfe",
+            "rank": 107,
+            "country_code": "AUS",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Touré",
+            "rank": 108,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ajdin Hrustic",
+            "rank": 109,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Awer Mabil",
+            "rank": 110,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Paul Izzo",
+            "rank": 111,
+            "country_code": "AUS",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aiden O'Neill",
+            "rank": 112,
+            "country_code": "AUS",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cammy Devlin",
+            "rank": 113,
+            "country_code": "AUS",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kai Trewin",
+            "rank": 114,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aziz Behich",
+            "rank": 115,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nestory Irankunda",
+            "rank": 116,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Patrick Beach",
+            "rank": 117,
+            "country_code": "AUS",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Harry Souttar",
+            "rank": 118,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cristian Volpato",
+            "rank": 119,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cameron Burgess",
+            "rank": 120,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jackson Irvine",
+            "rank": 121,
+            "country_code": "AUS",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nishan Velupillay",
+            "rank": 122,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Paul Okon-Engstler",
+            "rank": 123,
+            "country_code": "AUS",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Herrington",
+            "rank": 124,
+            "country_code": "AUS",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tete Yengi",
+            "rank": 125,
+            "country_code": "AUS",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Tony Popovic"
+    }
+}

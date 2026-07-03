@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "uruguai",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Sergio Rochet",
+            "rank": 100,
+            "country_code": "URU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "José María Giménez",
+            "rank": 101,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sebastián Cáceres",
+            "rank": 102,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ronald Araújo",
+            "rank": 103,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Manuel Ugarte",
+            "rank": 104,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rodrigo Bentancur",
+            "rank": 105,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nicolás de la Cruz",
+            "rank": 106,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Federico Valverde",
+            "rank": 107,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Darwin Núñez",
+            "rank": 108,
+            "country_code": "URU",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Giorgian de Arrascaeta",
+            "rank": 109,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Facundo Pellistri",
+            "rank": 110,
+            "country_code": "URU",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Santiago Mele",
+            "rank": 111,
+            "country_code": "URU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Guillermo Varela",
+            "rank": 112,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Agustín Canobbio",
+            "rank": 113,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Emiliano Martínez",
+            "rank": 114,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mathías Olivera",
+            "rank": 115,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matías Viña",
+            "rank": 116,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brian Rodríguez",
+            "rank": 117,
+            "country_code": "URU",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rodrigo Aguirre",
+            "rank": 118,
+            "country_code": "URU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maximiliano Araújo",
+            "rank": 119,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Federico Viñas",
+            "rank": 120,
+            "country_code": "URU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joaquín Piquerez",
+            "rank": 121,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fernando Muslera",
+            "rank": 122,
+            "country_code": "URU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Santiago Bueno",
+            "rank": 123,
+            "country_code": "URU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juan Manuel Sanabria",
+            "rank": 124,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rodrigo Zalazar",
+            "rank": 125,
+            "country_code": "URU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Marcelo Bielsa"
+    }
+}

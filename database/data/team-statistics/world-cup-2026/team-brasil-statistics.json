@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "brasil",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Alisson",
+            "rank": 100,
+            "country_code": "BRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Weverton",
+            "rank": 101,
+            "country_code": "BRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ederson",
+            "rank": 102,
+            "country_code": "BRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gabriel Magalhaes",
+            "rank": 103,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marquinhos",
+            "rank": 104,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alex Sandro",
+            "rank": 105,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Danilo",
+            "rank": 106,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bremer",
+            "rank": 107,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Leo Pereira",
+            "rank": 108,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Douglas Santos",
+            "rank": 109,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Roger Ibanez",
+            "rank": 110,
+            "country_code": "BRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ederson Silva",
+            "rank": 111,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Casemiro",
+            "rank": 112,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bruno Guimarães",
+            "rank": 113,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 4,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fabinho",
+            "rank": 114,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Danilo Santos",
+            "rank": 115,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Paqueta",
+            "rank": 116,
+            "country_code": "BRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Vinicius Junior",
+            "rank": 117,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matheus Cunha",
+            "rank": 118,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Neymar Jr",
+            "rank": 119,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Raphinha",
+            "rank": 120,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Endrick",
+            "rank": 121,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luiz Henrique",
+            "rank": 122,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gabriel Martinelli",
+            "rank": 123,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Igor Thiago",
+            "rank": 124,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rayan",
+            "rank": 125,
+            "country_code": "BRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Carlo Ancelotti"
+    }
+}

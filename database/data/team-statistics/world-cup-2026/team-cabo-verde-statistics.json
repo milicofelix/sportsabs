@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "cabo-verde",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Vozinha",
+            "rank": 100,
+            "country_code": "CPV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Stopira",
+            "rank": 101,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Diney",
+            "rank": 102,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pico",
+            "rank": 103,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Logan Costa",
+            "rank": 104,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Pina",
+            "rank": 105,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jovane Cabral",
+            "rank": 106,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "João Paulo",
+            "rank": 107,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gilson Benchimol",
+            "rank": 108,
+            "country_code": "CPV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jamiro Monteiro",
+            "rank": 109,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Garry Rodrigues",
+            "rank": 110,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Márcio Rosa",
+            "rank": 111,
+            "country_code": "CPV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sidny Lopes Cabral",
+            "rank": 112,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Deroy Duarte",
+            "rank": 113,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Laros Duarte",
+            "rank": 114,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yannick Semedo",
+            "rank": 115,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Willy Semedo",
+            "rank": 116,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Telmo Arcanjo",
+            "rank": 117,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dailon Livramento",
+            "rank": 118,
+            "country_code": "CPV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ryan Mendes",
+            "rank": 119,
+            "country_code": "CPV",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nuno da Costa",
+            "rank": 120,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Steven Moreira",
+            "rank": 121,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "CJ dos Santos",
+            "rank": 122,
+            "country_code": "CPV",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Wagner Pina",
+            "rank": 123,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kelvin Pires",
+            "rank": 124,
+            "country_code": "CPV",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hélio Varela",
+            "rank": 125,
+            "country_code": "CPV",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Bubista"
+    }
+}

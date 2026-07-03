@@ -21,7 +21,7 @@ class KnockoutBracket
         $definitions = $this->definitionsForCompetition($competition);
         $storedMatches = $competition->matches()
             ->whereIn('stage', ['round_of_32', 'round_of_16', 'quarter_final', 'semi_final', 'third_place', 'final'])
-            ->with(['homeTeam', 'awayTeam'])
+            ->with(['homeTeam.players', 'awayTeam.players', 'events'])
             ->get()
             ->keyBy(fn (GameMatch $match) => $match->metadata['bracket_code'] ?? $match->slug);
         $losers = [];
@@ -48,6 +48,10 @@ class KnockoutBracket
                 'away_score' => $stored?->away_score,
                 'home_penalty_score' => $stored?->metadata['penalty_score']['home'] ?? null,
                 'away_penalty_score' => $stored?->metadata['penalty_score']['away'] ?? null,
+                'stored_slug' => $stored?->slug,
+                'home_players' => $stored ? $this->playersPayload($stored->homeTeam) : [],
+                'away_players' => $stored ? $this->playersPayload($stored->awayTeam) : [],
+                'event_stats' => $stored ? $this->eventStats($stored) : [],
                 'status' => $stored?->status ?? 'scheduled',
             ];
 
@@ -175,6 +179,61 @@ class KnockoutBracket
         }
 
         return null;
+    }
+
+    private function playersPayload(Team $team): array
+    {
+        return $team->players
+            ->filter(fn ($player) => $player->position !== 'Treinador')
+            ->sortBy([
+                fn ($player) => match ($player->position) {
+                    'Goleiro', 'Goleiros' => 1,
+                    'Defensor', 'Defensores' => 2,
+                    'Meio-campista', 'Meias' => 3,
+                    'Atacante', 'Atacantes' => 4,
+                    default => 5,
+                },
+                fn ($player) => $player->shirt_number ?? 99,
+                fn ($player) => $player->name,
+            ])
+            ->values()
+            ->map(fn ($player) => [
+                'id' => $player->id,
+                'name' => $player->name,
+                'position' => $player->position,
+                'shirt_number' => $player->shirt_number,
+            ])
+            ->all();
+    }
+
+    private function eventStats(GameMatch $match): array
+    {
+        $players = $match->homeTeam->players
+            ->merge($match->awayTeam->players)
+            ->keyBy('id');
+        $stats = [];
+
+        foreach ($match->events->where('type', 'goal') as $event) {
+            if ($event->player_id) {
+                $stats[$event->player_id] ??= ['goals' => 0, 'assists' => 0];
+                $stats[$event->player_id]['goals']++;
+            }
+
+            $assistPlayerId = $event->metadata['assist_player_id'] ?? null;
+
+            if (! $assistPlayerId && isset($event->metadata['assist'])) {
+                $assistPlayerId = $players
+                    ->first(fn ($player) => mb_strtolower($player->name) === mb_strtolower($event->metadata['assist']))
+                    ?->id;
+            }
+
+            if ($assistPlayerId) {
+                $stats[$assistPlayerId] ??= ['goals' => 0, 'assists' => 0];
+                $stats[$assistPlayerId]['assists']++;
+            }
+        }
+
+        return $stats;
     }
 
     private function resolveGroupPositionSlot(int $position, string $group, array $standings): ?array

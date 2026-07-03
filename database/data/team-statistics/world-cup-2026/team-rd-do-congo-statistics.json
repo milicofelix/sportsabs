@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "rd-do-congo",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Lionel Mpasi",
+            "rank": 100,
+            "country_code": "COD",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aaron Wan-Bissaka",
+            "rank": 101,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Steve Kapuadi",
+            "rank": 102,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Axel Tuanzebe",
+            "rank": 103,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dylan Batubinsika",
+            "rank": 104,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ngal'ayel Mukau",
+            "rank": 105,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nathanaël Mbuku",
+            "rank": 106,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Samuel Moutoussamy",
+            "rank": 107,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brian Cipenga",
+            "rank": 108,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Théo Bongonda",
+            "rank": 109,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gaël Kakuta",
+            "rank": 110,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joris Kayembe",
+            "rank": 111,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Meschak Elia",
+            "rank": 112,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Noah Sadiki",
+            "rank": 113,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aaron Tshibola",
+            "rank": 114,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Timothy Fayulu",
+            "rank": 115,
+            "country_code": "COD",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cédric Bakambu",
+            "rank": 116,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Charles Pickel",
+            "rank": 117,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fiston Mayele",
+            "rank": 118,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yoane Wissa",
+            "rank": 119,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matthieu Epolo",
+            "rank": 120,
+            "country_code": "COD",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chancel Mbemba",
+            "rank": 121,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Simon Banza",
+            "rank": 122,
+            "country_code": "COD",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gédéon Kalulu",
+            "rank": 123,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Edo Kayembe",
+            "rank": 124,
+            "country_code": "COD",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Arthur Masuaku",
+            "rank": 125,
+            "country_code": "COD",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Sébastien Desabre"
+    }
+}

@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "eua",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Matt Turner",
+            "rank": 100,
+            "country_code": "USA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sergiño Dest",
+            "rank": 101,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chris Richards",
+            "rank": 102,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tyler Adams",
+            "rank": 103,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Antonee Robinson",
+            "rank": 104,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Auston Trusty",
+            "rank": 105,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Giovanni Reyna",
+            "rank": 106,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Weston McKennie",
+            "rank": 107,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ricardo Pepi",
+            "rank": 108,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Christian Pulisic",
+            "rank": 109,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brenden Aaronson",
+            "rank": 110,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Miles Robinson",
+            "rank": 111,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tim Ream",
+            "rank": 112,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sebastian Berhalter",
+            "rank": 113,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cristian Roldan",
+            "rank": 114,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alex Freeman",
+            "rank": 115,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Malik Tillman",
+            "rank": 116,
+            "country_code": "USA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Max Arfsten",
+            "rank": 117,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Haji Wright",
+            "rank": 118,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Folarin Balogun",
+            "rank": 119,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Timothy Weah",
+            "rank": 120,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mark McKenzie",
+            "rank": 121,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joe Scally",
+            "rank": 122,
+            "country_code": "USA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matt Freese",
+            "rank": 123,
+            "country_code": "USA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chris Brady",
+            "rank": 124,
+            "country_code": "USA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alejandro Zendejas",
+            "rank": 125,
+            "country_code": "USA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Mauricio Pochettino"
+    }
+}

@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "austria",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Alexander Schlager",
+            "rank": 100,
+            "country_code": "AUT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Affengruber",
+            "rank": 101,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Danso",
+            "rank": 102,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Xaver Schlager",
+            "rank": 103,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Stefan Posch",
+            "rank": 104,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nicolas Seiwald",
+            "rank": 105,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marko Arnautović",
+            "rank": 106,
+            "country_code": "AUT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Alaba",
+            "rank": 107,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marcel Sabitzer",
+            "rank": 108,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Florian Grillitsch",
+            "rank": 109,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Gregoritsch",
+            "rank": 110,
+            "country_code": "AUT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Florian Wiegele",
+            "rank": 111,
+            "country_code": "AUT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Patrick Pentz",
+            "rank": 112,
+            "country_code": "AUT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saša Kalajdžić",
+            "rank": 113,
+            "country_code": "AUT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Philipp Lienhart",
+            "rank": 114,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Phillipp Mwene",
+            "rank": 115,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carney Chukwuemeka",
+            "rank": 116,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Romano Schmid",
+            "rank": 117,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dejan Ljubičić",
+            "rank": 118,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Konrad Laimer",
+            "rank": 119,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Patrick Wimmer",
+            "rank": 120,
+            "country_code": "AUT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexander Prass",
+            "rank": 121,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marco Friedl",
+            "rank": 122,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Paul Wanner",
+            "rank": 123,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Svoboda",
+            "rank": 124,
+            "country_code": "AUT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alessandro Schöpf",
+            "rank": 125,
+            "country_code": "AUT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Ralf Rangnick"
+    }
+}

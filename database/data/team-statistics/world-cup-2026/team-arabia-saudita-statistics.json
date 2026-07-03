@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "arabia-saudita",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Nawaf Al-Aqidi",
+            "rank": 100,
+            "country_code": "KSA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Majrashi",
+            "rank": 101,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Lajami",
+            "rank": 102,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdulelah Al-Amri",
+            "rank": 103,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hassan Al-Tambakti",
+            "rank": 104,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nasser Al-Dawsari",
+            "rank": 105,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Musab Al-Juwayr",
+            "rank": 106,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayman Yahya",
+            "rank": 107,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Firas Al-Buraikan",
+            "rank": 108,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Salem Al-Dawsari",
+            "rank": 109,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saleh Al-Shehri",
+            "rank": 110,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saud Abdulhamid",
+            "rank": 111,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nawaf Boushal",
+            "rank": 112,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hassan Kadesh",
+            "rank": 113,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdullah Al-Khaibari",
+            "rank": 114,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ziyad Al-Johani",
+            "rank": 115,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Khalid Al-Ghannam",
+            "rank": 116,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alaa Al-Hejji",
+            "rank": 117,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdullah Al-Hamdan",
+            "rank": 118,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sultan Mandash",
+            "rank": 119,
+            "country_code": "KSA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammed Al-Owais",
+            "rank": 120,
+            "country_code": "KSA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Al-Kassar",
+            "rank": 121,
+            "country_code": "KSA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Kanno",
+            "rank": 122,
+            "country_code": "KSA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moteb Al-Harbi",
+            "rank": 123,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jehad Thakri",
+            "rank": 124,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammed Abu Al-Shamat",
+            "rank": 125,
+            "country_code": "KSA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Georgios Donis"
+    }
+}

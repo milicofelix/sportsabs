@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "franca",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Brice Samba",
+            "rank": 100,
+            "country_code": "FRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Malo Gusto",
+            "rank": 101,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Digne",
+            "rank": 102,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dayot Upamecano",
+            "rank": 103,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jules Koundé",
+            "rank": 104,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Manu Koné",
+            "rank": 105,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ousmane Dembélé",
+            "rank": 106,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aurélien Tchouaméni",
+            "rank": 107,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marcus Thuram",
+            "rank": 108,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kylian Mbappé",
+            "rank": 109,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 6,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Olise",
+            "rank": 110,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 5,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bradley Barcola",
+            "rank": 111,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "N'Golo Kanté",
+            "rank": 112,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Adrien Rabiot",
+            "rank": 113,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahima Konaté",
+            "rank": 114,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mike Maignan",
+            "rank": 115,
+            "country_code": "FRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "William Saliba",
+            "rank": 116,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Warren Zaïre-Emery",
+            "rank": 117,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Théo Hernandez",
+            "rank": 118,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Désiré Doué",
+            "rank": 119,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Hernandez",
+            "rank": 120,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jean-Philippe Mateta",
+            "rank": 121,
+            "country_code": "FRA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Robin Risser",
+            "rank": 122,
+            "country_code": "FRA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rayan Cherki",
+            "rank": 123,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maghnes Akliouche",
+            "rank": 124,
+            "country_code": "FRA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maxence Lacroix",
+            "rank": 125,
+            "country_code": "FRA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Didier Deschamps"
+    }
+}

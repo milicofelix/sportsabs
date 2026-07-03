@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "republica-da-coreia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Kim Seung-gyu",
+            "rank": 100,
+            "country_code": "KOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Han-beom",
+            "rank": 101,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Gi-hyuk",
+            "rank": 102,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kim Min-jae",
+            "rank": 103,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kim Tae-hyeon",
+            "rank": 104,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hwang In-beom",
+            "rank": 105,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Son Heung-min",
+            "rank": 106,
+            "country_code": "KOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Paik Seung-ho",
+            "rank": 107,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cho Gue-sung",
+            "rank": 108,
+            "country_code": "KOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Jae-sung",
+            "rank": 109,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hwang Hee-chan",
+            "rank": 110,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Song Bum-keun",
+            "rank": 111,
+            "country_code": "KOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Tae-seok",
+            "rank": 112,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cho Wi-je",
+            "rank": 113,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kim Moon-hwan",
+            "rank": 114,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Park Jin-seob",
+            "rank": 115,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bae Jun-ho",
+            "rank": 116,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Oh Hyeon-gyu",
+            "rank": 117,
+            "country_code": "KOR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Kang-in",
+            "rank": 118,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yang Hyun-jun",
+            "rank": 119,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jo Hyeon-woo",
+            "rank": 120,
+            "country_code": "KOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Seol Young-woo",
+            "rank": 121,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jens Castrop",
+            "rank": 122,
+            "country_code": "KOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kim Jin-gyu",
+            "rank": 123,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eom Ji-sung",
+            "rank": 124,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lee Dong-gyeong",
+            "rank": 125,
+            "country_code": "KOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Hong Myung-bo"
+    }
+}

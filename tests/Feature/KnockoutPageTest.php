@@ -98,6 +98,22 @@ class KnockoutPageTest extends TestCase
         $this->assertSame('suica', $j90['home']['slug']);
     }
 
+    public function test_it_does_not_mutate_group_standings_when_knockout_score_is_saved(): void
+    {
+        $competition = $this->createCompetition();
+        $before = Team::query()->where('slug', 'coreia')->firstOrFail()->metadata['standing'];
+
+        $this->post("/mata-mata/{$competition->slug}/placar", [
+            'code' => 'J73',
+            'home_score' => 2,
+            'away_score' => 1,
+        ])->assertRedirect();
+
+        $after = Team::query()->where('slug', 'coreia')->firstOrFail()->metadata['standing'];
+
+        $this->assertSame($before, $after);
+    }
+
     public function test_it_blocks_knockout_score_updates_for_historical_competitions(): void
     {
         $competition = $this->createCompetition();

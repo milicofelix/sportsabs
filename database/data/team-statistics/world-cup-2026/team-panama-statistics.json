@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "panama",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Luis Mejía",
+            "rank": 100,
+            "country_code": "PAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "César Blackman",
+            "rank": 101,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "José Córdoba",
+            "rank": 102,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fidel Escobar",
+            "rank": 103,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Edgardo Fariña",
+            "rank": 104,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cristian Martínez",
+            "rank": 105,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "José Luis Rodríguez",
+            "rank": 106,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Adalberto Carrasquilla",
+            "rank": 107,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tomás Rodríguez",
+            "rank": 108,
+            "country_code": "PAN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismael Díaz",
+            "rank": 109,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yoel Bárcenas",
+            "rank": 110,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "César Samudio",
+            "rank": 111,
+            "country_code": "PAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jiovany Ramos",
+            "rank": 112,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carlos Harvey",
+            "rank": 113,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eric Davis",
+            "rank": 114,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andrés Andrade",
+            "rank": 115,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "José Fajardo",
+            "rank": 116,
+            "country_code": "PAN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cecilio Waterman",
+            "rank": 117,
+            "country_code": "PAN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alberto Quintero",
+            "rank": 118,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aníbal Godoy",
+            "rank": 119,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "César Yanis",
+            "rank": 120,
+            "country_code": "PAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Orlando Mosquera",
+            "rank": 121,
+            "country_code": "PAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Amir Murillo",
+            "rank": 122,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Azarias Londoño",
+            "rank": 123,
+            "country_code": "PAN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Roderick Miller",
+            "rank": 124,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jorge Gutiérrez",
+            "rank": 125,
+            "country_code": "PAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Thomas Christiansen"
+    }
+}

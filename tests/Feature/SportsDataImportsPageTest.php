@@ -37,7 +37,7 @@ class SportsDataImportsPageTest extends TestCase
                 ->where('imports.0.teams_count', 4)
                 ->where('jsonContract.version', '1.0')
                 ->where('jsonContract.sections.0.title', 'Raiz do arquivo')
-                ->where('sources.0.key', 'world-cup-2026-fifa-snapshot')
+                ->where('sources.0.key', 'world-cup-2026-current')
             );
     }
 

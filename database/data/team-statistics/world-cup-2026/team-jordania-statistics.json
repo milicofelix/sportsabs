@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "jordania",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Yazeed Abulaila",
+            "rank": 100,
+            "country_code": "JOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Abu Hashish",
+            "rank": 101,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdallah Nasib",
+            "rank": 102,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Husam Abu Dahab",
+            "rank": 103,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yazan Al-Arab",
+            "rank": 104,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amer Jamous",
+            "rank": 105,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Abu Zrayq",
+            "rank": 106,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Noor Al-Rawabdeh",
+            "rank": 107,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Olwan",
+            "rank": 108,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Musa Al-Taamari",
+            "rank": 109,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Odeh Al-Fakhouri",
+            "rank": 110,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nour Bani Attiah",
+            "rank": 111,
+            "country_code": "JOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mahmoud Al-Mardi",
+            "rank": 112,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rajaei Ayed",
+            "rank": 113,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahim Sadeh",
+            "rank": 114,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mo Abualnadi",
+            "rank": 115,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Salim Obaid",
+            "rank": 116,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Taha",
+            "rank": 117,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saed Al-Rosan",
+            "rank": 118,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohannad Abu Taha",
+            "rank": 119,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nizar Al-Rashdan",
+            "rank": 120,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdallah Al-Fakhouri",
+            "rank": 121,
+            "country_code": "JOR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ihsan Haddad",
+            "rank": 122,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Azaizeh",
+            "rank": 123,
+            "country_code": "JOR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Al-Dawoud",
+            "rank": 124,
+            "country_code": "JOR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anas Badawi",
+            "rank": 125,
+            "country_code": "JOR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Jamal Sellami"
+    }
+}

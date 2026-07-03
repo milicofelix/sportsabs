@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "curacau",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Eloy Room",
+            "rank": 100,
+            "country_code": "CUW",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Shurandy Sambo",
+            "rank": 101,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juriën Gaari",
+            "rank": 102,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Roshon van Eijma",
+            "rank": 103,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sherel Floranus",
+            "rank": 104,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Godfried Roemeratoe",
+            "rank": 105,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juninho Bacuna",
+            "rank": 106,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Livano Comenencia",
+            "rank": 107,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jürgen Locadia",
+            "rank": 108,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Leandro Bacuna",
+            "rank": 109,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jeremy Antonisse",
+            "rank": 110,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sontje Hansen",
+            "rank": 111,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tyrese Noslin",
+            "rank": 112,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kenji Gorré",
+            "rank": 113,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ar'jany Martha",
+            "rank": 114,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jearl Margaritha",
+            "rank": 115,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brandley Kuwas",
+            "rank": 116,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Armando Obispo",
+            "rank": 117,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gervane Kastaneer",
+            "rank": 118,
+            "country_code": "CUW",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joshua Brenet",
+            "rank": 119,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tahith Chong",
+            "rank": 120,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Felida",
+            "rank": 121,
+            "country_code": "CUW",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Riechedly Bazoer",
+            "rank": 122,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Deveron Fonville",
+            "rank": 123,
+            "country_code": "CUW",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tyrick Bodak",
+            "rank": 124,
+            "country_code": "CUW",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Trevor Doornbusch",
+            "rank": 125,
+            "country_code": "CUW",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Dick Advocaat"
+    }
+}

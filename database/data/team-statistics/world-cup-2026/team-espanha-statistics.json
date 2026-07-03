@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "espanha",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "David Raya",
+            "rank": 100,
+            "country_code": "ESP",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marc Pubill",
+            "rank": 101,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Álex Grimaldo",
+            "rank": 102,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eric García",
+            "rank": 103,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marcos Llorente",
+            "rank": 104,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mikel Merino",
+            "rank": 105,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ferran Torres",
+            "rank": 106,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fabián Ruiz",
+            "rank": 107,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gavi",
+            "rank": 108,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dani Olmo",
+            "rank": 109,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yéremy Pino",
+            "rank": 110,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pedro Porro",
+            "rank": 111,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joan Garcia",
+            "rank": 112,
+            "country_code": "ESP",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aymeric Laporte",
+            "rank": 113,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Álex Baena",
+            "rank": 114,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rodri",
+            "rank": 115,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nico Williams",
+            "rank": 116,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martín Zubimendi",
+            "rank": 117,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lamine Yamal",
+            "rank": 118,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pedri",
+            "rank": 119,
+            "country_code": "ESP",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mikel Oyarzabal",
+            "rank": 120,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pau Cubarsí",
+            "rank": 121,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Unai Simón",
+            "rank": 122,
+            "country_code": "ESP",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marc Cucurella",
+            "rank": 123,
+            "country_code": "ESP",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Víctor Muñoz",
+            "rank": 124,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Borja Iglesias",
+            "rank": 125,
+            "country_code": "ESP",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Luis de la Fuente"
+    }
+}

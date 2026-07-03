@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "egito",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Mohamed El Shenawy",
+            "rank": 100,
+            "country_code": "EGY",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yasser Ibrahim",
+            "rank": 101,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Hany",
+            "rank": 102,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hossam Abdelmaguid",
+            "rank": 103,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ramy Rabia",
+            "rank": 104,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Abdelmonem",
+            "rank": 105,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Trézéguet",
+            "rank": 106,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Emam Ashour",
+            "rank": 107,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hamza Abdelkarim",
+            "rank": 108,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Salah",
+            "rank": 109,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mostafa Ziko",
+            "rank": 110,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Haissem Hassan",
+            "rank": 111,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Fatouh",
+            "rank": 112,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hamdy Fathy",
+            "rank": 113,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Karim Hafez",
+            "rank": 114,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "El Mahdy Soliman",
+            "rank": 115,
+            "country_code": "EGY",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohanad Lasheen",
+            "rank": 116,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nabil Emad",
+            "rank": 117,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marwan Attia",
+            "rank": 118,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahim Adel",
+            "rank": 119,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mahmoud Saber",
+            "rank": 120,
+            "country_code": "EGY",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Omar Marmoush",
+            "rank": 121,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mostafa Shobeir",
+            "rank": 122,
+            "country_code": "EGY",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tarek Alaa",
+            "rank": 123,
+            "country_code": "EGY",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zizo",
+            "rank": 124,
+            "country_code": "EGY",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Alaa",
+            "rank": 125,
+            "country_code": "EGY",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Hossam Hassan"
+    }
+}

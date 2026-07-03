@@ -91,11 +91,10 @@ type SharedProps = {
 };
 
 const commands = [
-    'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-demo.json --dry-run',
+    'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-current.json --dry-run',
     'docker compose exec -T app php artisan sports:import-json database/data/brasileirao-serie-a-demo.json --dry-run',
-    'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-demo.json',
-    'docker compose exec -T app php artisan sports:import-match-json database/data/match-world-cup-2026-missing-group-stage.json --dry-run',
-    'docker compose exec -T app php artisan sports:import-team-rosters-json database/data/team-rosters-world-cup-2026-remaining.json --dry-run',
+    'docker compose exec -T app php artisan sports:import-json database/data/world-cup-2026-current.json',
+    'docker compose exec -T app php artisan sports:import-match-json database/data/match-world-cup-2026-official-group-stage.json --dry-run',
     'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-africa-do-sul-statistics.json --dry-run',
     'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-argentina-statistics.json --dry-run',
     'docker compose exec -T app php artisan sports:import-team-statistics-json database/data/team-alemanha-statistics.json --dry-run',

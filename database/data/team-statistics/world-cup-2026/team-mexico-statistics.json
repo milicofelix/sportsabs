@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "mexico",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Raúl Rangel",
+            "rank": 100,
+            "country_code": "MEX",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jorge Sánchez",
+            "rank": 101,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "César Montes",
+            "rank": 102,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Edson Álvarez",
+            "rank": 103,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Johan Vásquez",
+            "rank": 104,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Érik Lira",
+            "rank": 105,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luis Romo",
+            "rank": 106,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Álvaro Fidalgo",
+            "rank": 107,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Raúl Jiménez",
+            "rank": 108,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexis Vega",
+            "rank": 109,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Santiago Giménez",
+            "rank": 110,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carlos Acevedo",
+            "rank": 111,
+            "country_code": "MEX",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Guillermo Ochoa",
+            "rank": 112,
+            "country_code": "MEX",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Armando González",
+            "rank": 113,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Israel Reyes",
+            "rank": 114,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Julián Quiñones",
+            "rank": 115,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Orbelín Pineda",
+            "rank": 116,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Obed Vargas",
+            "rank": 117,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gilberto Mora",
+            "rank": 118,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mateo Chávez",
+            "rank": 119,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "César Huerta",
+            "rank": 120,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Guillermo Martínez",
+            "rank": 121,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jesús Gallardo",
+            "rank": 122,
+            "country_code": "MEX",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luis Chávez",
+            "rank": 123,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Roberto Alvarado",
+            "rank": 124,
+            "country_code": "MEX",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brian Gutiérrez",
+            "rank": 125,
+            "country_code": "MEX",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Javier Aguirre"
+    }
+}

@@ -13,10 +13,10 @@ class SportsDataImportSourceCatalog
     {
         return [
             [
-                'key' => 'world-cup-2026-fifa-snapshot',
+                'key' => 'world-cup-2026-current',
                 'label' => 'Copa do Mundo 2026',
-                'path' => 'database/data/world-cup-2026-fifa-snapshot.json',
-                'description' => 'Base da Copa do Mundo 2026 com 48 selecoes, grupos, jogos anteriores e proximos jogos disponiveis.',
+                'path' => 'database/data/world-cup-2026-current.json',
+                'description' => 'Snapshot canonico da Copa do Mundo 2026 com 48 selecoes, elencos, grupos e 72 jogos da fase de grupos.',
                 'status' => 'Atual',
             ],
             [

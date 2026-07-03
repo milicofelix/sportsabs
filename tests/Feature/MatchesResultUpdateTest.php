@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Competition;
 use App\Models\GameMatch;
+use App\Models\Player;
 use App\Models\Team;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -93,6 +94,57 @@ class MatchesResultUpdateTest extends TestCase
         ]);
     }
 
+    public function test_it_updates_goal_events_and_assists_for_a_finished_match(): void
+    {
+        $competition = Competition::query()->create([
+            'name' => 'Copa Teste',
+            'slug' => 'copa-teste',
+            'sport' => 'football',
+        ]);
+        $brasil = $this->createTeam($competition, 'Brasil', 'brasil', 4, 2);
+        $japao = $this->createTeam($competition, 'Japao', 'japao', 1, 2);
+        $vinicius = $this->createPlayer($brasil, 'Vinicius Junior', 'Atacante');
+        $bruno = $this->createPlayer($brasil, 'Bruno Guimaraes', 'Meio-campista');
+        $endo = $this->createPlayer($japao, 'Wataru Endo', 'Meio-campista');
+        $kubo = $this->createPlayer($japao, 'Takefusa Kubo', 'Atacante');
+        $match = GameMatch::query()->create([
+            'competition_id' => $competition->id,
+            'home_team_id' => $brasil->id,
+            'away_team_id' => $japao->id,
+            'slug' => 'brasil-japao-2026-06-29',
+            'stage' => 'round_of_32',
+            'starts_at' => '2026-06-29 14:00:00',
+            'status' => 'finished',
+            'home_score' => 2,
+            'away_score' => 1,
+        ]);
+
+        $this->post("/jogos/{$match->slug}/eventos", [
+            'entries' => [
+                ['player_id' => $vinicius->id, 'goals' => 2, 'assists' => 0],
+                ['player_id' => $bruno->id, 'goals' => 0, 'assists' => 1],
+                ['player_id' => $endo->id, 'goals' => 1, 'assists' => 0],
+                ['player_id' => $kubo->id, 'goals' => 0, 'assists' => 1],
+            ],
+        ])->assertRedirect();
+
+        $this->assertSame(3, $match->events()->where('type', 'goal')->count());
+        $this->assertDatabaseHas('match_events', [
+            'match_id' => $match->id,
+            'team_id' => $brasil->id,
+            'player_id' => $vinicius->id,
+            'type' => 'goal',
+            'player_name' => 'Vinicius Junior',
+        ]);
+        $this->assertSame('Bruno Guimaraes', $match->events()->where('player_id', $vinicius->id)->firstOrFail()->metadata['assist']);
+
+        $this->post("/jogos/{$match->slug}/eventos", [
+            'entries' => [
+                ['player_id' => $vinicius->id, 'goals' => 1, 'assists' => 0],
+            ],
+        ])->assertSessionHasErrors('events');
+    }
+
     private function createTeam(Competition $competition, string $name, string $slug, int $points, int $played): Team
     {
         return Team::query()->create([
@@ -115,6 +167,15 @@ class MatchesResultUpdateTest extends TestCase
                     'points' => $points,
                 ],
             ],
+        ]);
+    }
+
+    private function createPlayer(Team $team, string $name, string $position): Player
+    {
+        return Player::query()->create([
+            'team_id' => $team->id,
+            'name' => $name,
+            'position' => $position,
         ]);
     }
 }

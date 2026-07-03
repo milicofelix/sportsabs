@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "paraguai",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Gatito Fernández",
+            "rank": 100,
+            "country_code": "PAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustavo Velázquez",
+            "rank": 101,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Omar Alderete",
+            "rank": 102,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juan José Cáceres",
+            "rank": 103,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fabián Balbuena",
+            "rank": 104,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Júnior Alonso",
+            "rank": 105,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ramón Sosa",
+            "rank": 106,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Diego Gómez",
+            "rank": 107,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Antonio Sanabria",
+            "rank": 108,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Miguel Almirón",
+            "rank": 109,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maurício",
+            "rank": 110,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Orlando Gill",
+            "rank": 111,
+            "country_code": "PAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "José Canale",
+            "rank": 112,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andrés Cubas",
+            "rank": 113,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustavo Gómez",
+            "rank": 114,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Damián Bobadilla",
+            "rank": 115,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kaku",
+            "rank": 116,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Álex Arce",
+            "rank": 117,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Julio Enciso",
+            "rank": 118,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Braian Ojeda",
+            "rank": 119,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gabriel Ávalos",
+            "rank": 120,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gastón Olveira",
+            "rank": 121,
+            "country_code": "PAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matías Galarza",
+            "rank": 122,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustavo Caballero",
+            "rank": 123,
+            "country_code": "PAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Isidro Pitta",
+            "rank": 124,
+            "country_code": "PAR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexandro Maidana",
+            "rank": 125,
+            "country_code": "PAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Gustavo Alfaro"
+    }
+}

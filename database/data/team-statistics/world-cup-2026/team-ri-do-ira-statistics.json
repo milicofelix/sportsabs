@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "ri-do-ira",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Alireza Beiranvand",
+            "rank": 100,
+            "country_code": "IRN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saleh Hardani",
+            "rank": 101,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ehsan Hajsafi",
+            "rank": 102,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Shojae Khalilzadeh",
+            "rank": 103,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Milad Mohammadi",
+            "rank": 104,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saeid Ezatolahi",
+            "rank": 105,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alireza Jahanbakhsh",
+            "rank": 106,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Mohebi",
+            "rank": 107,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mehdi Taremi",
+            "rank": 108,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mehdi Ghayedi",
+            "rank": 109,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Alipour",
+            "rank": 110,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Payam Niazmand",
+            "rank": 111,
+            "country_code": "IRN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hossein Kanaanizadegan",
+            "rank": 112,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Saman Ghoddos",
+            "rank": 113,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rouzbeh Cheshmi",
+            "rank": 114,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mahdi Torabi",
+            "rank": 115,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Arya Yousefi",
+            "rank": 116,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amirhossein Hosseinzadeh",
+            "rank": 117,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Nemati",
+            "rank": 118,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Shahriyar Moghanlou",
+            "rank": 119,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammad Ghorbani",
+            "rank": 120,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hossein Hosseini",
+            "rank": 121,
+            "country_code": "IRN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ramin Rezaeian",
+            "rank": 122,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dennis Eckert",
+            "rank": 123,
+            "country_code": "IRN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Danial Eiri",
+            "rank": 124,
+            "country_code": "IRN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amirmohammad Razzaghinia",
+            "rank": 125,
+            "country_code": "IRN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Amir Ghalenoei"
+    }
+}

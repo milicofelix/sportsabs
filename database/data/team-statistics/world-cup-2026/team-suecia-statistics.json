@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "suecia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Jacob Widell Zetterström",
+            "rank": 100,
+            "country_code": "SWE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustaf Lagerbielke",
+            "rank": 101,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Victor Lindelöf",
+            "rank": 102,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Isak Hien",
+            "rank": 103,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gabriel Gudmundsson",
+            "rank": 104,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Herman Johansson",
+            "rank": 105,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Bergvall",
+            "rank": 106,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Daniel Svensson",
+            "rank": 107,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexander Isak",
+            "rank": 108,
+            "country_code": "SWE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 3,
+            "minutes_played": 90
+        },
+        {
+            "name": "Benjamin Nygren",
+            "rank": 109,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anthony Elanga",
+            "rank": 110,
+            "country_code": "SWE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Viktor Johansson",
+            "rank": 111,
+            "country_code": "SWE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ken Sema",
+            "rank": 112,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hjalmar Ekdal",
+            "rank": 113,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Carl Starfelt",
+            "rank": 114,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jesper Karlström",
+            "rank": 115,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Viktor Gyökeres",
+            "rank": 116,
+            "country_code": "SWE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yasin Ayari",
+            "rank": 117,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mattias Svanberg",
+            "rank": 118,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eric Smith",
+            "rank": 119,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexander Bernhardsson",
+            "rank": 120,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Besfort Zeneli",
+            "rank": 121,
+            "country_code": "SWE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kristoffer Nordfeldt",
+            "rank": 122,
+            "country_code": "SWE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elliot Stroud",
+            "rank": 123,
+            "country_code": "SWE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustaf Nilsson",
+            "rank": 124,
+            "country_code": "SWE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Taha Ali",
+            "rank": 125,
+            "country_code": "SWE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Graham Potter"
+    }
+}

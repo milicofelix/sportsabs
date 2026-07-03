@@ -14,28 +14,37 @@ type CompetitionSummary = {
     matches_count?: number;
 };
 
+type SportsEventFilter = {
+    name: string;
+    slug: string;
+    sport: string;
+    competitions_count: number;
+};
+
 type Props = {
     filters: {
+        event?: string;
         competition: string;
     };
-    competition: CompetitionSummary;
+    competition?: CompetitionSummary | null;
+    events: SportsEventFilter[];
     competitions: CompetitionSummary[];
     standings: Record<string, StandingRow[]>;
 };
 
-export default function Standings({ filters, competition, competitions, standings }: Props) {
+export default function Standings({ filters, competition, events, competitions, standings }: Props) {
     const groups = Object.entries(standings);
     const totalTeams = groups.reduce((total, [, rows]) => total + rows.length, 0);
     const leader = groups[0]?.[1]?.[0]?.team.name ?? 'A definir';
 
     return (
-        <AppShell competitionCountry={competition.country} competitionName="Classificacao">
+        <AppShell competitionCountry={competition?.country} competitionName="Classificacao">
             <Head title="Classificacao" />
 
             <section className="mb-6 rounded-lg border border-white/10 bg-[#111a24]/82 p-6 shadow-2xl shadow-black/10">
                 <div className="flex flex-wrap items-start justify-between gap-5">
                     <div>
-                        <p className="text-sm font-black uppercase text-[#29c65f]">{competition.name}</p>
+                        <p className="text-sm font-black uppercase text-[#29c65f]">{competition?.name ?? 'Evento sem registros'}</p>
                         <h1 className="mt-2 text-3xl font-black text-white">Tabela de classificacao</h1>
                         <p className="mt-3 max-w-2xl text-sm font-medium leading-6 text-white/62">
                             Acompanhe pontos, saldo, gols e campanha completa por grupo ou competicao.
@@ -50,22 +59,34 @@ export default function Standings({ filters, competition, competitions, standing
             </section>
 
             <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
+                {events.map((event) => (
+                    <FilterLink key={event.slug} active={filters.event === event.slug} href={`/classificacao?event=${event.slug}`}>
+                        {event.name}
+                    </FilterLink>
+                ))}
+            </section>
+
+            <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
                 {competitions.map((item) => (
                     <FilterLink
                         key={item.slug}
                         active={filters.competition === item.slug}
-                        href={`/classificacao?competition=${item.slug}`}
+                        href={`/classificacao?event=${filters.event ?? ''}&competition=${item.slug}`}
                     >
                         {item.name}
                     </FilterLink>
                 ))}
             </section>
 
-            <section className="grid gap-6">
-                {groups.map(([groupName, rows]) => (
-                    <StandingsTable key={groupName} competitionSlug={competition.slug} groupName={groupName} rows={rows} />
-                ))}
-            </section>
+            {groups.length > 0 && competition ? (
+                <section className="grid gap-6">
+                    {groups.map(([groupName, rows]) => (
+                        <StandingsTable key={groupName} competitionSlug={competition.slug} groupName={groupName} rows={rows} />
+                    ))}
+                </section>
+            ) : (
+                <EmptyState title="Nenhuma classificacao encontrada" description="Este evento ainda nao possui competicoes ou tabelas cadastradas." />
+            )}
         </AppShell>
     );
 }
@@ -208,6 +229,15 @@ function FilterLink({ active, href, children }: { active: boolean; href: string;
         >
             {children}
         </Link>
+    );
+}
+
+function EmptyState({ description, title }: { description: string; title: string }) {
+    return (
+        <section className="rounded-lg border border-white/10 bg-[#111a24]/82 p-8 text-center shadow-2xl shadow-black/10">
+            <h2 className="text-xl font-black text-white">{title}</h2>
+            <p className="mt-2 text-sm font-semibold text-white/58">{description}</p>
+        </section>
     );
 }
 

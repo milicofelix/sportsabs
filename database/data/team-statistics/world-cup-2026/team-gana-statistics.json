@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "gana",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Lawrence Ati-Zigi",
+            "rank": 100,
+            "country_code": "GHA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alidu Seidu",
+            "rank": 101,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Caleb Yirenkyi",
+            "rank": 102,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jonas Adjetey",
+            "rank": 103,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Thomas Partey",
+            "rank": 104,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdul Mumin",
+            "rank": 105,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdul Fatawu",
+            "rank": 106,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kwasi Sibo",
+            "rank": 107,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jordan Ayew",
+            "rank": 108,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brandon Thomas-Asante",
+            "rank": 109,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Antoine Semenyo",
+            "rank": 110,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joseph Anang",
+            "rank": 111,
+            "country_code": "GHA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Christopher Bonsu Baah",
+            "rank": 112,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gideon Mensah",
+            "rank": 113,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elisha Owusu",
+            "rank": 114,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Benjamin Asare",
+            "rank": 115,
+            "country_code": "GHA",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdul Rahman Baba",
+            "rank": 116,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jerome Opoku",
+            "rank": 117,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Iñaki Williams",
+            "rank": 118,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Augustine Boakye",
+            "rank": 119,
+            "country_code": "GHA",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kojo Peprah Oppong",
+            "rank": 120,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kamaldeen Sulemana",
+            "rank": 121,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Derrick Luckassen",
+            "rank": 122,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ernest Nuamah",
+            "rank": 123,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Prince Kwabena Adu",
+            "rank": 124,
+            "country_code": "GHA",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marvin Senaya",
+            "rank": 125,
+            "country_code": "GHA",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Carlos Queiroz"
+    }
+}

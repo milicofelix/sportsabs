@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "colombia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "David Ospina",
+            "rank": 100,
+            "country_code": "COL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Daniel Muñoz",
+            "rank": 101,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jhon Lucumí",
+            "rank": 102,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Santiago Arias",
+            "rank": 103,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Castaño",
+            "rank": 104,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Richard Ríos",
+            "rank": 105,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luis Díaz",
+            "rank": 106,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jorge Carrascal",
+            "rank": 107,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jhon Córdoba",
+            "rank": 108,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "James Rodríguez",
+            "rank": 109,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jhon Arias",
+            "rank": 110,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Camilo Vargas",
+            "rank": 111,
+            "country_code": "COL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yerry Mina",
+            "rank": 112,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gustavo Puerta",
+            "rank": 113,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juan Portilla",
+            "rank": 114,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jefferson Lerma",
+            "rank": 115,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Johan Mojica",
+            "rank": 116,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Willer Ditta",
+            "rank": 117,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cucho Hernández",
+            "rank": 118,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juan Fernando Quintero",
+            "rank": 119,
+            "country_code": "COL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jaminton Campaz",
+            "rank": 120,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Deiver Machado",
+            "rank": 121,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Davinson Sánchez",
+            "rank": 122,
+            "country_code": "COL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Álvaro Montero",
+            "rank": 123,
+            "country_code": "COL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luis Suárez",
+            "rank": 124,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andrés Gómez",
+            "rank": 125,
+            "country_code": "COL",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Néstor Lorenzo"
+    }
+}

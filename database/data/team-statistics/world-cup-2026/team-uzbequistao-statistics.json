@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "uzbequistao",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Utkir Yusupov",
+            "rank": 100,
+            "country_code": "UZB",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdukodir Khusanov",
+            "rank": 101,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Khojiakbar Alijonov",
+            "rank": 102,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Farrukh Sayfiev",
+            "rank": 103,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rustam Ashurmatov",
+            "rank": 104,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Akmal Mozgovoy",
+            "rank": 105,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Otabek Shukurov",
+            "rank": 106,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jamshid Iskanderov",
+            "rank": 107,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Odiljon Hamrobekov",
+            "rank": 108,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ruslanbek Jiyanov",
+            "rank": 109,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Oston Urunov",
+            "rank": 110,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abduvohid Nematov",
+            "rank": 111,
+            "country_code": "UZB",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sherzod Nasrullaev",
+            "rank": 112,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eldor Shomurodov",
+            "rank": 113,
+            "country_code": "UZB",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Umar Eshmurodov",
+            "rank": 114,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Botirali Ergashev",
+            "rank": 115,
+            "country_code": "UZB",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dostonbek Khamdamov",
+            "rank": 116,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdulla Abdullaev",
+            "rank": 117,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Azizjon Ganiev",
+            "rank": 118,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Azizbek Amonov",
+            "rank": 119,
+            "country_code": "UZB",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Igor Sergeev",
+            "rank": 120,
+            "country_code": "UZB",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abbosbek Fayzullaev",
+            "rank": 121,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sherzod Esanov",
+            "rank": 122,
+            "country_code": "UZB",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bekhruz Karimov",
+            "rank": 123,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Avazbek Ulmasaliev",
+            "rank": 124,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jakhongir Urozov",
+            "rank": 125,
+            "country_code": "UZB",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Fabio Cannavaro"
+    }
+}

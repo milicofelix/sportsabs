@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "nova-zelandia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Max Crocombe",
+            "rank": 100,
+            "country_code": "NZL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tim Payne",
+            "rank": 101,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Francis de Vries",
+            "rank": 102,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tyler Bindon",
+            "rank": 103,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Boxall",
+            "rank": 104,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joe Bell",
+            "rank": 105,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Logan Rogerson",
+            "rank": 106,
+            "country_code": "NZL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marko Stamenić",
+            "rank": 107,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chris Wood",
+            "rank": 108,
+            "country_code": "NZL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sarpreet Singh",
+            "rank": 109,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elijah Just",
+            "rank": 110,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alex Paulsen",
+            "rank": 111,
+            "country_code": "NZL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Liberato Cacace",
+            "rank": 112,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alex Rufer",
+            "rank": 113,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nando Pijnaker",
+            "rank": 114,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Finn Surman",
+            "rank": 115,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kosta Barbarouses",
+            "rank": 116,
+            "country_code": "NZL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ben Waine",
+            "rank": 117,
+            "country_code": "NZL",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ben Old",
+            "rank": 118,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Callum McCowatt",
+            "rank": 119,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jesse Randall",
+            "rank": 120,
+            "country_code": "NZL",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michael Woud",
+            "rank": 121,
+            "country_code": "NZL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ryan Thomas",
+            "rank": 122,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Callan Elliot",
+            "rank": 123,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lachlan Bayliss",
+            "rank": 124,
+            "country_code": "NZL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tommy Smith",
+            "rank": 125,
+            "country_code": "NZL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Darren Bazeley"
+    }
+}

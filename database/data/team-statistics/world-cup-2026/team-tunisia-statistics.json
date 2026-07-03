@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "tunisia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Mouhib Chamakh",
+            "rank": 100,
+            "country_code": "TUN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Abdi",
+            "rank": 101,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Montassar Talbi",
+            "rank": 102,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Omar Rekik",
+            "rank": 103,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Adem Arous",
+            "rank": 104,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dylan Bronn",
+            "rank": 105,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elias Achouri",
+            "rank": 106,
+            "country_code": "TUN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Elias Saad",
+            "rank": 107,
+            "country_code": "TUN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hazem Mastouri",
+            "rank": 108,
+            "country_code": "TUN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hannibal Mejbri",
+            "rank": 109,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismaël Gharbi",
+            "rank": 110,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mortadha Ben Ouanes",
+            "rank": 111,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rani Khedira",
+            "rank": 112,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Khalil Ayari",
+            "rank": 113,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hadj Mahmoud",
+            "rank": 114,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aymen Dahmen",
+            "rank": 115,
+            "country_code": "TUN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ellyes Skhiri",
+            "rank": 116,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rayan Elloumi",
+            "rank": 117,
+            "country_code": "TUN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Firas Chaouat",
+            "rank": 118,
+            "country_code": "TUN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yan Valery",
+            "rank": 119,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Amine Ben Hamida",
+            "rank": 120,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sabri Ben Hessen",
+            "rank": 121,
+            "country_code": "TUN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moutaz Neffati",
+            "rank": 122,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Raed Chikhaoui",
+            "rank": 123,
+            "country_code": "TUN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anis Ben Slimane",
+            "rank": 124,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sebastian Tounekti",
+            "rank": 125,
+            "country_code": "TUN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Sabri Lamouchi (first match) / Hervé Renard (remaining matches)"
+    }
+}

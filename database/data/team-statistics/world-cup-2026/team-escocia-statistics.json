@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "escocia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Angus Gunn",
+            "rank": 100,
+            "country_code": "SCO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aaron Hickey",
+            "rank": 101,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andy Robertson",
+            "rank": 102,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Scott McTominay",
+            "rank": 103,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Grant Hanley",
+            "rank": 104,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kieran Tierney",
+            "rank": 105,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "John McGinn",
+            "rank": 106,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tyler Fletcher",
+            "rank": 107,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lyndon Dykes",
+            "rank": 108,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ché Adams",
+            "rank": 109,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ryan Christie",
+            "rank": 110,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Liam Kelly",
+            "rank": 111,
+            "country_code": "SCO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jack Hendry",
+            "rank": 112,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ross Stewart",
+            "rank": 113,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "John Souttar",
+            "rank": 114,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dominic Hyam",
+            "rank": 115,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ben Gannon-Doak",
+            "rank": 116,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "George Hirst",
+            "rank": 117,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lewis Ferguson",
+            "rank": 118,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lawrence Shankland",
+            "rank": 119,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Craig Gordon",
+            "rank": 120,
+            "country_code": "SCO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nathan Patterson",
+            "rank": 121,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kenny McLean",
+            "rank": 122,
+            "country_code": "SCO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anthony Ralston",
+            "rank": 123,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Findlay Curtis",
+            "rank": 124,
+            "country_code": "SCO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Scott McKenna",
+            "rank": 125,
+            "country_code": "SCO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Steve Clarke"
+    }
+}

@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "croacia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Dominik Livaković",
+            "rank": 100,
+            "country_code": "CRO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Josip Stanišić",
+            "rank": 101,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marin Pongračić",
+            "rank": 102,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joško Gvardiol",
+            "rank": 103,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Duje Ćaleta-Car",
+            "rank": 104,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Josip Šutalo",
+            "rank": 105,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nikola Moro",
+            "rank": 106,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mateo Kovačić",
+            "rank": 107,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Andrej Kramarić",
+            "rank": 108,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luka Modrić",
+            "rank": 109,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ante Budimir",
+            "rank": 110,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ivor Pandur",
+            "rank": 111,
+            "country_code": "CRO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nikola Vlašić",
+            "rank": 112,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ivan Perišić",
+            "rank": 113,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mario Pašalić",
+            "rank": 114,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martin Baturina",
+            "rank": 115,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Petar Sučić",
+            "rank": 116,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kristijan Jakić",
+            "rank": 117,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Toni Fruk",
+            "rank": 118,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Igor Matanović",
+            "rank": 119,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luka Sučić",
+            "rank": 120,
+            "country_code": "CRO",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luka Vušković",
+            "rank": 121,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dominik Kotarski",
+            "rank": 122,
+            "country_code": "CRO",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marco Pašalić",
+            "rank": 123,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martin Erlić",
+            "rank": 124,
+            "country_code": "CRO",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Petar Musa",
+            "rank": 125,
+            "country_code": "CRO",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Zlatko Dalić"
+    }
+}

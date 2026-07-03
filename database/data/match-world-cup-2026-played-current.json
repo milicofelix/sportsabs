@@ -1,0 +1,1187 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "source": {
+        "name": "Arena ABS 2026 played-current restore",
+        "description": "Camada idempotente com jogos ja realizados. Reaplica resultados de grupos finalizados e resultados conhecidos do mata-mata apos o snapshot base da Copa 2026.",
+        "base_file": "world-cup-2026-current.json",
+        "generated_at": "2026-07-02T04:01:42+00:00"
+    },
+    "matches": [
+        {
+            "home_team": "mexico",
+            "away_team": "africa-do-sul",
+            "slug": "mexico-africa-do-sul-2026-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-11 16:00:00",
+            "venue": "Estadio Azteca, Mexico City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "republica-da-coreia",
+            "away_team": "tchequia",
+            "slug": "republica-da-coreia-tchequia-2026-06-11",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-11 23:00:00",
+            "venue": "Estadio Akron, Zapopan",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "tchequia",
+            "away_team": "africa-do-sul",
+            "slug": "tchequia-africa-do-sul-2026-06-18",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-18 13:00:00",
+            "venue": "Mercedes-Benz Stadium, Atlanta",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "republica-da-coreia",
+            "slug": "mexico-republica-da-coreia-2026-06-18",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-18 22:00:00",
+            "venue": "Estadio Akron, Zapopan",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "tchequia",
+            "away_team": "mexico",
+            "slug": "tchequia-mexico-2026-06-24",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-24 22:00:00",
+            "venue": "Estadio Azteca, Mexico City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "africa-do-sul",
+            "away_team": "republica-da-coreia",
+            "slug": "africa-do-sul-republica-da-coreia-2026-06-24",
+            "stage": "group",
+            "group": "Grupo A",
+            "starts_at": "2026-06-24 22:00:00",
+            "venue": "Estadio BBVA, Guadalupe",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "canada",
+            "away_team": "bosnia-e-herzegovina",
+            "slug": "canada-bosnia-e-herzegovina-2026-06-12",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-12 16:00:00",
+            "venue": "BMO Field, Toronto",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "catar",
+            "away_team": "suica",
+            "slug": "catar-suica-2026-06-13",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-13 16:00:00",
+            "venue": "Levi's Stadium, Santa Clara",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "suica",
+            "away_team": "bosnia-e-herzegovina",
+            "slug": "suica-bosnia-e-herzegovina-2026-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-18 16:00:00",
+            "venue": "SoFi Stadium, Inglewood",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 4,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "canada",
+            "away_team": "catar",
+            "slug": "canada-catar-2026-06-18",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-18 19:00:00",
+            "venue": "BC Place, Vancouver",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 6,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "suica",
+            "away_team": "canada",
+            "slug": "suica-canada-2026-06-24",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-24 16:00:00",
+            "venue": "BC Place, Vancouver",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "bosnia-e-herzegovina",
+            "away_team": "catar",
+            "slug": "bosnia-e-herzegovina-catar-2026-06-24",
+            "stage": "group",
+            "group": "Grupo B",
+            "starts_at": "2026-06-24 16:00:00",
+            "venue": "Lumen Field, Seattle",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "marrocos",
+            "slug": "brasil-marrocos-2026-06-13",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-13 19:00:00",
+            "venue": "MetLife Stadium, East Rutherford",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "haiti",
+            "away_team": "escocia",
+            "slug": "haiti-escocia-2026-06-13",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-13 22:00:00",
+            "venue": "Gillette Stadium, Foxborough",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "escocia",
+            "away_team": "marrocos",
+            "slug": "escocia-marrocos-2026-06-19",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-19 19:00:00",
+            "venue": "Gillette Stadium, Foxborough",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "haiti",
+            "slug": "brasil-haiti-2026-06-19",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-19 21:30:00",
+            "venue": "Lincoln Financial Field, Philadelphia",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "escocia",
+            "away_team": "brasil",
+            "slug": "escocia-brasil-2026-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-24 19:00:00",
+            "venue": "Hard Rock Stadium, Miami Gardens",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "marrocos",
+            "away_team": "haiti",
+            "slug": "marrocos-haiti-2026-06-24",
+            "stage": "group",
+            "group": "Grupo C",
+            "starts_at": "2026-06-24 19:00:00",
+            "venue": "Mercedes-Benz Stadium, Atlanta",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 4,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "eua",
+            "away_team": "paraguai",
+            "slug": "eua-paraguai-2026-06-12",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-12 22:00:00",
+            "venue": "SoFi Stadium, Inglewood",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 4,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "australia",
+            "away_team": "turquia",
+            "slug": "australia-turquia-2026-06-14",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-14 01:00:00",
+            "venue": "BC Place, Vancouver",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "eua",
+            "away_team": "australia",
+            "slug": "eua-australia-2026-06-19",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-19 16:00:00",
+            "venue": "Lumen Field, Seattle",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "turquia",
+            "away_team": "paraguai",
+            "slug": "turquia-paraguai-2026-06-20",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-20 00:00:00",
+            "venue": "Levi's Stadium, Santa Clara",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "turquia",
+            "away_team": "eua",
+            "slug": "turquia-eua-2026-06-25",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-25 23:00:00",
+            "venue": "SoFi Stadium, Inglewood",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "paraguai",
+            "away_team": "australia",
+            "slug": "paraguai-australia-2026-06-25",
+            "stage": "group",
+            "group": "Grupo D",
+            "starts_at": "2026-06-25 23:00:00",
+            "venue": "Levi's Stadium, Santa Clara",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "curacau",
+            "slug": "alemanha-curacau-2026-06-14",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-14 14:00:00",
+            "venue": "NRG Stadium, Houston",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 7,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "costa-do-marfim",
+            "away_team": "equador",
+            "slug": "costa-do-marfim-equador-2026-06-14",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-14 20:00:00",
+            "venue": "Lincoln Financial Field, Philadelphia",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "alemanha",
+            "away_team": "costa-do-marfim",
+            "slug": "alemanha-costa-do-marfim-2026-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-20 17:00:00",
+            "venue": "BMO Field, Toronto",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "equador",
+            "away_team": "curacau",
+            "slug": "equador-curacau-2026-06-20",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-20 21:00:00",
+            "venue": "Arrowhead Stadium, Kansas City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "curacau",
+            "away_team": "costa-do-marfim",
+            "slug": "curacau-costa-do-marfim-2026-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-25 17:00:00",
+            "venue": "Lincoln Financial Field, Philadelphia",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "equador",
+            "away_team": "alemanha",
+            "slug": "equador-alemanha-2026-06-25",
+            "stage": "group",
+            "group": "Grupo E",
+            "starts_at": "2026-06-25 17:00:00",
+            "venue": "MetLife Stadium, East Rutherford",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "japao",
+            "slug": "holanda-japao-2026-06-14",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-14 17:00:00",
+            "venue": "AT&T Stadium, Arlington",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "suecia",
+            "away_team": "tunisia",
+            "slug": "suecia-tunisia-2026-06-14",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-14 23:00:00",
+            "venue": "Estadio BBVA, Guadalupe",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 5,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "holanda",
+            "away_team": "suecia",
+            "slug": "holanda-suecia-2026-06-20",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-20 14:00:00",
+            "venue": "NRG Stadium, Houston",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 5,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "japao",
+            "slug": "tunisia-japao-2026-06-21",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-21 01:00:00",
+            "venue": "Estadio BBVA, Guadalupe",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 4
+            }
+        },
+        {
+            "home_team": "japao",
+            "away_team": "suecia",
+            "slug": "japao-suecia-2026-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-25 20:00:00",
+            "venue": "AT&T Stadium, Arlington",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "tunisia",
+            "away_team": "holanda",
+            "slug": "tunisia-holanda-2026-06-25",
+            "stage": "group",
+            "group": "Grupo F",
+            "starts_at": "2026-06-25 20:00:00",
+            "venue": "Arrowhead Stadium, Kansas City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "egito",
+            "slug": "belgica-egito-2026-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-15 16:00:00",
+            "venue": "Lumen Field, Seattle",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "ri-do-ira",
+            "away_team": "nova-zelandia",
+            "slug": "ri-do-ira-nova-zelandia-2026-06-15",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-15 22:00:00",
+            "venue": "SoFi Stadium, Inglewood",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "ri-do-ira",
+            "slug": "belgica-ri-do-ira-2026-06-21",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-21 16:00:00",
+            "venue": "SoFi Stadium, Inglewood",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "nova-zelandia",
+            "away_team": "egito",
+            "slug": "nova-zelandia-egito-2026-06-21",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-21 22:00:00",
+            "venue": "BC Place, Vancouver",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "egito",
+            "away_team": "ri-do-ira",
+            "slug": "egito-ri-do-ira-2026-06-27",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-27 00:00:00",
+            "venue": "Lumen Field, Seattle",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "nova-zelandia",
+            "away_team": "belgica",
+            "slug": "nova-zelandia-belgica-2026-06-27",
+            "stage": "group",
+            "group": "Grupo G",
+            "starts_at": "2026-06-27 00:00:00",
+            "venue": "BC Place, Vancouver",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 0,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "cabo-verde",
+            "slug": "espanha-cabo-verde-2026-06-15",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-15 13:00:00",
+            "venue": "Mercedes-Benz Stadium, Atlanta",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "arabia-saudita",
+            "away_team": "uruguai",
+            "slug": "arabia-saudita-uruguai-2026-06-15",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-15 19:00:00",
+            "venue": "Hard Rock Stadium, Miami Gardens",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "espanha",
+            "away_team": "arabia-saudita",
+            "slug": "espanha-arabia-saudita-2026-06-21",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-21 13:00:00",
+            "venue": "Mercedes-Benz Stadium, Atlanta",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 4,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "cabo-verde",
+            "slug": "uruguai-cabo-verde-2026-06-21",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-21 19:00:00",
+            "venue": "Hard Rock Stadium, Miami Gardens",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "cabo-verde",
+            "away_team": "arabia-saudita",
+            "slug": "cabo-verde-arabia-saudita-2026-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-26 21:00:00",
+            "venue": "NRG Stadium, Houston",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "uruguai",
+            "away_team": "espanha",
+            "slug": "uruguai-espanha-2026-06-26",
+            "stage": "group",
+            "group": "Grupo H",
+            "starts_at": "2026-06-26 21:00:00",
+            "venue": "Estadio Akron, Zapopan",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 0,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "franca",
+            "away_team": "senegal",
+            "slug": "franca-senegal-2026-06-16",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-16 16:00:00",
+            "venue": "MetLife Stadium, East Rutherford",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "iraque",
+            "away_team": "noruega",
+            "slug": "iraque-noruega-2026-06-16",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-16 19:00:00",
+            "venue": "Gillette Stadium, Foxborough",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 4
+            }
+        },
+        {
+            "home_team": "franca",
+            "away_team": "iraque",
+            "slug": "franca-iraque-2026-06-22",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-22 18:00:00",
+            "venue": "Lincoln Financial Field, Philadelphia",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "noruega",
+            "away_team": "senegal",
+            "slug": "noruega-senegal-2026-06-22",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-22 21:00:00",
+            "venue": "MetLife Stadium, East Rutherford",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "noruega",
+            "away_team": "franca",
+            "slug": "noruega-franca-2026-06-26",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-26 16:00:00",
+            "venue": "Gillette Stadium, Foxborough",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "senegal",
+            "away_team": "iraque",
+            "slug": "senegal-iraque-2026-06-26",
+            "stage": "group",
+            "group": "Grupo I",
+            "starts_at": "2026-06-26 16:00:00",
+            "venue": "BMO Field, Toronto",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "argelia",
+            "slug": "argentina-argelia-2026-06-16",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-16 22:00:00",
+            "venue": "Arrowhead Stadium, Kansas City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "austria",
+            "away_team": "jordania",
+            "slug": "austria-jordania-2026-06-17",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-17 01:00:00",
+            "venue": "Levi's Stadium, Santa Clara",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 3,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "argentina",
+            "away_team": "austria",
+            "slug": "argentina-austria-2026-06-22",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-22 14:00:00",
+            "venue": "AT&T Stadium, Arlington",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "jordania",
+            "away_team": "argelia",
+            "slug": "jordania-argelia-2026-06-23",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-23 00:00:00",
+            "venue": "Levi's Stadium, Santa Clara",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "argelia",
+            "away_team": "austria",
+            "slug": "argelia-austria-2026-06-27",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-27 23:00:00",
+            "venue": "Arrowhead Stadium, Kansas City",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 1,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "jordania",
+            "away_team": "argentina",
+            "slug": "jordania-argentina-2026-06-27",
+            "stage": "group",
+            "group": "Grupo J",
+            "starts_at": "2026-06-27 23:00:00",
+            "venue": "AT&T Stadium, Arlington",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 0,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "rd-do-congo",
+            "slug": "portugal-rd-do-congo-2026-06-17",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-17 14:00:00",
+            "venue": "NRG Stadium, Houston",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "uzbequistao",
+            "away_team": "colombia",
+            "slug": "uzbequistao-colombia-2026-06-17",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-17 23:00:00",
+            "venue": "Estadio Azteca, Mexico City",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 3
+            }
+        },
+        {
+            "home_team": "portugal",
+            "away_team": "uzbequistao",
+            "slug": "portugal-uzbequistao-2026-06-23",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-23 14:00:00",
+            "venue": "NRG Stadium, Houston",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 5,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "rd-do-congo",
+            "slug": "colombia-rd-do-congo-2026-06-23",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-23 23:00:00",
+            "venue": "Estadio Akron, Zapopan",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "colombia",
+            "away_team": "portugal",
+            "slug": "colombia-portugal-2026-06-27",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-27 20:30:00",
+            "venue": "Hard Rock Stadium, Miami Gardens",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 1,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "rd-do-congo",
+            "away_team": "uzbequistao",
+            "slug": "rd-do-congo-uzbequistao-2026-06-27",
+            "stage": "group",
+            "group": "Grupo K",
+            "starts_at": "2026-06-27 20:30:00",
+            "venue": "Mercedes-Benz Stadium, Atlanta",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 2,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "croacia",
+            "slug": "inglaterra-croacia-2026-06-17",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-17 17:00:00",
+            "venue": "AT&T Stadium, Arlington",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 4,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "gana",
+            "away_team": "panama",
+            "slug": "gana-panama-2026-06-17",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-17 20:00:00",
+            "venue": "BMO Field, Toronto",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 1,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "gana",
+            "slug": "inglaterra-gana-2026-06-23",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-23 17:00:00",
+            "venue": "Gillette Stadium, Foxborough",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 0
+            }
+        },
+        {
+            "home_team": "panama",
+            "away_team": "croacia",
+            "slug": "panama-croacia-2026-06-23",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-23 20:00:00",
+            "venue": "BMO Field, Toronto",
+            "status": "finished",
+            "source": "Wikipedia 2026 FIFA World Cup group page, cross-checked against FIFA standings references",
+            "score": {
+                "home": 0,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "panama",
+            "away_team": "inglaterra",
+            "slug": "panama-inglaterra-2026-06-27",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-27 18:00:00",
+            "venue": "MetLife Stadium, East Rutherford",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 0,
+                "away": 2
+            }
+        },
+        {
+            "home_team": "croacia",
+            "away_team": "gana",
+            "slug": "croacia-gana-2026-06-27",
+            "stage": "group",
+            "group": "Grupo L",
+            "starts_at": "2026-06-27 18:00:00",
+            "venue": "Lincoln Financial Field, Philadelphia",
+            "status": "finished",
+            "source": "Arena ABS current 2026 group-stage completion",
+            "score": {
+                "home": 2,
+                "away": 1
+            }
+        },
+        {
+            "home_team": "brasil",
+            "away_team": "japao",
+            "slug": "knockout-j76",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-06-29 14:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "bracket_code": "J76",
+            "source": "Arena ABS manual knockout restore"
+        },
+        {
+            "home_team": "costa-do-marfim",
+            "away_team": "noruega",
+            "slug": "knockout-j78",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-06-30 14:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 1,
+                "away": 2
+            },
+            "bracket_code": "J78",
+            "source": "Arena ABS manual knockout restore"
+        },
+        {
+            "home_team": "mexico",
+            "away_team": "equador",
+            "slug": "knockout-j79",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-06-30 22:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 0
+            },
+            "bracket_code": "J79",
+            "source": "Arena ABS manual knockout restore"
+        },
+        {
+            "home_team": "inglaterra",
+            "away_team": "rd-do-congo",
+            "slug": "knockout-j80",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-07-01 13:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "bracket_code": "J80",
+            "source": "Arena ABS manual knockout restore"
+        },
+        {
+            "home_team": "eua",
+            "away_team": "bosnia-e-herzegovina",
+            "slug": "knockout-j81",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-07-01 21:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 2,
+                "away": 1
+            },
+            "bracket_code": "J81",
+            "source": "Arena ABS manual knockout restore"
+        },
+        {
+            "home_team": "belgica",
+            "away_team": "senegal",
+            "slug": "knockout-j82",
+            "stage": "round_of_32",
+            "group": null,
+            "starts_at": "2026-07-01 17:00:00",
+            "venue": null,
+            "status": "finished",
+            "score": {
+                "home": 3,
+                "away": 2
+            },
+            "bracket_code": "J82",
+            "source": "Arena ABS manual knockout restore"
+        }
+    ]
+}

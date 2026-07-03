@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "turquia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Mert Günok",
+            "rank": 100,
+            "country_code": "TUR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zeki Çelik",
+            "rank": 101,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Merih Demiral",
+            "rank": 102,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Çağlar Söyüncü",
+            "rank": 103,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Salih Özcan",
+            "rank": 104,
+            "country_code": "TUR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Orkun Kökçü",
+            "rank": 105,
+            "country_code": "TUR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kerem Aktürkoğlu",
+            "rank": 106,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Arda Güler",
+            "rank": 107,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Deniz Gül",
+            "rank": 108,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hakan Çalhanoğlu",
+            "rank": 109,
+            "country_code": "TUR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kenan Yıldız",
+            "rank": 110,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Altay Bayındır",
+            "rank": 111,
+            "country_code": "TUR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eren Elmalı",
+            "rank": 112,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdülkerim Bardakcı",
+            "rank": 113,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ozan Kabak",
+            "rank": 114,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "İsmail Yüksek",
+            "rank": 115,
+            "country_code": "TUR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "İrfan Can Kahveci",
+            "rank": 116,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mert Müldür",
+            "rank": 117,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yunus Akgün",
+            "rank": 118,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ferdi Kadıoğlu",
+            "rank": 119,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Barış Alper Yılmaz",
+            "rank": 120,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kaan Ayhan",
+            "rank": 121,
+            "country_code": "TUR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Uğurcan Çakır",
+            "rank": 122,
+            "country_code": "TUR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Oğuz Aydın",
+            "rank": 123,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Samet Akaydin",
+            "rank": 124,
+            "country_code": "TUR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Can Uzun",
+            "rank": 125,
+            "country_code": "TUR",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Vincenzo Montella"
+    }
+}

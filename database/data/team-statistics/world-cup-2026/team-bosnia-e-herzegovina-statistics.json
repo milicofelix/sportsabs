@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "bosnia-e-herzegovina",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Nikola Vasilj",
+            "rank": 100,
+            "country_code": "BIH",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nihad Mujakić",
+            "rank": 101,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dennis Hadžikadunić",
+            "rank": 102,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tarik Muharemović",
+            "rank": 103,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sead Kolašinac",
+            "rank": 104,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Benjamin Tahirović",
+            "rank": 105,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amar Dedić",
+            "rank": 106,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Armin Gigović",
+            "rank": 107,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Samed Baždar",
+            "rank": 108,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ermedin Demirović",
+            "rank": 109,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Edin Džeko",
+            "rank": 110,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mladen Jurkas",
+            "rank": 111,
+            "country_code": "BIH",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ivan Bašić",
+            "rank": 112,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ivan Šunjić",
+            "rank": 113,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amar Memić",
+            "rank": 114,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amir Hadžiahmetović",
+            "rank": 115,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dženis Burnić",
+            "rank": 116,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nikola Katić",
+            "rank": 117,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kerim Alajbegović",
+            "rank": 118,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Esmir Bajraktarević",
+            "rank": 119,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Stjepan Radeljić",
+            "rank": 120,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Martin Zlomislić",
+            "rank": 121,
+            "country_code": "BIH",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Haris Tabaković",
+            "rank": 122,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Arjan Malić",
+            "rank": 123,
+            "country_code": "BIH",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jovo Lukić",
+            "rank": 124,
+            "country_code": "BIH",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ermin Mahmić",
+            "rank": 125,
+            "country_code": "BIH",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Sergej Barbarez"
+    }
+}

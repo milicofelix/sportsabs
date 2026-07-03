@@ -44,4 +44,5 @@ Route::post('/importacoes/jogos/importar', [SportsDataImportsController::class, 
 Route::get('/times', TeamsController::class)->name('teams.index');
 Route::get('/times/{team:slug}', [TeamController::class, 'show'])->name('teams.show');
 Route::post('/jogos/{match:slug}/placar', [MatchesController::class, 'update'])->name('matches.update');
+Route::post('/jogos/{match:slug}/eventos', [MatchesController::class, 'updateEvents'])->name('matches.events.update');
 Route::get('/jogos/{match:slug}', [MatchController::class, 'show'])->name('matches.show');

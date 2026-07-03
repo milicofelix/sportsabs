@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "japao",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Zion Suzuki",
+            "rank": 100,
+            "country_code": "JPN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yukinari Sugawara",
+            "rank": 101,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Shōgo Taniguchi",
+            "rank": 102,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kō Itakura",
+            "rank": 103,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yūto Nagatomo",
+            "rank": 104,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Shūto Machino",
+            "rank": 105,
+            "country_code": "JPN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ao Tanaka",
+            "rank": 106,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Takefusa Kubo",
+            "rank": 107,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Keisuke Gotō",
+            "rank": 108,
+            "country_code": "JPN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ritsu Dōan",
+            "rank": 109,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Daizen Maeda",
+            "rank": 110,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Keisuke Ōsako",
+            "rank": 111,
+            "country_code": "JPN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Keito Nakamura",
+            "rank": 112,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Junya Itō",
+            "rank": 113,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Daichi Kamada",
+            "rank": 114,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tsuyoshi Watanabe",
+            "rank": 115,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yuito Suzuki",
+            "rank": 116,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayase Ueda",
+            "rank": 117,
+            "country_code": "JPN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kōki Ogawa",
+            "rank": 118,
+            "country_code": "JPN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayumu Seko",
+            "rank": 119,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hiroki Itō",
+            "rank": 120,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Takehiro Tomiyasu",
+            "rank": 121,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tomoki Hayakawa",
+            "rank": 122,
+            "country_code": "JPN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kaishū Sano",
+            "rank": 123,
+            "country_code": "JPN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Junnosuke Suzuki",
+            "rank": 124,
+            "country_code": "JPN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kento Shiogai",
+            "rank": 125,
+            "country_code": "JPN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Hajime Moriyasu"
+    }
+}

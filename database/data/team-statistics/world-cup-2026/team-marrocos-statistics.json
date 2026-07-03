@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "marrocos",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Yassine Bounou",
+            "rank": 100,
+            "country_code": "MAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Achraf Hakimi",
+            "rank": 101,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Noussair Mazraoui",
+            "rank": 102,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sofyan Amrabat",
+            "rank": 103,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marwane Saâdane",
+            "rank": 104,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayyoub Bouaddi",
+            "rank": 105,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chemsdine Talbi",
+            "rank": 106,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Azzedine Ounahi",
+            "rank": 107,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Soufiane Rahimi",
+            "rank": 108,
+            "country_code": "MAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brahim Díaz",
+            "rank": 109,
+            "country_code": "MAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismael Saibari",
+            "rank": 110,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Munir Mohamedi",
+            "rank": 111,
+            "country_code": "MAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zakaria El Ouahdi",
+            "rank": 112,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Issa Diop",
+            "rank": 113,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Samir El Mourabet",
+            "rank": 114,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gessime Yassine",
+            "rank": 115,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amine Sbaï",
+            "rank": 116,
+            "country_code": "MAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Chadi Riad",
+            "rank": 117,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Youssef Belammari",
+            "rank": 118,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayoub El Kaabi",
+            "rank": 119,
+            "country_code": "MAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayoube Amaimouni",
+            "rank": 120,
+            "country_code": "MAR",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Reda Tagnaouti",
+            "rank": 121,
+            "country_code": "MAR",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bilal El Khannouss",
+            "rank": 122,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Neil El Aynaoui",
+            "rank": 123,
+            "country_code": "MAR",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Redouane Halhal",
+            "rank": 124,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anass Salah-Eddine",
+            "rank": 125,
+            "country_code": "MAR",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Mohamed Ouahbi"
+    }
+}

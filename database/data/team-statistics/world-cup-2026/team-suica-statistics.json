@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "suica",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Gregor Kobel",
+            "rank": 100,
+            "country_code": "SUI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Miro Muheim",
+            "rank": 101,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Silvan Widmer",
+            "rank": 102,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nico Elvedi",
+            "rank": 103,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Manuel Akanji",
+            "rank": 104,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Denis Zakaria",
+            "rank": 105,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Breel Embolo",
+            "rank": 106,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Remo Freuler",
+            "rank": 107,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Johan Manzambi",
+            "rank": 108,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Granit Xhaka",
+            "rank": 109,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dan Ndoye",
+            "rank": 110,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yvon Mvogo",
+            "rank": 111,
+            "country_code": "SUI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ricardo Rodriguez",
+            "rank": 112,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ardon Jashari",
+            "rank": 113,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Djibril Sow",
+            "rank": 114,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Christian Fassnacht",
+            "rank": 115,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rubén Vargas",
+            "rank": 116,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Eray Cömert",
+            "rank": 117,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Noah Okafor",
+            "rank": 118,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michel Aebischer",
+            "rank": 119,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marvin Keller",
+            "rank": 120,
+            "country_code": "SUI",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Fabian Rieder",
+            "rank": 121,
+            "country_code": "SUI",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zeki Amdouni",
+            "rank": 122,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aurèle Amenda",
+            "rank": 123,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luca Jaquez",
+            "rank": 124,
+            "country_code": "SUI",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cedric Itten",
+            "rank": 125,
+            "country_code": "SUI",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Murat Yakin"
+    }
+}

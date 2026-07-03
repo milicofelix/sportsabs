@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Competition;
 use App\Support\KnockoutBracket;
+use App\Support\SportsEventCatalog;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
@@ -11,25 +12,30 @@ use Inertia\Response;
 
 class KnockoutController extends Controller
 {
-    public function index(Request $request, KnockoutBracket $knockoutBracket): Response
+    public function index(Request $request, KnockoutBracket $knockoutBracket, SportsEventCatalog $events): Response
     {
+        $eventSlug = $request->string('event')->toString();
         $competitionSlug = $request->string('competition')->toString();
-        $competition = $competitionSlug !== ''
+        $requestedCompetition = $competitionSlug !== ''
             ? Competition::query()->where('slug', $competitionSlug)->firstOrFail()
-            : Competition::query()->where('slug', 'copa-do-mundo-2026-fifa-snapshot')->first()
-                ?? Competition::query()->firstOrFail();
+            : null;
+        $activeEvent = $events->activeEventSlug($eventSlug !== '' ? $eventSlug : null, $requestedCompetition);
+        $competition = $requestedCompetition ?? $events->competitionFor($activeEvent);
+        $eventCompetitions = $events->competitionsForEvent($activeEvent);
 
         return Inertia::render('Knockout', [
-            'competition' => [
+            'filters' => [
+                'event' => $activeEvent,
+                'competition' => $competition?->slug ?? '',
+            ],
+            'competition' => $competition ? [
                 'name' => $competition->name,
                 'slug' => $competition->slug,
                 'country' => $competition->country,
                 'can_edit_scores' => $competition->allowsScoreEditing(),
-            ],
-            'competitions' => Competition::query()
-                ->withCount(['teams', 'matches'])
-                ->orderBy('name')
-                ->get()
+            ] : null,
+            'events' => $events->events($activeEvent),
+            'competitions' => $eventCompetitions
                 ->map(fn (Competition $competition) => [
                     'name' => $competition->name,
                     'slug' => $competition->slug,
@@ -39,7 +45,7 @@ class KnockoutController extends Controller
                     'can_edit_scores' => $competition->allowsScoreEditing(),
                 ])
                 ->all(),
-            'bracket' => $knockoutBracket->forCompetition($competition),
+            'bracket' => $competition ? $knockoutBracket->forCompetition($competition) : ['rounds' => [], 'matches' => []],
         ]);
     }
 

@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "catar",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Mahmud Abunada",
+            "rank": 100,
+            "country_code": "QAT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pedro Miguel",
+            "rank": 101,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lucas Mendes",
+            "rank": 102,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Issa Laye",
+            "rank": 103,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jassem Gaber",
+            "rank": 104,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdulaziz Hatem",
+            "rank": 105,
+            "country_code": "QAT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Alaaeldin",
+            "rank": 106,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Edmilson Junior",
+            "rank": 107,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohammed Muntari",
+            "rank": 108,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hassan Al-Haydos",
+            "rank": 109,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Akram Afif",
+            "rank": 110,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Karim Boudiaf",
+            "rank": 111,
+            "country_code": "QAT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ayoub Al-Oui",
+            "rank": 112,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Homam Ahmed",
+            "rank": 113,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yusuf Abdurisag",
+            "rank": 114,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Boualem Khoukhi",
+            "rank": 115,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Al-Ganehi",
+            "rank": 116,
+            "country_code": "QAT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sultan Al-Brake",
+            "rank": 117,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Almoez Ali",
+            "rank": 118,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Fathy",
+            "rank": 119,
+            "country_code": "QAT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Salah Zakaria",
+            "rank": 120,
+            "country_code": "QAT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Meshaal Barsham",
+            "rank": 121,
+            "country_code": "QAT",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Assim Madibo",
+            "rank": 122,
+            "country_code": "QAT",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tahsin Jamshid",
+            "rank": 123,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Al-Hashmi Al-Hussain",
+            "rank": 124,
+            "country_code": "QAT",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohamed Manai",
+            "rank": 125,
+            "country_code": "QAT",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Julen Lopetegui"
+    }
+}

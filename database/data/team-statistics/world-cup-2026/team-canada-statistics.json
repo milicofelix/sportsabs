@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "canada",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Dayne St. Clair",
+            "rank": 100,
+            "country_code": "CAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maxime Crepeau",
+            "rank": 101,
+            "country_code": "CAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Owen Goodman",
+            "rank": 102,
+            "country_code": "CAN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alistair Johnston",
+            "rank": 103,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alfie Jones",
+            "rank": 104,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Luc de Fougerolles",
+            "rank": 105,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joel Waterman",
+            "rank": 106,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Derek Cornelius",
+            "rank": 107,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moise Bombito",
+            "rank": 108,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alphonso Davies",
+            "rank": 109,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Richie Laryea",
+            "rank": 110,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Niko Sigur",
+            "rank": 111,
+            "country_code": "CAN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mathieu Choiniere",
+            "rank": 112,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Stephen Eustaquio",
+            "rank": 113,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismael Kone",
+            "rank": 114,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Liam Millar",
+            "rank": 115,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jacob Shaffelburg",
+            "rank": 116,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jonathan Osorio",
+            "rank": 117,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nathan Saliba",
+            "rank": 118,
+            "country_code": "CAN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cyle Larin",
+            "rank": 119,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jonathan David",
+            "rank": 120,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tani Oluwaseyi",
+            "rank": 121,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tajon Buchanan",
+            "rank": 122,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Ahmed",
+            "rank": 123,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Promise David",
+            "rank": 124,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jayden Nelson",
+            "rank": 125,
+            "country_code": "CAN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Jesse Alan Marsch"
+    }
+}

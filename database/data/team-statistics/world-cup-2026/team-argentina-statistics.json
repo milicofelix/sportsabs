@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "argentina",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Lionel Messi",
+            "rank": 1,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 6,
+            "assists": 0,
+            "minutes_played": 187
+        },
+        {
+            "name": "Nico Gonzalez",
+            "rank": 111,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 2,
+            "minutes_played": 73
+        },
+        {
+            "name": "Rodrigo De Paul",
+            "rank": 134,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 2,
+            "minutes_played": 187
+        },
+        {
+            "name": "Facundo Medina",
+            "rank": 135,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 187
+        },
+        {
+            "name": "Valentin Barco",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Giovani Lo Celso",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jose Manuel Lopez",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Juan Musso",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Exequiel Palacios",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Geronimo Rulli",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marcos Senesi",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Giuliano Simeone",
+            "rank": 148,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nico Paz",
+            "rank": 575,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 16
+        },
+        {
+            "name": "Nicolas Tagliafico",
+            "rank": 576,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 16
+        },
+        {
+            "name": "Leandro Paredes",
+            "rank": 577,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 16
+        },
+        {
+            "name": "Gonzalo Montiel",
+            "rank": 709,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 49
+        },
+        {
+            "name": "Nicolas Otamendi",
+            "rank": 741,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 56
+        },
+        {
+            "name": "Julian Alvarez",
+            "rank": 789,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 73
+        },
+        {
+            "name": "Thiago Almada",
+            "rank": 967,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 130
+        },
+        {
+            "name": "Lautaro Martinez",
+            "rank": 969,
+            "country_code": "ARG",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 130
+        },
+        {
+            "name": "Cristian Romero",
+            "rank": 100,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 147
+        },
+        {
+            "name": "Nahuel Molina",
+            "rank": 102,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 154
+        },
+        {
+            "name": "Enzo Fernandez",
+            "rank": 116,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 204
+        },
+        {
+            "name": "Alexis Mac Allister",
+            "rank": 116,
+            "country_code": "ARG",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 204
+        },
+        {
+            "name": "Emiliano Martinez",
+            "rank": 116,
+            "country_code": "ARG",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 204
+        },
+        {
+            "name": "Lisandro Martinez",
+            "rank": 116,
+            "country_code": "ARG",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 204
+        }
+    ],
+    "coach": {
+        "name": "Lionel Scaloni"
+    }
+}

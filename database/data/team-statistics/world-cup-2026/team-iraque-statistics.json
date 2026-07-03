@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "iraque",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Fahad Talib",
+            "rank": 100,
+            "country_code": "IRQ",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Rebin Sulaka",
+            "rank": 101,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hussein Ali",
+            "rank": 102,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zaid Tahseen",
+            "rank": 103,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Akam Hashim",
+            "rank": 104,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Manaf Younis",
+            "rank": 105,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Youssef Amyn",
+            "rank": 106,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahim Bayesh",
+            "rank": 107,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Al-Hamadi",
+            "rank": 108,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mohanad Ali",
+            "rank": 109,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Qasem",
+            "rank": 110,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jalal Hassan",
+            "rank": 111,
+            "country_code": "IRQ",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Yousif",
+            "rank": 112,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zidane Iqbal",
+            "rank": 113,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Maknzi",
+            "rank": 114,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amir Al-Ammari",
+            "rank": 115,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ali Jasim",
+            "rank": 116,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aymen Hussein",
+            "rank": 117,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Yakob",
+            "rank": 118,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Aimar Sher",
+            "rank": 119,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marko Farji",
+            "rank": 120,
+            "country_code": "IRQ",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ahmed Basil",
+            "rank": 121,
+            "country_code": "IRQ",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Merchas Doski",
+            "rank": 122,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zaid Ismail",
+            "rank": 123,
+            "country_code": "IRQ",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mustafa Saadoon",
+            "rank": 124,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Frans Putros",
+            "rank": 125,
+            "country_code": "IRQ",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Graham Arnold"
+    }
+}

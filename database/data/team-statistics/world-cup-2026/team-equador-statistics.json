@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "equador",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Hernán Galíndez",
+            "rank": 100,
+            "country_code": "ECU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Félix Torres",
+            "rank": 101,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Piero Hincapié",
+            "rank": 102,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joel Ordóñez",
+            "rank": 103,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jordy Alcívar",
+            "rank": 104,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Willian Pacho",
+            "rank": 105,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pervis Estupiñán",
+            "rank": 106,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Anthony Valencia",
+            "rank": 107,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "John Yeboah",
+            "rank": 108,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kendry Páez",
+            "rank": 109,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin Rodríguez",
+            "rank": 110,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moisés Ramírez",
+            "rank": 111,
+            "country_code": "ECU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Enner Valencia",
+            "rank": 112,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alan Minda",
+            "rank": 113,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pedro Vite",
+            "rank": 114,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jordy Caicedo",
+            "rank": 115,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ángelo Preciado",
+            "rank": 116,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Denil Castillo",
+            "rank": 117,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gonzalo Plata",
+            "rank": 118,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nilson Angulo",
+            "rank": 119,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alan Franco",
+            "rank": 120,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Gonzalo Valle",
+            "rank": 121,
+            "country_code": "ECU",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moisés Caicedo",
+            "rank": 122,
+            "country_code": "ECU",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jeremy Arévalo",
+            "rank": 123,
+            "country_code": "ECU",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jackson Porozo",
+            "rank": 124,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Yaimar Medina",
+            "rank": 125,
+            "country_code": "ECU",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Sebastián Beccacece"
+    }
+}

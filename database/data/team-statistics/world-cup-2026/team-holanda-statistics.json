@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "holanda",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Bart Verbruggen",
+            "rank": 100,
+            "country_code": "NED",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lutsharel Geertruida",
+            "rank": 101,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Marten de Roon",
+            "rank": 102,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Virgil van Dijk",
+            "rank": 103,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nathan Aké",
+            "rank": 104,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jan Paul van Hecke",
+            "rank": 105,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Justin Kluivert",
+            "rank": 106,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ryan Gravenberch",
+            "rank": 107,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Wout Weghorst",
+            "rank": 108,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Memphis Depay",
+            "rank": 109,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cody Gakpo",
+            "rank": 110,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mats Wieffer",
+            "rank": 111,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Robin Roefs",
+            "rank": 112,
+            "country_code": "NED",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tijjani Reijnders",
+            "rank": 113,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Micky van de Ven",
+            "rank": 114,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Guus Til",
+            "rank": 115,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Noa Lang",
+            "rank": 116,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Donyell Malen",
+            "rank": 117,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brian Brobbey",
+            "rank": 118,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Teun Koopmeiners",
+            "rank": 119,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Frenkie de Jong",
+            "rank": 120,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Denzel Dumfries",
+            "rank": 121,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mark Flekken",
+            "rank": 122,
+            "country_code": "NED",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Crysencio Summerville",
+            "rank": 123,
+            "country_code": "NED",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jorrel Hato",
+            "rank": 124,
+            "country_code": "NED",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Quinten Timber",
+            "rank": 125,
+            "country_code": "NED",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Ronald Koeman"
+    }
+}

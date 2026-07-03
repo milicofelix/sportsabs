@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "senegal",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Yehvann Diouf",
+            "rank": 100,
+            "country_code": "SEN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mamadou Sarr",
+            "rank": 101,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kalidou Koulibaly",
+            "rank": 102,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Abdoulaye Seck",
+            "rank": 103,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Idrissa Gueye",
+            "rank": 104,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pathé Ciss",
+            "rank": 105,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Assane Diao",
+            "rank": 106,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lamine Camara",
+            "rank": 107,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bamba Dieng",
+            "rank": 108,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Sadio Mané",
+            "rank": 109,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nicolas Jackson",
+            "rank": 110,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Cherif Ndiaye",
+            "rank": 111,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Iliman Ndiaye",
+            "rank": 112,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismail Jakobs",
+            "rank": 113,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Krépin Diatta",
+            "rank": 114,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Édouard Mendy",
+            "rank": 115,
+            "country_code": "SEN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pape Matar Sarr",
+            "rank": 116,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ismaïla Sarr",
+            "rank": 117,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Moussa Niakhaté",
+            "rank": 118,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ibrahim Mbaye",
+            "rank": 119,
+            "country_code": "SEN",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Habib Diarra",
+            "rank": 120,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Bara Sapoko Ndiaye",
+            "rank": 121,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mory Diaw",
+            "rank": 122,
+            "country_code": "SEN",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Antoine Mendy",
+            "rank": 123,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "El Hadji Malick Diouf",
+            "rank": 124,
+            "country_code": "SEN",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pape Gueye",
+            "rank": 125,
+            "country_code": "SEN",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Pape Thiaw"
+    }
+}

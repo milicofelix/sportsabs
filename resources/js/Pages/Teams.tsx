@@ -13,6 +13,13 @@ type CompetitionFilter = {
     teams_count: number;
 };
 
+type SportsEventFilter = {
+    name: string;
+    slug: string;
+    sport: string;
+    competitions_count: number;
+};
+
 type TeamCard = TeamSummary & {
     players_count: number;
     competition: Pick<CompetitionFilter, 'name' | 'slug'>;
@@ -20,15 +27,17 @@ type TeamCard = TeamSummary & {
 
 type Props = {
     filters: {
+        event?: string;
         competition?: string;
         search?: string;
     };
     competition?: CompetitionFilter | null;
+    events: SportsEventFilter[];
     competitions: CompetitionFilter[];
     teams: TeamCard[];
 };
 
-export default function Teams({ competition, filters, competitions, teams }: Props) {
+export default function Teams({ competition, filters, events, competitions, teams }: Props) {
     const [search, setSearch] = useState(filters.search ?? '');
 
     function submitSearch(event: React.FormEvent<HTMLFormElement>) {
@@ -57,9 +66,20 @@ export default function Teams({ competition, filters, competitions, teams }: Pro
             </section>
 
             <section className="mb-6 grid gap-4 xl:grid-cols-[1fr_360px]">
+                <div className="flex gap-3 overflow-x-auto pb-1 xl:col-span-2">
+                    {events.map((event) => (
+                        <FilterLink
+                            key={event.slug}
+                            active={filters.event === event.slug}
+                            href={filterHref({ event: event.slug, competition: '', search: filters.search })}
+                        >
+                            {event.name}
+                        </FilterLink>
+                    ))}
+                </div>
                 <div className="flex gap-3 overflow-x-auto pb-1">
                     <FilterLink active={!filters.competition} href={filterHref({ ...filters, competition: '' })}>
-                        Todas competicoes
+                        Todas edicoes
                     </FilterLink>
                     {competitions.map((competition) => (
                         <FilterLink
@@ -159,8 +179,12 @@ function FilterLink({ active, href, children }: { active: boolean; href: string;
     );
 }
 
-function filterHref(filters: { competition?: string; search?: string }) {
+function filterHref(filters: { event?: string; competition?: string; search?: string }) {
     const params = new URLSearchParams();
+
+    if (filters.event) {
+        params.set('event', filters.event);
+    }
 
     if (filters.competition) {
         params.set('competition', filters.competition);

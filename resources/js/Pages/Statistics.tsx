@@ -11,6 +11,13 @@ type CompetitionFilter = {
     matches_count: number;
 };
 
+type SportsEventFilter = {
+    name: string;
+    slug: string;
+    sport: string;
+    competitions_count: number;
+};
+
 type CompetitionSummary = Pick<CompetitionFilter, 'name' | 'slug'>;
 type ScorerRow = TopScorer & { competition?: CompetitionSummary | null };
 type AssistantRow = TopAssistant & { competition?: CompetitionSummary | null };
@@ -18,16 +25,18 @@ type CardRow = CardLeader & { competition?: CompetitionSummary | null };
 
 type Props = {
     filters: {
+        event?: string;
         competition?: string;
     };
     competition?: CompetitionFilter | null;
+    events: SportsEventFilter[];
     competitions: CompetitionFilter[];
     topScorers: ScorerRow[];
     topAssists: AssistantRow[];
     cards: CardRow[];
 };
 
-export default function Statistics({ competition, filters, competitions, topScorers, topAssists, cards }: Props) {
+export default function Statistics({ competition, filters, events, competitions, topScorers, topAssists, cards }: Props) {
     return (
         <AppShell competitionCountry={competition?.country} competitionName="Estatisticas">
             <Head title="Estatisticas" />
@@ -50,14 +59,22 @@ export default function Statistics({ competition, filters, competitions, topScor
             </section>
 
             <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
-                <FilterLink active={!filters.competition} href="/estatisticas">
-                    Todas competicoes
+                {events.map((event) => (
+                    <FilterLink key={event.slug} active={filters.event === event.slug} href={`/estatisticas?event=${event.slug}`}>
+                        {event.name}
+                    </FilterLink>
+                ))}
+            </section>
+
+            <section className="mb-6 flex gap-3 overflow-x-auto pb-1">
+                <FilterLink active={!filters.competition} href={`/estatisticas?event=${filters.event ?? ''}`}>
+                    Todas edicoes
                 </FilterLink>
                 {competitions.map((competition) => (
                     <FilterLink
                         key={competition.slug}
                         active={filters.competition === competition.slug}
-                        href={`/estatisticas?competition=${competition.slug}`}
+                        href={`/estatisticas?event=${filters.event ?? ''}&competition=${competition.slug}`}
                     >
                         {competition.name}
                     </FilterLink>

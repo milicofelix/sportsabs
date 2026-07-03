@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "belgica",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Thibaut Courtois",
+            "rank": 100,
+            "country_code": "BEL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Zeno Debast",
+            "rank": 101,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Arthur Theate",
+            "rank": 102,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Brandon Mechele",
+            "rank": 103,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Maxim De Cuyper",
+            "rank": 104,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Axel Witsel",
+            "rank": 105,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 1,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Kevin De Bruyne",
+            "rank": 106,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Youri Tielemans",
+            "rank": 107,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Romelu Lukaku",
+            "rank": 108,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Leandro Trossard",
+            "rank": 109,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jérémy Doku",
+            "rank": 110,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Senne Lammens",
+            "rank": 111,
+            "country_code": "BEL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mike Penders",
+            "rank": 112,
+            "country_code": "BEL",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Dodi Lukébakio",
+            "rank": 113,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Thomas Meunier",
+            "rank": 114,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Koni De Winter",
+            "rank": 115,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Charles De Ketelaere",
+            "rank": 116,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Joaquin Seys",
+            "rank": 117,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Diego Moreira",
+            "rank": 118,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hans Vanaken",
+            "rank": 119,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Timothy Castagne",
+            "rank": 120,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexis Saelemaekers",
+            "rank": 121,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nicolas Raskin",
+            "rank": 122,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Amadou Onana",
+            "rank": 123,
+            "country_code": "BEL",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Nathan Ngoy",
+            "rank": 124,
+            "country_code": "BEL",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Matias Fernandez-Pardo",
+            "rank": 125,
+            "country_code": "BEL",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Rudi Garcia"
+    }
+}

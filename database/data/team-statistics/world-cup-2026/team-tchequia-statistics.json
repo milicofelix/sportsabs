@@ -1,0 +1,245 @@
+{
+    "competition_slug": "copa-do-mundo-2026-fifa-snapshot",
+    "team_slug": "tchequia",
+    "source": "Arena ABS 2026 placar-derived player statistics",
+    "note": "Estatisticas geradas a partir dos placares consolidados. Mantem estatisticas manuais existentes quando disponiveis e distribui o complemento pelos jogadores de linha do elenco.",
+    "statistics": [
+        {
+            "name": "Matěj Kovář",
+            "rank": 100,
+            "country_code": "CZE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Zima",
+            "rank": 101,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tomáš Holeš",
+            "rank": 102,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Robin Hranáč",
+            "rank": 103,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Vladimír Coufal",
+            "rank": 104,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Štěpán Chaloupek",
+            "rank": 105,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Ladislav Krejčí",
+            "rank": 106,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Vladimír Darida",
+            "rank": 107,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 1,
+            "minutes_played": 90
+        },
+        {
+            "name": "Adam Hložek",
+            "rank": 108,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Patrik Schick",
+            "rank": 109,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 1,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jan Kuchta",
+            "rank": 110,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lukáš Červ",
+            "rank": 111,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Mojmír Chytil",
+            "rank": 112,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Jurásek",
+            "rank": 113,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Pavel Šulc",
+            "rank": 114,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jindřich Staněk",
+            "rank": 115,
+            "country_code": "CZE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lukáš Provod",
+            "rank": 116,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Michal Sadílek",
+            "rank": 117,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tomáš Chorý",
+            "rank": 118,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Jaroslav Zelený",
+            "rank": 119,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "David Douděra",
+            "rank": 120,
+            "country_code": "CZE",
+            "position_code": "DF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Tomáš Souček",
+            "rank": 121,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Lukáš Horníček",
+            "rank": 122,
+            "country_code": "CZE",
+            "position_code": "GK",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Alexandr Sojka",
+            "rank": 123,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Hugo Sochůrek",
+            "rank": 124,
+            "country_code": "CZE",
+            "position_code": "MF",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        },
+        {
+            "name": "Denis Višinský",
+            "rank": 125,
+            "country_code": "CZE",
+            "position_code": "FW",
+            "goals": 0,
+            "assists": 0,
+            "minutes_played": 90
+        }
+    ],
+    "coach": {
+        "name": "Miroslav Koubek"
+    }
+}

@@ -1,5 +1,5 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
-import { CalendarDays, CheckCircle2, Clock3, Save, Trophy } from 'lucide-react';
+import { CalendarDays, CheckCircle2, Clock3, ListPlus, Save, Trophy, X } from 'lucide-react';
 import { useState } from 'react';
 import { AppShell } from '../Components/AppShell';
 import { TeamAvatar } from '../Components/TeamAvatar';
@@ -13,16 +13,40 @@ type CompetitionFilter = {
     matches_count: number;
 };
 
+type SportsEventFilter = {
+    name: string;
+    slug: string;
+    sport: string;
+    competitions_count: number;
+};
+
 type MatchWithCompetition = MatchSummary & {
     competition: Pick<CompetitionFilter, 'name' | 'slug' | 'can_edit_scores'>;
+    home_players: PlayerSummary[];
+    away_players: PlayerSummary[];
+    event_stats: Record<string, EventStat>;
+};
+
+type PlayerSummary = {
+    id: number;
+    name: string;
+    position?: string | null;
+    shirt_number?: number | null;
+};
+
+type EventStat = {
+    goals: number;
+    assists: number;
 };
 
 type Props = {
     filters: {
+        event?: string;
         competition?: string;
         status?: string;
     };
     competition?: CompetitionFilter | null;
+    events: SportsEventFilter[];
     competitions: CompetitionFilter[];
     matches: MatchWithCompetition[];
 };
@@ -33,6 +57,7 @@ type SharedProps = {
     };
     errors?: {
         score?: string;
+        events?: string;
     };
 };
 
@@ -42,11 +67,12 @@ const statusFilters = [
     { label: 'Encerrados', value: 'finished' },
 ];
 
-export default function Matches({ competition, filters, competitions, matches }: Props) {
+export default function Matches({ competition, filters, events, competitions, matches }: Props) {
     const { errors, flash } = usePage<SharedProps>().props;
     const scheduledCount = matches.filter((match) => match.status === 'scheduled').length;
     const finishedCount = matches.filter((match) => match.status === 'finished').length;
     const groupedMatches = groupByDate(matches);
+    const [eventMatch, setEventMatch] = useState<MatchWithCompetition | null>(null);
 
     return (
         <AppShell competitionCountry={competition?.country} competitionName="Jogos">
@@ -70,18 +96,29 @@ export default function Matches({ competition, filters, competitions, matches }:
                 </div>
             </section>
 
-            {(flash?.status || errors?.score) && (
+            {(flash?.status || errors?.score || errors?.events) && (
                 <div className={`mb-6 rounded-lg border p-4 text-sm font-bold ${
-                    errors?.score ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
+                    errors?.score || errors?.events ? 'border-red-300/30 bg-red-500/10 text-red-100' : 'border-[#29c65f]/35 bg-[#29c65f]/12 text-[#9df6b7]'
                 }`}>
-                    {errors?.score ?? flash?.status}
+                    {errors?.score ?? errors?.events ?? flash?.status}
                 </div>
             )}
 
             <section className="mb-6 grid gap-4 xl:grid-cols-[1fr_auto]">
+                <div className="flex gap-3 overflow-x-auto pb-1 xl:col-span-2">
+                    {events.map((event) => (
+                        <FilterLink
+                            key={event.slug}
+                            active={filters.event === event.slug}
+                            href={filterHref({ event: event.slug, status: filters.status, competition: '' })}
+                        >
+                            {event.name}
+                        </FilterLink>
+                    ))}
+                </div>
                 <div className="flex gap-3 overflow-x-auto pb-1">
                     <FilterLink active={!filters.competition} href={filterHref({ ...filters, competition: '' })}>
-                        Todas competicoes
+                        Todas edicoes
                     </FilterLink>
                     {competitions.map((competition) => (
                         <FilterLink
@@ -120,7 +157,7 @@ export default function Matches({ competition, filters, competitions, matches }:
                                 <div className="bg-[#0b131c] px-5 py-3 text-xs font-black uppercase text-white/54">{date}</div>
                                 <div className="divide-y divide-white/8">
                                     {dateMatches.map((match) => (
-                                        <MatchListRow key={match.slug} match={match} />
+                                        <MatchListRow key={match.slug} match={match} onOpenEvents={setEventMatch} />
                                     ))}
                                 </div>
                             </div>
@@ -130,11 +167,18 @@ export default function Matches({ competition, filters, competitions, matches }:
                     <p className="p-6 text-sm font-semibold text-white/58">Nenhum jogo encontrado para os filtros selecionados.</p>
                 )}
             </section>
+
+            {eventMatch && (
+                <MatchEventsModal
+                    match={eventMatch}
+                    onClose={() => setEventMatch(null)}
+                />
+            )}
         </AppShell>
     );
 }
 
-function MatchListRow({ match }: { match: MatchWithCompetition }) {
+function MatchListRow({ match, onOpenEvents }: { match: MatchWithCompetition; onOpenEvents: (match: MatchWithCompetition) => void }) {
     const isFinished = match.status === 'finished';
     const canEditScores = match.competition.can_edit_scores ?? true;
     const [homeScore, setHomeScore] = useState(match.home_score ?? '');
@@ -154,7 +198,7 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
     };
 
     return (
-        <div className="grid grid-cols-[130px_minmax(150px,1fr)_190px_minmax(150px,1fr)_minmax(160px,220px)_160px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-xl:grid-cols-[minmax(0,1fr)_190px_minmax(0,1fr)_160px] max-xl:[&_.match-meta]:hidden max-md:grid-cols-[minmax(0,1fr)_150px_minmax(0,1fr)] max-md:[&_.match-actions]:col-span-3">
+        <div className="grid grid-cols-[110px_minmax(130px,1fr)_180px_minmax(130px,1fr)_minmax(150px,200px)_210px] items-center gap-4 px-5 py-4 text-sm text-white transition hover:bg-white/5 max-xl:grid-cols-[minmax(0,1fr)_180px_minmax(0,1fr)_210px] max-xl:[&_.match-meta]:hidden max-md:grid-cols-[minmax(0,1fr)_150px_minmax(0,1fr)] max-md:[&_.match-actions]:col-span-3 max-md:[&_.match-actions]:justify-start">
             <div className="match-meta text-white/54">
                 <span>{formatTime(match.starts_at)}</span>
             </div>
@@ -168,12 +212,12 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
                 readOnly={!canEditScores}
             />
             <TeamInline team={match.away_team} />
-            <div className="match-meta text-right">
-                <span className="block font-semibold text-white/72">{match.competition.name}</span>
+            <div className="match-meta min-w-0 text-right">
+                <span className="block truncate font-semibold text-white/72">{match.competition.name}</span>
                 {!canEditScores && <span className="mt-1 block text-xs font-black uppercase text-white/38">Somente leitura</span>}
-                {match.venue && <span className="mt-1 block text-xs text-white/42">{match.venue}</span>}
+                {match.venue && <span className="mt-1 block truncate text-xs text-white/42">{match.venue}</span>}
             </div>
-            <div className="match-actions flex min-w-0 items-center justify-end gap-2">
+            <div className="match-actions flex min-w-[190px] items-center justify-end gap-2">
                 {canEditScores && (
                     <button
                         className="inline-flex h-9 w-[92px] shrink-0 items-center justify-center gap-2 rounded-md bg-[#29c65f] px-3 text-xs font-black text-white transition hover:bg-[#24b655]"
@@ -184,12 +228,189 @@ function MatchListRow({ match }: { match: MatchWithCompetition }) {
                         Salvar
                     </button>
                 )}
+                {canEditScores && (
+                    <button
+                        className="inline-flex h-9 w-11 shrink-0 items-center justify-center rounded-md border border-white/10 text-white/62 transition hover:border-[#29c65f]/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-40"
+                        disabled={match.status !== 'finished'}
+                        onClick={() => onOpenEvents(match)}
+                        title="Gols e assistencias"
+                        type="button"
+                    >
+                        <ListPlus className="h-4 w-4" />
+                    </button>
+                )}
                 <Link className="inline-flex h-9 w-11 shrink-0 items-center justify-center rounded-md border border-white/10 text-xs font-black text-white/62 transition hover:text-white" href={`/jogos/${match.slug}`}>
                     Ver
                 </Link>
             </div>
         </div>
     );
+}
+
+function MatchEventsModal({ match, onClose }: { match: MatchWithCompetition; onClose: () => void }) {
+    const [stats, setStats] = useState<Record<number, EventStat>>(() => {
+        const initial: Record<number, EventStat> = {};
+
+        for (const [playerId, stat] of Object.entries(match.event_stats ?? {})) {
+            initial[Number(playerId)] = {
+                goals: stat.goals ?? 0,
+                assists: stat.assists ?? 0,
+            };
+        }
+
+        return initial;
+    });
+    const homeTotals = teamTotals(match.home_players, stats);
+    const awayTotals = teamTotals(match.away_players, stats);
+    const homeGoalsOk = homeTotals.goals === (match.home_score ?? 0);
+    const awayGoalsOk = awayTotals.goals === (match.away_score ?? 0);
+
+    const setPlayerStat = (playerId: number, field: keyof EventStat, value: string) => {
+        setStats((current) => ({
+            ...current,
+            [playerId]: {
+                goals: current[playerId]?.goals ?? 0,
+                assists: current[playerId]?.assists ?? 0,
+                [field]: value === '' ? 0 : Number(value),
+            },
+        }));
+    };
+
+    const save = () => {
+        router.post(`/jogos/${match.slug}/eventos`, {
+            entries: [...match.home_players, ...match.away_players].map((player) => ({
+                player_id: player.id,
+                goals: stats[player.id]?.goals ?? 0,
+                assists: stats[player.id]?.assists ?? 0,
+            })),
+        }, {
+            preserveScroll: true,
+            onSuccess: onClose,
+        });
+    };
+
+    return (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/72 p-4 backdrop-blur-sm">
+            <div className="max-h-[88vh] w-full max-w-5xl overflow-hidden rounded-lg border border-white/12 bg-[#0b131c] shadow-2xl shadow-black/40">
+                <header className="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-4">
+                    <div>
+                        <p className="text-xs font-black uppercase text-[#29c65f]">Gols e assistencias</p>
+                        <h2 className="mt-1 text-lg font-black text-white">
+                            {match.home_team.short_name} {match.home_score} x {match.away_score} {match.away_team.short_name}
+                        </h2>
+                    </div>
+                    <button className="rounded-md border border-white/10 p-2 text-white/62 transition hover:text-white" onClick={onClose} type="button">
+                        <X className="h-5 w-5" />
+                    </button>
+                </header>
+
+                <div className="max-h-[calc(88vh-142px)] overflow-y-auto p-5">
+                    <div className="grid gap-5 lg:grid-cols-2">
+                        <TeamEventsPanel
+                            expectedGoals={match.home_score ?? 0}
+                            players={match.home_players}
+                            stats={stats}
+                            team={match.home_team}
+                            totals={homeTotals}
+                            onChange={setPlayerStat}
+                        />
+                        <TeamEventsPanel
+                            expectedGoals={match.away_score ?? 0}
+                            players={match.away_players}
+                            stats={stats}
+                            team={match.away_team}
+                            totals={awayTotals}
+                            onChange={setPlayerStat}
+                        />
+                    </div>
+                </div>
+
+                <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-5 py-4">
+                    <span className={`text-sm font-bold ${homeGoalsOk && awayGoalsOk ? 'text-[#9df6b7]' : 'text-amber-200'}`}>
+                        Gols: {homeTotals.goals}/{match.home_score ?? 0} e {awayTotals.goals}/{match.away_score ?? 0}
+                    </span>
+                    <div className="flex gap-2">
+                        <button className="h-10 rounded-md border border-white/10 px-4 text-sm font-black text-white/62 transition hover:text-white" onClick={onClose} type="button">
+                            Cancelar
+                        </button>
+                        <button className="inline-flex h-10 items-center gap-2 rounded-md bg-[#29c65f] px-4 text-sm font-black text-white transition hover:bg-[#24b655]" onClick={save} type="button">
+                            <Save className="h-4 w-4" />
+                            Salvar eventos
+                        </button>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    );
+}
+
+function TeamEventsPanel({
+    expectedGoals,
+    onChange,
+    players,
+    stats,
+    team,
+    totals,
+}: {
+    expectedGoals: number;
+    onChange: (playerId: number, field: keyof EventStat, value: string) => void;
+    players: PlayerSummary[];
+    stats: Record<number, EventStat>;
+    team: TeamSummary;
+    totals: EventStat;
+}) {
+    return (
+        <section className="overflow-hidden rounded-lg border border-white/10">
+            <header className="flex items-center justify-between gap-3 bg-white/5 px-4 py-3">
+                <TeamInline team={team} />
+                <span className="text-xs font-black uppercase text-white/54">
+                    {totals.goals}/{expectedGoals} gols
+                </span>
+            </header>
+            <div className="divide-y divide-white/8">
+                {players.map((player) => (
+                    <div key={player.id} className="grid grid-cols-[minmax(0,1fr)_72px_72px] items-center gap-3 px-4 py-3">
+                        <div className="min-w-0">
+                            <span className="block truncate text-sm font-bold text-white">{player.name}</span>
+                            <span className="text-xs font-semibold text-white/42">{player.position ?? 'Jogador'}</span>
+                        </div>
+                        <SmallStatInput
+                            label="Gol"
+                            value={stats[player.id]?.goals ?? 0}
+                            onChange={(value) => onChange(player.id, 'goals', value)}
+                        />
+                        <SmallStatInput
+                            label="Ast"
+                            value={stats[player.id]?.assists ?? 0}
+                            onChange={(value) => onChange(player.id, 'assists', value)}
+                        />
+                    </div>
+                ))}
+            </div>
+        </section>
+    );
+}
+
+function SmallStatInput({ label, onChange, value }: { label: string; onChange: (value: string) => void; value: number }) {
+    return (
+        <label className="block">
+            <span className="mb-1 block text-center text-[10px] font-black uppercase text-white/42">{label}</span>
+            <input
+                className="h-9 w-full rounded-md border border-white/10 bg-[#07111a] text-center text-sm font-black text-white outline-none transition focus:border-[#29c65f]"
+                min={0}
+                onChange={(event) => onChange(event.target.value)}
+                type="number"
+                value={value}
+            />
+        </label>
+    );
+}
+
+function teamTotals(players: PlayerSummary[], stats: Record<number, EventStat>): EventStat {
+    return players.reduce((totals, player) => ({
+        goals: totals.goals + (stats[player.id]?.goals ?? 0),
+        assists: totals.assists + (stats[player.id]?.assists ?? 0),
+    }), { goals: 0, assists: 0 });
 }
 
 function ScoreEditor({
@@ -265,8 +486,12 @@ function FilterLink({ active, href, children }: { active: boolean; href: string;
     );
 }
 
-function filterHref(filters: { competition?: string; status?: string }) {
+function filterHref(filters: { event?: string; competition?: string; status?: string }) {
     const params = new URLSearchParams();
+
+    if (filters.event) {
+        params.set('event', filters.event);
+    }
 
     if (filters.competition) {
         params.set('competition', filters.competition);
